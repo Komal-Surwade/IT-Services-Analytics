@@ -1,0 +1,801 @@
+Project_ID,Client_Name,Project_Budget_Lakhs,Status,Delivery_Date
+PROJ0001,InsureNow,103.12,Cancelled,14-01-25
+PROJ0002,AgroTech,177.66,in progress,17-10-21
+PROJ0003,MediCore Systems ,49.21,On Hold,16-12-23
+PROJ0004,GreenEnergy,5.09,Completed,22-09-22
+PROJ0005,HealthFirst,8.85,On Hold,18-01-21
+PROJ0006,AutoDrive Co ,88.14,in progress,07-07-21
+PROJ0007,LogiTrack,191.49,Cancelled,26-03-25
+PROJ0008,MediCore Systems ,108.96,On Hold,01-09-23
+PROJ0009,EduSpark Inc,185.35,completed,08-09-23
+PROJ0010,PayQuick,56.55,completed,11-10-24
+PROJ0011,BuildRight,,completed,04-03-25
+PROJ0012,EduSpark Inc,91.07,Cancelled,23-05-24
+PROJ0013,EduSpark Inc,138.61,Delayed,12-05-21
+PROJ0014,EduSpark Inc,93.59,Cancelled,12-01-25
+PROJ0015,RetailNest,108.19,Completed,03-02-22
+PROJ0016,MediCore Systems ,181.72,In Progress,28-05-24
+PROJ0017,globalbank ltd,243.81,in progress,30-09-23
+PROJ0018,HealthFirst,124.2,In Progress,13-01-25
+PROJ0019,SmartGov,15.15,Delayed,08-05-24
+PROJ0020,EduSpark Inc,85.06,Delayed,20-10-24
+PROJ0021,AutoDrive Co,196.69,Cancelled,14-04-24
+PROJ0022,smartgov,30.72,In Progress,10-01-21
+PROJ0023,GreenEnergy,133.59,completed,03-04-22
+PROJ0024,AutoDrive Co ,246.88,Cancelled,05-07-23
+PROJ0025,InsureNow,107.86,On Hold,02-12-22
+PROJ0026,LogiTrack,212.72,Completed,10-01-22
+PROJ0027,MediCore Systems,142.07,completed,12-02-24
+PROJ0028,GreenEnergy,38.04,in progress,22-02-23
+PROJ0029,globalbank ltd,192.19,Completed,22-12-23
+PROJ0030,smartgov,184.34,completed,15-01-22
+PROJ0031,GlobalBank Ltd,177.46,On Hold,14-01-22
+PROJ0032,RetailNest,84.66,On Hold,17-05-24
+PROJ0033,AgroTech,51.57,completed,09-02-23
+PROJ0034,AutoDrive Co,211.49,Delayed,28-11-24
+PROJ0035,EduSpark Inc,193.27,completed,18-05-23
+PROJ0036,GlobalBank Ltd,107.8,Delayed,15-04-23
+PROJ0037,AgroTech,224.39,Delayed,26-12-21
+PROJ0038,GlobalBank Ltd,44.02,Delayed,27-09-21
+PROJ0039,globalbank ltd,81.09,On Hold,07-08-21
+PROJ0040,RetailNest,79.27,On Hold,20-12-23
+PROJ0041,AutoDrive Co ,75.81,On Hold,04-06-21
+PROJ0042,smartgov,197.86,Delayed,04-11-21
+PROJ0043,GreenEnergy,147.03,completed,03-08-21
+PROJ0044,LogiTrack,83.44,On Hold,15-05-21
+PROJ0045,TravelNest,174.2,In Progress,05-04-23
+PROJ0046,MediaStream,233.39,in progress,22-12-22
+PROJ0047,RetailNest,189.53,completed,18-07-23
+PROJ0048,EduSpark Inc,128.7,Cancelled,26-03-23
+PROJ0049,GreenEnergy,142.99,Delayed,08-12-22
+PROJ0050,AgroTech,218.15,In Progress,19-06-21
+PROJ0051,AgroTech,182.68,completed,05-09-23
+PROJ0052,InsureNow,146.66,in progress,14-05-22
+PROJ0053,EduSpark Inc,162.57,In Progress,16-08-24
+PROJ0054,smartgov,59.2,In Progress,22-02-24
+PROJ0055,GreenEnergy,239.32,in progress,27-07-22
+PROJ0056,BuildRight,181.75,completed,01-08-23
+PROJ0057,smartgov,27.37,Cancelled,17-12-23
+PROJ0058,AutoDrive Co,175.38,Delayed,26-09-23
+PROJ0059,EduSpark Inc,174.2,Delayed,27-03-23
+PROJ0060,globalbank ltd,69.38,On Hold,06-08-22
+PROJ0061,LOGITRACK,242.68,completed,27-05-22
+PROJ0062,globalbank ltd,229.2,Delayed,30-05-21
+PROJ0063,EduSpark Inc,240.72,Cancelled,20-03-25
+PROJ0064,HealthFirst,245.66,in progress,04-06-24
+PROJ0065,PayQuick,215.75,Completed,12-07-23
+PROJ0066,insureNow,165.95,Cancelled,31-10-23
+PROJ0067,RetailNest,147.96,Completed,17-04-22
+PROJ0068,AutoDrive Co,43.95,in progress,12-09-21
+PROJ0069,MediCore Systems ,33.25,In Progress,29-06-24
+PROJ0070,insureNow,18.7,On Hold,02-12-21
+PROJ0071,AutoDrive Co ,58.78,Completed,25-07-21
+PROJ0072,LogiTrack,244.18,On Hold,22-07-23
+PROJ0073,PayQuick,8,Delayed,27-03-25
+PROJ0074,TravelNest,206.35,Completed,06-11-21
+PROJ0075,BuildRight,249.71,in progress,02-12-21
+PROJ0076,EduSpark Inc,219.59,On Hold,29-06-24
+PROJ0077,MediCore Systems,238.73,In Progress,24-08-24
+PROJ0078,AutoDrive Co ,223.32,In Progress,13-05-24
+PROJ0079,MediCore Systems ,224.79,in progress,13-06-23
+PROJ0080,RetailNest,212.93,Cancelled,14-04-21
+PROJ0081,TravelNest,67.56,Delayed,15-10-21
+PROJ0082,SmartGov,91.34,In Progress,16-11-24
+PROJ0083,MediCore Systems,30.83,On Hold,04-08-22
+PROJ0084,GreenEnergy,40.09,Delayed,08-07-22
+PROJ0085,LOGITRACK,225.32,Completed,08-11-24
+PROJ0086,LogiTrack,74.55,in progress,29-05-23
+PROJ0087,EduSpark Inc,141.72,Completed,10-02-23
+PROJ0088,MediCore Systems ,183.37,completed,17-02-21
+PROJ0089,insureNow,48,in progress,14-07-21
+PROJ0090,BuildRight,138.32,Completed,07-10-22
+PROJ0091,BuildRight,248.9,completed,28-05-23
+PROJ0092,GlobalBank Ltd,109.5,Delayed,14-02-24
+PROJ0093,AgroTech,84.52,Completed,23-09-24
+PROJ0094,GreenEnergy,163.6,in progress,13-11-21
+PROJ0095,smartgov,73.13,Delayed,08-12-24
+PROJ0096,AutoDrive Co ,82.06,in progress,06-08-24
+PROJ0097,MediCore Systems,234.6,On Hold,16-04-23
+PROJ0098,globalbank ltd,116.65,Completed,15-09-22
+PROJ0099,globalbank ltd,236.8,In Progress,15-03-25
+PROJ0100,MediCore Systems ,15.74,In Progress,07-03-21
+PROJ0101,smartgov,41.88,On Hold,22-11-21
+PROJ0102,BuildRight,,Cancelled,12-03-25
+PROJ0103,MediCore Systems,136.34,completed,29-05-24
+PROJ0104,MediCore Systems,191.54,completed,28-08-21
+PROJ0105,insureNow,53.11,in progress,25-07-23
+PROJ0106,AutoDrive Co ,39.25,completed,07-09-24
+PROJ0107,GreenEnergy,206.99,Cancelled,26-11-24
+PROJ0108,smartgov,96.26,completed,22-09-21
+PROJ0109,AgroTech,165.87,In Progress,31-01-24
+PROJ0110,globalbank ltd,86.75,Completed,13-03-22
+PROJ0111,MediaStream,31.26,completed,17-12-23
+PROJ0112,smartgov,191.81,Delayed,30-01-24
+PROJ0113,BuildRight,50.34,Cancelled,23-03-23
+PROJ0114,LOGITRACK,203.45,Cancelled,19-04-21
+PROJ0115,EduSpark Inc,130.76,Cancelled,06-01-21
+PROJ0116,EduSpark Inc,196.16,completed,21-08-22
+PROJ0117,BuildRight,17.83,Completed,25-03-23
+PROJ0118,PayQuick,82.79,Completed,16-06-22
+PROJ0119,PayQuick,249.94,Delayed,03-11-23
+PROJ0120,AutoDrive Co,249.57,Delayed,30-03-21
+PROJ0121,EduSpark Inc,169.78,In Progress,14-03-23
+PROJ0122,RetailNest,190.94,On Hold,13-04-23
+PROJ0123,SmartGov,151.06,Completed,28-01-21
+PROJ0124,PayQuick,107.36,On Hold,12-11-22
+PROJ0125,insureNow,230.1,in progress,09-06-22
+PROJ0126,SmartGov,242.84,completed,21-02-21
+PROJ0127,AgroTech,118.02,Delayed,16-07-21
+PROJ0128,LOGITRACK,108.15,Delayed,03-01-25
+PROJ0129,HealthFirst,42.25,in progress,06-12-24
+PROJ0130,AutoDrive Co ,187.71,Completed,16-05-22
+PROJ0131,insureNow,220.89,completed,05-10-22
+PROJ0132,AutoDrive Co ,147.67,completed,07-08-24
+PROJ0133,AutoDrive Co ,117.27,Delayed,21-06-22
+PROJ0134,MediaStream,49.67,Cancelled,03-12-23
+PROJ0135,LogiTrack,48.21,Completed,08-04-21
+PROJ0136,EduSpark Inc,124.01,completed,06-10-24
+PROJ0137,MediCore Systems ,217.8,Cancelled,07-11-22
+PROJ0138,GlobalBank Ltd,140.75,On Hold,05-10-21
+PROJ0139,EduSpark Inc,97.5,completed,20-09-23
+PROJ0140,MediCore Systems,241.63,Cancelled,23-12-22
+PROJ0141,globalbank ltd,73.1,On Hold,09-12-23
+PROJ0142,MediCore Systems ,29.28,Delayed,05-10-24
+PROJ0143,EduSpark Inc,104.71,Cancelled,17-06-24
+PROJ0144,BuildRight,113.94,Completed,01-01-25
+PROJ0145,EduSpark Inc,9.61,On Hold,01-02-22
+PROJ0146,LogiTrack,104.18,In Progress,26-01-21
+PROJ0147,InsureNow,151.96,Completed,05-11-21
+PROJ0148,GlobalBank Ltd,57.45,in progress,10-06-22
+PROJ0149,HealthFirst,107.04,completed,06-01-22
+PROJ0150,GreenEnergy,112.19,completed,01-05-22
+PROJ0151,MediaStream,178.42,In Progress,25-04-21
+PROJ0152,SmartGov,144.71,In Progress,05-03-23
+PROJ0153,globalbank ltd,94.28,In Progress,14-12-24
+PROJ0154,LogiTrack,227.04,Completed,09-02-24
+PROJ0155,MediCore Systems ,204.04,In Progress,08-03-25
+PROJ0156,PayQuick,82.22,Completed,11-05-24
+PROJ0157,AutoDrive Co ,100.41,On Hold,03-03-24
+PROJ0158,insureNow,63.38,On Hold,26-11-21
+PROJ0159,BuildRight,174.36,completed,14-08-23
+PROJ0160,retailnest,31.83,completed,14-02-25
+PROJ0161,PayQuick,22.31,Cancelled,18-01-22
+PROJ0162,MediaStream,182.27,completed,10-09-23
+PROJ0163,MediaStream,21.03,in progress,27-12-21
+PROJ0164,TravelNest,112.35,Cancelled,29-06-23
+PROJ0165,GlobalBank Ltd,10.87,Cancelled,31-07-23
+PROJ0166,GreenEnergy,202.69,Delayed,01-11-23
+PROJ0167,MediCore Systems ,,Cancelled,08-03-24
+PROJ0168,MediCore Systems ,14.74,In Progress,03-11-21
+PROJ0169,EduSpark Inc,71.42,Cancelled,09-03-25
+PROJ0170,HealthFirst,112.87,Cancelled,28-09-24
+PROJ0171,smartgov,8.13,Cancelled,06-08-21
+PROJ0172,InsureNow,,Completed,17-01-23
+PROJ0173,globalbank ltd,89.36,Completed,21-03-24
+PROJ0174,MediCore Systems,68.1,On Hold,18-05-21
+PROJ0175,HealthFirst,184.94,Completed,10-09-23
+PROJ0176,TravelNest,92.66,in progress,03-08-22
+PROJ0177,MediaStream,184.26,Completed,24-03-21
+PROJ0178,smartgov,180.57,In Progress,05-05-23
+PROJ0179,AutoDrive Co ,69.27,Delayed,08-12-22
+PROJ0180,AgroTech,105.42,On Hold,06-12-22
+PROJ0181,InsureNow,174.71,Cancelled,17-11-22
+PROJ0182,SmartGov,94.56,in progress,04-02-25
+PROJ0183,AgroTech,166.1,Cancelled,16-01-24
+PROJ0184,HealthFirst,228.86,On Hold,09-11-23
+PROJ0185,SmartGov,88.57,Delayed,29-06-21
+PROJ0186,insureNow,59.55,Cancelled,20-06-24
+PROJ0187,LogiTrack,208.78,completed,18-08-24
+PROJ0188,smartgov,111.37,In Progress,16-12-23
+PROJ0189,insureNow,248,in progress,22-10-24
+PROJ0190,EduSpark Inc,175.55,Cancelled,04-11-22
+PROJ0191,GlobalBank Ltd,169.47,Cancelled,10-05-24
+PROJ0192,retailnest,95.31,In Progress,11-12-22
+PROJ0193,LOGITRACK,108.79,In Progress,13-02-21
+PROJ0194,globalbank ltd,66.4,Delayed,18-06-24
+PROJ0195,AgroTech,170.27,Cancelled,22-04-23
+PROJ0196,GlobalBank Ltd,8.2,in progress,04-09-23
+PROJ0197,HealthFirst,76.61,Completed,07-01-25
+PROJ0198,GlobalBank Ltd,190.62,Cancelled,21-10-22
+PROJ0199,insureNow,145.46,In Progress,04-03-25
+PROJ0200,smartgov,63.37,Cancelled,11-07-21
+PROJ0201,GreenEnergy,111.68,In Progress,13-03-22
+PROJ0202,GlobalBank Ltd,73.78,completed,20-08-23
+PROJ0203,SmartGov,11.12,Delayed,21-04-21
+PROJ0204,HealthFirst,152.97,Cancelled,08-08-21
+PROJ0205,MediCore Systems,91.21,Cancelled,24-08-23
+PROJ0206,LOGITRACK,169.81,in progress,16-08-23
+PROJ0207,smartgov,48.16,Cancelled,06-08-23
+PROJ0208,LogiTrack,118.09,in progress,31-12-23
+PROJ0209,MediaStream,9.16,completed,06-01-22
+PROJ0210,SmartGov,15.4,On Hold,20-01-25
+PROJ0211,smartgov,243.58,completed,11-11-22
+PROJ0212,SmartGov,138.08,In Progress,04-12-24
+PROJ0213,EduSpark Inc,105.16,in progress,17-06-23
+PROJ0214,EduSpark Inc,180.2,In Progress,07-02-25
+PROJ0215,AgroTech,222.43,In Progress,28-06-22
+PROJ0216,EduSpark Inc,112.45,In Progress,20-06-23
+PROJ0217,EduSpark Inc,182.44,completed,06-11-24
+PROJ0218,MediCore Systems,16.56,Delayed,16-07-24
+PROJ0219,MediCore Systems,70.42,Cancelled,03-05-21
+PROJ0220,BuildRight,207.7,Delayed,14-05-22
+PROJ0221,GreenEnergy,116.1,in progress,25-09-24
+PROJ0222,smartgov,31.86,On Hold,10-02-23
+PROJ0223,RetailNest,238.06,in progress,10-01-25
+PROJ0224,GreenEnergy,111.97,In Progress,18-08-24
+PROJ0225,globalbank ltd,199.86,in progress,11-08-22
+PROJ0226,TravelNest,224.6,In Progress,05-08-22
+PROJ0227,MediaStream,62.32,completed,15-07-22
+PROJ0228,retailnest,120.06,In Progress,22-10-22
+PROJ0229,insureNow,231.58,In Progress,19-06-23
+PROJ0230,GlobalBank Ltd,133.31,Delayed,17-12-23
+PROJ0231,InsureNow,69,Cancelled,05-05-22
+PROJ0232,MediCore Systems,106,On Hold,10-10-22
+PROJ0233,SmartGov,119.7,completed,14-08-21
+PROJ0234,LOGITRACK,61.13,in progress,31-10-23
+PROJ0235,MediaStream,191.25,In Progress,01-09-22
+PROJ0236,HealthFirst,31.18,Delayed,11-01-24
+PROJ0237,RetailNest,87.04,completed,03-01-23
+PROJ0238,MediaStream,181.51,Cancelled,28-01-25
+PROJ0239,EduSpark Inc,217.46,In Progress,30-10-21
+PROJ0240,PayQuick,84.74,Completed,29-07-23
+PROJ0241,HealthFirst,122.63,completed,12-02-21
+PROJ0242,MediCore Systems,143.88,Delayed,25-03-21
+PROJ0243,HealthFirst,241.91,in progress,21-01-22
+PROJ0244,MediaStream,134.79,On Hold,21-03-22
+PROJ0245,HealthFirst,131.68,Completed,14-03-25
+PROJ0246,AgroTech,186.84,Cancelled,04-04-24
+PROJ0247,InsureNow,234.17,in progress,09-03-24
+PROJ0248,AutoDrive Co ,30.27,Delayed,17-10-24
+PROJ0249,InsureNow,62.35,completed,01-01-25
+PROJ0250,GreenEnergy,134.69,in progress,08-03-21
+PROJ0251,GlobalBank Ltd,133.28,In Progress,28-09-22
+PROJ0252,GreenEnergy,49.93,Delayed,31-12-21
+PROJ0253,MediaStream,61.66,completed,16-12-22
+PROJ0254,BuildRight,77.26,in progress,24-01-23
+PROJ0255,insureNow,40.72,Delayed,17-04-22
+PROJ0256,smartgov,193.43,In Progress,12-10-21
+PROJ0257,GlobalBank Ltd,139.22,Delayed,01-10-24
+PROJ0258,globalbank ltd,184.42,Delayed,15-02-23
+PROJ0259,EduSpark Inc,191.25,completed,14-09-24
+PROJ0260,AutoDrive Co,198.09,On Hold,09-06-23
+PROJ0261,EduSpark Inc,248.41,On Hold,05-10-23
+PROJ0262,AutoDrive Co,49.23,Cancelled,23-10-21
+PROJ0263,GreenEnergy,184.38,Completed,02-06-23
+PROJ0264,LOGITRACK,246.69,Cancelled,14-06-22
+PROJ0265,BuildRight,57.17,Completed,28-07-21
+PROJ0266,PayQuick,77.32,Cancelled,28-01-23
+PROJ0267,BuildRight,39.44,Cancelled,18-11-24
+PROJ0268,TravelNest,229.11,In Progress,30-01-22
+PROJ0269,RetailNest,103.01,completed,23-01-24
+PROJ0270,retailnest,179.48,In Progress,04-01-24
+PROJ0271,LOGITRACK,18.37,completed,15-12-21
+PROJ0272,SmartGov,46.84,Delayed,14-06-23
+PROJ0273,HealthFirst,151.09,On Hold,27-11-24
+PROJ0274,HealthFirst,142.88,On Hold,30-06-22
+PROJ0275,MediaStream,191.78,Cancelled,15-08-24
+PROJ0276,LogiTrack,209.73,On Hold,15-04-22
+PROJ0277,InsureNow,142.1,in progress,15-09-21
+PROJ0278,GlobalBank Ltd,180.35,Delayed,13-06-23
+PROJ0279,MediaStream,86.48,In Progress,22-06-22
+PROJ0280,smartgov,74.83,Completed,24-07-24
+PROJ0281,AutoDrive Co ,108.59,in progress,30-09-22
+PROJ0282,TravelNest,10.04,Delayed,31-01-25
+PROJ0283,MediCore Systems ,107.07,in progress,20-07-24
+PROJ0284,TravelNest,197.58,in progress,16-11-22
+PROJ0285,MediaStream,124.86,completed,28-08-22
+PROJ0286,insureNow,178.78,Delayed,23-03-23
+PROJ0287,TravelNest,163.8,Cancelled,07-06-21
+PROJ0288,AgroTech,165.57,Cancelled,03-04-24
+PROJ0289,RetailNest,153.21,Delayed,07-01-25
+PROJ0290,RetailNest,98.04,in progress,30-10-21
+PROJ0291,insureNow,150.33,completed,20-08-22
+PROJ0292,PayQuick,194.03,Completed,29-08-21
+PROJ0293,EduSpark Inc,149.88,in progress,22-06-22
+PROJ0294,MediCore Systems ,196.36,Delayed,12-09-23
+PROJ0295,EduSpark Inc,199.61,Delayed,28-11-23
+PROJ0296,AgroTech,9.58,Cancelled,18-06-24
+PROJ0297,MediCore Systems ,203.33,Delayed,21-02-21
+PROJ0298,MediaStream,51.85,in progress,11-01-22
+PROJ0299,EduSpark Inc,82.75,Delayed,04-04-22
+PROJ0300,MediaStream,41.38,Delayed,23-03-25
+PROJ0301,AutoDrive Co ,48.98,in progress,17-02-22
+PROJ0302,insureNow,136.65,On Hold,14-08-24
+PROJ0303,BuildRight,235.61,On Hold,08-08-22
+PROJ0304,EduSpark Inc,144.03,On Hold,02-10-23
+PROJ0305,TravelNest,12.46,Cancelled,06-12-24
+PROJ0306,insureNow,,completed,29-08-21
+PROJ0307,MediCore Systems,87.66,Delayed,21-04-21
+PROJ0308,smartgov,32.68,On Hold,22-07-22
+PROJ0309,retailnest,59.65,Cancelled,31-08-23
+PROJ0310,MediCore Systems,239.33,Completed,13-01-21
+PROJ0311,RetailNest,170.84,Cancelled,18-01-25
+PROJ0312,retailnest,91.09,Delayed,27-08-21
+PROJ0313,TravelNest,156.07,In Progress,13-03-23
+PROJ0314,HealthFirst,145.53,Cancelled,29-11-22
+PROJ0315,HealthFirst,95.97,Delayed,22-07-22
+PROJ0316,TravelNest,211.33,Completed,13-03-24
+PROJ0317,MediaStream,5.36,Completed,11-05-24
+PROJ0318,HealthFirst,240.8,On Hold,05-04-24
+PROJ0319,HealthFirst,170.58,On Hold,28-03-25
+PROJ0320,AutoDrive Co ,178.42,On Hold,10-01-22
+PROJ0321,EduSpark Inc,52.02,Delayed,03-04-23
+PROJ0322,PayQuick,228.35,in progress,25-01-23
+PROJ0323,MediCore Systems ,,Completed,10-06-24
+PROJ0324,MediCore Systems ,49.79,Cancelled,22-02-21
+PROJ0325,AutoDrive Co,156.61,Delayed,26-08-23
+PROJ0326,AutoDrive Co,117.03,In Progress,27-03-21
+PROJ0327,globalbank ltd,138.15,Cancelled,31-03-25
+PROJ0328,MediCore Systems,60.48,Cancelled,20-01-24
+PROJ0329,AutoDrive Co,87.3,Completed,06-03-23
+PROJ0330,insureNow,132.07,Delayed,02-07-22
+PROJ0331,PayQuick,97.51,In Progress,03-03-24
+PROJ0332,MediaStream,164.3,completed,07-01-23
+PROJ0333,AutoDrive Co ,51.76,Completed,06-01-25
+PROJ0334,MediaStream,61.98,Completed,27-05-21
+PROJ0335,MediCore Systems ,85.64,On Hold,02-09-22
+PROJ0336,MediCore Systems,107.05,Cancelled,14-12-23
+PROJ0337,MediCore Systems ,7.84,Cancelled,13-09-24
+PROJ0338,retailnest,153.51,Completed,15-01-22
+PROJ0339,insureNow,26.88,On Hold,09-03-21
+PROJ0340,RetailNest,26.24,Completed,10-05-22
+PROJ0341,retailnest,157.81,Cancelled,18-09-22
+PROJ0342,AutoDrive Co ,221.45,in progress,27-06-22
+PROJ0343,LogiTrack,95.79,In Progress,17-01-23
+PROJ0344,RetailNest,114.73,in progress,30-05-22
+PROJ0345,AutoDrive Co ,17.47,Cancelled,16-09-22
+PROJ0346,MediaStream,175.44,In Progress,17-09-23
+PROJ0347,PayQuick,60.27,On Hold,11-01-21
+PROJ0348,retailnest,156.97,In Progress,23-07-21
+PROJ0349,InsureNow,222.89,Delayed,27-04-23
+PROJ0350,BuildRight,45.5,completed,22-03-22
+PROJ0351,LOGITRACK,202.96,Delayed,01-06-24
+PROJ0352,GlobalBank Ltd,11.04,Delayed,02-06-24
+PROJ0353,PayQuick,171.25,Cancelled,23-03-22
+PROJ0354,PayQuick,66.52,completed,06-02-24
+PROJ0355,retailnest,122.44,On Hold,15-09-23
+PROJ0356,globalbank ltd,199.89,In Progress,18-09-22
+PROJ0357,AgroTech,243.76,in progress,19-04-22
+PROJ0358,MediCore Systems ,77.64,completed,02-05-23
+PROJ0359,MediaStream,36.07,in progress,12-09-23
+PROJ0360,MediCore Systems ,30,completed,25-12-24
+PROJ0361,AutoDrive Co,19.04,In Progress,24-08-23
+PROJ0362,RetailNest,105.88,Delayed,27-05-21
+PROJ0363,LOGITRACK,38.72,in progress,05-11-23
+PROJ0364,EduSpark Inc,177.99,Cancelled,30-11-24
+PROJ0365,TravelNest,133.88,completed,07-05-24
+PROJ0366,BuildRight,86.34,In Progress,19-12-24
+PROJ0367,MediaStream,103.07,On Hold,10-03-23
+PROJ0368,SmartGov,55.14,Delayed,16-12-24
+PROJ0369,InsureNow,75.16,Cancelled,13-09-23
+PROJ0370,PayQuick,230.85,Delayed,08-02-23
+PROJ0371,TravelNest,59.67,completed,11-01-25
+PROJ0372,MediCore Systems ,167.96,Completed,03-01-22
+PROJ0373,GreenEnergy,177.27,Delayed,21-03-22
+PROJ0374,AgroTech,217.06,completed,16-08-24
+PROJ0375,GreenEnergy,174.52,In Progress,22-01-21
+PROJ0376,smartgov,181.51,in progress,20-08-21
+PROJ0377,GreenEnergy,129.35,On Hold,06-03-23
+PROJ0378,AgroTech,112.17,Delayed,19-02-24
+PROJ0379,globalbank ltd,127.72,in progress,02-06-23
+PROJ0380,EduSpark Inc,200.33,On Hold,12-11-23
+PROJ0381,AgroTech,249.04,In Progress,09-06-22
+PROJ0382,AutoDrive Co,164.09,On Hold,17-11-23
+PROJ0383,PayQuick,187.79,completed,23-06-23
+PROJ0384,globalbank ltd,36.29,In Progress,06-12-22
+PROJ0385,LogiTrack,166.5,In Progress,02-12-21
+PROJ0386,InsureNow,147.89,Completed,04-01-22
+PROJ0387,retailnest,124.53,in progress,16-08-21
+PROJ0388,MediCore Systems,123.2,Delayed,23-01-21
+PROJ0389,retailnest,186.68,completed,24-01-24
+PROJ0390,HealthFirst,50.29,On Hold,30-03-22
+PROJ0391,MediCore Systems,107.77,On Hold,10-06-23
+PROJ0392,retailnest,207.74,completed,17-10-22
+PROJ0393,InsureNow,14.76,in progress,16-07-23
+PROJ0394,EduSpark Inc,29.13,Delayed,02-07-21
+PROJ0395,PayQuick,97.24,On Hold,25-02-25
+PROJ0396,AutoDrive Co ,78.14,completed,15-01-22
+PROJ0397,MediCore Systems ,192.65,Delayed,01-08-22
+PROJ0398,HealthFirst,118.65,Delayed,06-03-24
+PROJ0399,GreenEnergy,187.64,Delayed,28-06-21
+PROJ0400,GreenEnergy,128.68,Cancelled,15-12-24
+PROJ0401,smartgov,5.46,On Hold,25-02-23
+PROJ0402,smartgov,16.01,in progress,11-11-22
+PROJ0403,MediaStream,42.76,Delayed,12-10-23
+PROJ0404,GlobalBank Ltd,187.13,in progress,14-09-24
+PROJ0405,BuildRight,66.1,completed,12-04-24
+PROJ0406,MediCore Systems ,131.23,On Hold,02-03-22
+PROJ0407,EduSpark Inc,88.64,completed,01-05-23
+PROJ0408,LogiTrack,210.01,Cancelled,30-08-24
+PROJ0409,AutoDrive Co,219.16,in progress,06-05-23
+PROJ0410,LOGITRACK,164.81,Delayed,09-03-22
+PROJ0411,HealthFirst,174.16,On Hold,19-04-22
+PROJ0412,EduSpark Inc,172.73,On Hold,28-03-23
+PROJ0413,BuildRight,166.57,Cancelled,16-01-25
+PROJ0414,PayQuick,102.53,In Progress,11-10-24
+PROJ0415,LogiTrack,58.78,Delayed,05-08-21
+PROJ0416,globalbank ltd,139.98,Delayed,07-12-22
+PROJ0417,TravelNest,196.79,Cancelled,04-11-22
+PROJ0418,BuildRight,114.88,Delayed,03-12-22
+PROJ0419,smartgov,244.16,Cancelled,19-01-23
+PROJ0420,MediaStream,169.78,On Hold,02-10-24
+PROJ0421,AgroTech,118.08,Delayed,14-06-23
+PROJ0422,BuildRight,33.48,Cancelled,23-03-23
+PROJ0423,GreenEnergy,24.31,completed,09-12-24
+PROJ0424,retailnest,127.25,completed,14-06-24
+PROJ0425,MediaStream,242.3,In Progress,17-01-21
+PROJ0426,EduSpark Inc,137.06,On Hold,29-03-23
+PROJ0427,HealthFirst,64.55,in progress,30-11-22
+PROJ0428,RetailNest,143.32,Cancelled,18-01-21
+PROJ0429,LogiTrack,158.38,On Hold,19-10-22
+PROJ0430,BuildRight,69.15,Completed,30-10-22
+PROJ0431,MediCore Systems,173.39,In Progress,17-03-23
+PROJ0432,insureNow,129.15,Completed,14-09-22
+PROJ0433,retailnest,187.31,in progress,14-05-24
+PROJ0434,InsureNow,34.64,Completed,09-08-23
+PROJ0435,retailnest,60.63,On Hold,19-12-22
+PROJ0436,TravelNest,79.51,On Hold,16-02-23
+PROJ0437,smartgov,203.76,completed,05-06-24
+PROJ0438,SmartGov,132.6,Delayed,29-06-23
+PROJ0439,PayQuick,42.57,completed,05-03-21
+PROJ0440,GlobalBank Ltd,176.02,Delayed,15-10-24
+PROJ0441,RetailNest,245.17,On Hold,20-11-22
+PROJ0442,EduSpark Inc,,in progress,31-10-21
+PROJ0443,MediCore Systems,247.51,completed,28-05-21
+PROJ0444,smartgov,110.6,Completed,18-05-22
+PROJ0445,EduSpark Inc,134.49,Completed,14-01-25
+PROJ0446,GreenEnergy,238.54,In Progress,16-08-22
+PROJ0447,GreenEnergy,222.18,in progress,11-07-23
+PROJ0448,BuildRight,136.12,completed,13-05-21
+PROJ0449,AgroTech,106.83,Completed,22-10-23
+PROJ0450,AutoDrive Co ,18.4,Completed,17-05-22
+PROJ0451,MediCore Systems,144.46,On Hold,06-09-24
+PROJ0452,GreenEnergy,131.25,On Hold,01-03-22
+PROJ0453,EduSpark Inc,225.13,Completed,05-03-22
+PROJ0454,BuildRight,51.2,Cancelled,11-01-21
+PROJ0455,TravelNest,61.45,Completed,15-03-24
+PROJ0456,EduSpark Inc,139.62,On Hold,16-11-23
+PROJ0457,GreenEnergy,106.33,Completed,24-11-23
+PROJ0458,BuildRight,151.43,On Hold,30-12-24
+PROJ0459,MediCore Systems,80.97,Cancelled,29-08-24
+PROJ0460,GlobalBank Ltd,26.1,In Progress,18-06-21
+PROJ0461,BuildRight,18.27,Delayed,15-01-25
+PROJ0462,AutoDrive Co,202.97,Delayed,15-04-24
+PROJ0463,MediaStream,26.8,Delayed,15-03-25
+PROJ0464,PayQuick,184.97,completed,01-01-25
+PROJ0465,LogiTrack,61.9,in progress,25-03-21
+PROJ0466,RetailNest,30.02,Delayed,19-07-21
+PROJ0467,TravelNest,169.77,Completed,24-06-24
+PROJ0468,insureNow,143.25,in progress,15-08-23
+PROJ0469,MediCore Systems,30.58,Cancelled,06-05-24
+PROJ0470,MediCore Systems ,230.58,In Progress,20-09-24
+PROJ0471,TravelNest,145.45,in progress,29-05-23
+PROJ0472,AgroTech,181.36,Cancelled,18-01-25
+PROJ0473,InsureNow,202.52,Completed,27-06-21
+PROJ0474,LogiTrack,10.98,In Progress,30-11-22
+PROJ0475,smartgov,76.52,in progress,08-06-23
+PROJ0476,EduSpark Inc,61.27,Cancelled,27-04-22
+PROJ0477,LogiTrack,157.25,Delayed,15-05-22
+PROJ0478,AutoDrive Co,172.29,On Hold,15-03-22
+PROJ0479,TravelNest,184.18,In Progress,14-07-21
+PROJ0480,LOGITRACK,123.36,completed,18-01-21
+PROJ0481,EduSpark Inc,38.85,In Progress,12-04-24
+PROJ0482,LogiTrack,145.97,In Progress,24-01-21
+PROJ0483,AgroTech,220.66,completed,02-06-21
+PROJ0484,MediCore Systems,244.75,In Progress,17-11-23
+PROJ0485,insureNow,49.81,Cancelled,12-01-24
+PROJ0486,MediCore Systems ,124.15,On Hold,31-08-23
+PROJ0487,LogiTrack,119.05,in progress,03-09-21
+PROJ0488,PayQuick,117.45,completed,08-06-22
+PROJ0489,AgroTech,201.55,In Progress,30-09-23
+PROJ0490,smartgov,,in progress,30-04-23
+PROJ0491,globalbank ltd,99.57,In Progress,02-02-21
+PROJ0492,InsureNow,241.64,completed,27-11-21
+PROJ0493,insureNow,248.92,Completed,02-12-22
+PROJ0494,LOGITRACK,46.83,On Hold,25-11-24
+PROJ0495,LOGITRACK,85.91,In Progress,01-06-23
+PROJ0496,HealthFirst,29.79,Delayed,10-12-21
+PROJ0497,AgroTech,80.35,On Hold,29-12-22
+PROJ0498,EduSpark Inc,25.64,Delayed,09-02-23
+PROJ0499,BuildRight,36.65,completed,15-10-23
+PROJ0500,MediCore Systems,230.35,On Hold,23-12-23
+PROJ0501,MediaStream,73.29,Completed,29-01-22
+PROJ0502,LogiTrack,45.1,Cancelled,18-05-22
+PROJ0503,EduSpark Inc,30.9,On Hold,05-11-24
+PROJ0504,MediCore Systems,167.52,Cancelled,21-10-22
+PROJ0505,SmartGov,132.89,completed,10-02-25
+PROJ0506,PayQuick,19.53,On Hold,05-02-24
+PROJ0507,LOGITRACK,42.58,in progress,22-01-22
+PROJ0508,EduSpark Inc,202.74,In Progress,11-02-22
+PROJ0509,TravelNest,239.33,Delayed,15-12-24
+PROJ0510,PayQuick,5.14,Delayed,16-08-21
+PROJ0511,MediCore Systems ,72.54,Cancelled,01-09-24
+PROJ0512,smartgov,45.2,Delayed,04-03-21
+PROJ0513,insureNow,,On Hold,08-06-24
+PROJ0514,smartgov,13.51,in progress,23-07-24
+PROJ0515,EduSpark Inc,10.88,completed,03-02-24
+PROJ0516,BuildRight,240.75,In Progress,03-02-23
+PROJ0517,TravelNest,54.4,In Progress,26-06-23
+PROJ0518,HealthFirst,222.72,Cancelled,01-01-23
+PROJ0519,AutoDrive Co,110.62,Cancelled,27-04-24
+PROJ0520,GlobalBank Ltd,33.36,Cancelled,20-03-21
+PROJ0521,InsureNow,183.82,On Hold,12-05-23
+PROJ0522,GlobalBank Ltd,227.51,in progress,30-11-23
+PROJ0523,LogiTrack,130.32,completed,28-01-21
+PROJ0524,LOGITRACK,152.29,completed,24-02-22
+PROJ0525,HealthFirst,191.46,Cancelled,13-03-23
+PROJ0526,retailnest,242.62,In Progress,27-11-21
+PROJ0527,BuildRight,230.41,On Hold,04-01-22
+PROJ0528,AutoDrive Co ,85.03,Completed,01-12-24
+PROJ0529,RetailNest,160.34,Delayed,29-01-22
+PROJ0530,retailnest,68.57,On Hold,28-03-21
+PROJ0531,AgroTech,63.67,in progress,08-01-22
+PROJ0532,globalbank ltd,53.07,On Hold,20-11-22
+PROJ0533,LogiTrack,222.07,In Progress,29-03-25
+PROJ0534,MediaStream,170.88,On Hold,05-11-22
+PROJ0535,MediCore Systems ,12.04,Delayed,21-07-24
+PROJ0536,TravelNest,187.2,Completed,22-11-23
+PROJ0537,HealthFirst,54.18,completed,11-01-21
+PROJ0538,AgroTech,223.79,Cancelled,02-05-21
+PROJ0539,InsureNow,241.3,In Progress,12-03-25
+PROJ0540,MediCore Systems ,246.62,On Hold,23-12-22
+PROJ0541,AutoDrive Co ,162.68,Delayed,15-01-23
+PROJ0542,LogiTrack,135.5,Delayed,24-12-23
+PROJ0543,LOGITRACK,26.08,On Hold,25-02-25
+PROJ0544,RetailNest,73.71,Delayed,12-03-21
+PROJ0545,insureNow,80.34,Completed,27-04-23
+PROJ0546,BuildRight,192.16,In Progress,05-10-23
+PROJ0547,EduSpark Inc,12.79,completed,31-01-24
+PROJ0548,SmartGov,245.68,completed,23-03-21
+PROJ0549,GlobalBank Ltd,105.15,Cancelled,29-01-21
+PROJ0550,AutoDrive Co,36.62,in progress,10-10-21
+PROJ0551,MediCore Systems ,115.66,in progress,10-02-24
+PROJ0552,SmartGov,94.28,in progress,11-11-21
+PROJ0553,PayQuick,22.59,completed,07-07-24
+PROJ0554,SmartGov,182.14,On Hold,15-05-23
+PROJ0555,LOGITRACK,207.9,In Progress,15-12-24
+PROJ0556,SmartGov,146.17,Delayed,12-10-24
+PROJ0557,EduSpark Inc,202.87,In Progress,15-10-23
+PROJ0558,GlobalBank Ltd,143.73,On Hold,12-10-24
+PROJ0559,PayQuick,113.3,completed,09-01-21
+PROJ0560,InsureNow,147.19,in progress,10-04-21
+PROJ0561,EduSpark Inc,33.79,Completed,24-10-24
+PROJ0562,MediCore Systems,195.74,in progress,29-04-24
+PROJ0563,LOGITRACK,235.61,On Hold,29-04-22
+PROJ0564,LOGITRACK,32.22,Cancelled,10-03-24
+PROJ0565,GreenEnergy,110.58,On Hold,05-07-22
+PROJ0566,smartgov,52.06,Delayed,21-01-21
+PROJ0567,AutoDrive Co,72.56,in progress,23-02-22
+PROJ0568,smartgov,,Completed,05-04-24
+PROJ0569,AgroTech,216.58,Completed,05-05-21
+PROJ0570,GlobalBank Ltd,55.69,in progress,09-12-22
+PROJ0571,MediCore Systems,135.02,On Hold,21-03-21
+PROJ0572,LogiTrack,247.3,In Progress,20-03-21
+PROJ0573,SmartGov,133.58,On Hold,10-04-21
+PROJ0574,globalbank ltd,115.57,completed,28-08-21
+PROJ0575,insureNow,203.71,In Progress,26-01-24
+PROJ0576,MediCore Systems ,225.84,completed,12-12-22
+PROJ0577,RetailNest,196.44,On Hold,06-09-22
+PROJ0578,globalbank ltd,134.77,On Hold,23-06-24
+PROJ0579,LOGITRACK,131.09,Delayed,25-12-22
+PROJ0580,HealthFirst,48.18,In Progress,10-01-25
+PROJ0581,EduSpark Inc,100.79,On Hold,21-02-23
+PROJ0582,HealthFirst,47.47,completed,11-09-21
+PROJ0583,MediaStream,41.29,in progress,01-03-21
+PROJ0584,globalbank ltd,146,Delayed,21-05-23
+PROJ0585,AutoDrive Co,19.86,On Hold,13-02-22
+PROJ0586,LOGITRACK,158.19,On Hold,09-09-21
+PROJ0587,EduSpark Inc,46.54,Completed,14-12-24
+PROJ0588,GlobalBank Ltd,47.7,Delayed,30-01-21
+PROJ0589,PayQuick,149.76,completed,16-12-21
+PROJ0590,HealthFirst,212.28,Completed,24-06-22
+PROJ0591,TravelNest,212.33,completed,28-11-24
+PROJ0592,TravelNest,232.81,On Hold,30-10-22
+PROJ0593,InsureNow,104.38,Completed,30-07-21
+PROJ0594,GlobalBank Ltd,145.85,Cancelled,09-01-22
+PROJ0595,RetailNest,77.13,In Progress,24-02-22
+PROJ0596,insureNow,38.59,Delayed,04-06-22
+PROJ0597,GreenEnergy,68.41,in progress,08-04-22
+PROJ0598,HealthFirst,131.26,Cancelled,05-07-23
+PROJ0599,AgroTech,139.09,completed,03-03-21
+PROJ0600,smartgov,165.73,Delayed,18-11-23
+PROJ0601,EduSpark Inc,228.94,Delayed,28-07-23
+PROJ0602,MediaStream,97.35,Delayed,12-04-23
+PROJ0603,HealthFirst,35.46,Delayed,08-01-21
+PROJ0604,TravelNest,,Cancelled,14-09-22
+PROJ0605,GlobalBank Ltd,162.7,Cancelled,10-07-21
+PROJ0606,LogiTrack,,completed,14-06-23
+PROJ0607,retailnest,68.03,completed,27-07-24
+PROJ0608,EduSpark Inc,133.02,completed,28-03-23
+PROJ0609,InsureNow,242.39,On Hold,03-09-22
+PROJ0610,globalbank ltd,209.3,Completed,11-06-23
+PROJ0611,InsureNow,237.1,In Progress,20-10-21
+PROJ0612,SmartGov,67.7,Cancelled,06-05-23
+PROJ0613,MediCore Systems ,117.75,Completed,02-12-22
+PROJ0614,PayQuick,18.26,Cancelled,21-10-24
+PROJ0615,HealthFirst,236.77,in progress,10-09-23
+PROJ0616,globalbank ltd,247.78,completed,26-03-24
+PROJ0617,AgroTech,86.26,In Progress,16-07-23
+PROJ0618,AutoDrive Co ,119.65,In Progress,27-05-24
+PROJ0619,MediCore Systems ,164.7,Completed,19-11-23
+PROJ0620,MediCore Systems,195.48,in progress,02-05-23
+PROJ0621,AgroTech,71.63,Cancelled,27-05-21
+PROJ0622,globalbank ltd,39.54,Delayed,15-04-21
+PROJ0623,EduSpark Inc,115.42,Completed,08-10-21
+PROJ0624,MediCore Systems ,164.96,Completed,30-11-22
+PROJ0625,insureNow,199.45,Completed,30-10-21
+PROJ0626,retailnest,77.85,In Progress,20-03-23
+PROJ0627,smartgov,195.89,In Progress,30-12-23
+PROJ0628,AutoDrive Co,49.68,completed,23-12-23
+PROJ0629,AutoDrive Co,138.42,completed,03-03-22
+PROJ0630,InsureNow,107.29,In Progress,24-06-23
+PROJ0631,AutoDrive Co ,122.31,Cancelled,08-05-23
+PROJ0632,AutoDrive Co,17.53,Completed,31-08-23
+PROJ0633,GlobalBank Ltd,68.04,On Hold,10-09-23
+PROJ0634,AutoDrive Co,155.53,On Hold,04-04-23
+PROJ0635,MediCore Systems ,83.64,Completed,12-12-22
+PROJ0636,SmartGov,132.97,Cancelled,09-11-22
+PROJ0637,BuildRight,155.85,In Progress,07-07-21
+PROJ0638,retailnest,189.38,completed,26-02-25
+PROJ0639,EduSpark Inc,114.67,In Progress,08-07-22
+PROJ0640,RetailNest,93.75,completed,19-08-22
+PROJ0641,TravelNest,49.1,On Hold,25-08-23
+PROJ0642,InsureNow,211.87,In Progress,30-12-21
+PROJ0643,InsureNow,197.88,Completed,10-05-24
+PROJ0644,HealthFirst,26.78,Cancelled,02-09-24
+PROJ0645,insureNow,174.13,Cancelled,14-02-21
+PROJ0646,AutoDrive Co,137.99,In Progress,02-05-22
+PROJ0647,AutoDrive Co ,72.08,In Progress,11-05-24
+PROJ0648,TravelNest,186.75,On Hold,15-09-23
+PROJ0649,HealthFirst,201.99,Delayed,13-01-23
+PROJ0650,InsureNow,138.51,In Progress,09-06-24
+PROJ0651,HealthFirst,53.07,Delayed,23-03-22
+PROJ0652,InsureNow,199.48,in progress,11-09-22
+PROJ0653,HealthFirst,98.57,Cancelled,20-06-23
+PROJ0654,retailnest,203.47,Cancelled,30-05-22
+PROJ0655,AgroTech,206.58,in progress,15-11-24
+PROJ0656,InsureNow,97.27,In Progress,17-07-22
+PROJ0657,insureNow,68.81,in progress,18-10-21
+PROJ0658,EduSpark Inc,228.4,In Progress,12-06-21
+PROJ0659,BuildRight,155.53,Cancelled,29-06-23
+PROJ0660,TravelNest,79.19,completed,25-10-24
+PROJ0661,BuildRight,142.1,In Progress,29-08-22
+PROJ0662,TravelNest,6.93,Cancelled,01-03-24
+PROJ0663,LogiTrack,76.71,In Progress,23-01-22
+PROJ0664,GlobalBank Ltd,180.94,Cancelled,25-04-24
+PROJ0665,EduSpark Inc,97.22,In Progress,27-07-22
+PROJ0666,RetailNest,127.91,In Progress,29-09-24
+PROJ0667,TravelNest,212.16,Delayed,15-02-23
+PROJ0668,PayQuick,30.09,On Hold,31-01-21
+PROJ0669,TravelNest,239.27,completed,31-03-22
+PROJ0670,RetailNest,184.68,Completed,15-01-22
+PROJ0671,MediaStream,199.75,On Hold,13-08-22
+PROJ0672,AutoDrive Co ,169.06,completed,23-03-23
+PROJ0673,EduSpark Inc,218.94,completed,26-03-25
+PROJ0674,SmartGov,239.38,On Hold,12-05-22
+PROJ0675,AutoDrive Co ,239.75,Delayed,01-12-22
+PROJ0676,AutoDrive Co,77.16,On Hold,04-03-25
+PROJ0677,SmartGov,190.58,On Hold,10-02-22
+PROJ0678,MediCore Systems,79.7,in progress,17-11-22
+PROJ0679,PayQuick,215.5,Cancelled,08-04-24
+PROJ0680,globalbank ltd,45.78,On Hold,08-04-21
+PROJ0681,MediCore Systems,238.02,Delayed,14-02-24
+PROJ0682,EduSpark Inc,52.7,In Progress,24-12-21
+PROJ0683,MediCore Systems,234.44,Delayed,24-02-25
+PROJ0684,InsureNow,247.16,Completed,09-09-22
+PROJ0685,insureNow,54.32,In Progress,11-06-21
+PROJ0686,LogiTrack,21.93,In Progress,22-05-24
+PROJ0687,AutoDrive Co ,179.13,Delayed,04-11-21
+PROJ0688,PayQuick,123.67,Delayed,29-08-22
+PROJ0689,EduSpark Inc,,On Hold,28-05-21
+PROJ0690,HealthFirst,45.5,On Hold,07-07-23
+PROJ0691,smartgov,197.54,Delayed,17-02-22
+PROJ0692,AutoDrive Co ,248.06,completed,19-07-21
+PROJ0693,AgroTech,13.76,On Hold,01-05-24
+PROJ0694,SmartGov,31.4,in progress,24-02-22
+PROJ0695,PayQuick,247.56,Completed,27-03-24
+PROJ0696,MediaStream,81.21,Completed,20-04-24
+PROJ0697,globalbank ltd,53.31,in progress,14-11-22
+PROJ0698,AutoDrive Co,229.56,Delayed,04-02-25
+PROJ0699,LogiTrack,29.75,in progress,28-09-21
+PROJ0700,EduSpark Inc,93.68,Cancelled,07-09-23
+PROJ0701,AutoDrive Co ,202.61,In Progress,30-03-24
+PROJ0702,TravelNest,98.79,On Hold,22-05-22
+PROJ0703,GlobalBank Ltd,185.88,On Hold,06-11-24
+PROJ0704,AutoDrive Co ,5.46,completed,23-01-22
+PROJ0705,insureNow,249.45,Delayed,17-10-24
+PROJ0706,BuildRight,50.58,Cancelled,25-08-22
+PROJ0707,MediaStream,146.42,Cancelled,14-08-22
+PROJ0708,HealthFirst,153.44,In Progress,15-10-23
+PROJ0709,globalbank ltd,136.5,completed,31-07-23
+PROJ0710,GlobalBank Ltd,44.4,in progress,29-08-23
+PROJ0711,smartgov,18.25,On Hold,07-07-21
+PROJ0712,AgroTech,36.45,In Progress,27-03-22
+PROJ0713,AutoDrive Co,178.9,Completed,17-10-23
+PROJ0714,AgroTech,224.06,completed,04-05-22
+PROJ0715,AutoDrive Co ,156.69,Cancelled,28-03-25
+PROJ0716,TravelNest,231.71,Completed,12-03-22
+PROJ0717,AgroTech,217.61,Delayed,09-12-21
+PROJ0718,globalbank ltd,160.28,Completed,13-04-24
+PROJ0719,InsureNow,151.96,Delayed,01-08-22
+PROJ0720,TravelNest,35.19,in progress,22-04-24
+PROJ0721,insureNow,145.48,Delayed,13-10-24
+PROJ0722,GreenEnergy,188.58,Delayed,08-12-21
+PROJ0723,AutoDrive Co,243.37,in progress,20-05-22
+PROJ0724,PayQuick,116.89,Delayed,18-05-22
+PROJ0725,smartgov,147.73,Cancelled,09-10-22
+PROJ0726,MediaStream,172.53,In Progress,30-07-24
+PROJ0727,smartgov,248.66,completed,05-03-23
+PROJ0728,retailnest,33.3,completed,21-08-24
+PROJ0729,GlobalBank Ltd,92.94,Completed,24-07-21
+PROJ0730,MediaStream,138.08,In Progress,16-06-22
+PROJ0731,EduSpark Inc,5.68,Delayed,11-11-21
+PROJ0732,BuildRight,13.5,In Progress,04-04-22
+PROJ0733,globalbank ltd,240.58,On Hold,18-10-21
+PROJ0734,MediCore Systems,133.17,completed,06-10-22
+PROJ0735,TravelNest,35.66,On Hold,16-02-23
+PROJ0736,BuildRight,63.83,On Hold,01-10-24
+PROJ0737,GreenEnergy,14.45,Cancelled,10-10-22
+PROJ0738,GreenEnergy,150.9,Delayed,12-08-23
+PROJ0739,insureNow,60.51,In Progress,12-01-22
+PROJ0740,LOGITRACK,47.3,Delayed,20-04-23
+PROJ0741,insureNow,20.58,Delayed,04-06-21
+PROJ0742,GlobalBank Ltd,213.97,Delayed,29-06-22
+PROJ0743,SmartGov,141.74,Delayed,28-06-22
+PROJ0744,SmartGov,22.57,completed,11-02-23
+PROJ0745,EduSpark Inc,98.93,Delayed,02-02-22
+PROJ0746,LogiTrack,134.08,In Progress,16-09-23
+PROJ0747,MediCore Systems ,13.43,Delayed,19-11-24
+PROJ0748,AgroTech,62.74,Delayed,21-12-22
+PROJ0749,EduSpark Inc,159.82,Completed,21-08-24
+PROJ0750,RetailNest,114.4,On Hold,15-02-24
+PROJ0751,MediaStream,89.37,completed,15-08-24
+PROJ0752,BuildRight,106.24,Delayed,12-07-24
+PROJ0753,globalbank ltd,5.7,in progress,30-04-21
+PROJ0754,AutoDrive Co ,235.87,completed,10-06-22
+PROJ0755,HealthFirst,32.44,Completed,08-05-23
+PROJ0756,HealthFirst,33.65,Delayed,08-11-21
+PROJ0757,insureNow,101.3,Completed,24-02-22
+PROJ0758,retailnest,36.75,Cancelled,22-04-21
+PROJ0759,smartgov,74.84,Cancelled,26-01-21
+PROJ0760,AgroTech,41.48,In Progress,13-03-25
+PROJ0761,smartgov,138.51,In Progress,19-05-24
+PROJ0762,smartgov,81.08,Completed,17-02-24
+PROJ0763,MediaStream,242.56,In Progress,16-06-23
+PROJ0764,PayQuick,169.89,On Hold,23-10-22
+PROJ0765,GreenEnergy,156.31,Completed,27-04-21
+PROJ0766,GreenEnergy,133.68,In Progress,17-12-23
+PROJ0767,GreenEnergy,169.84,Cancelled,23-05-21
+PROJ0768,AutoDrive Co ,68.78,Completed,29-12-23
+PROJ0769,InsureNow,123.39,Completed,02-01-24
+PROJ0770,InsureNow,247.57,Completed,22-04-22
+PROJ0771,MediaStream,176.74,in progress,07-11-23
+PROJ0772,BuildRight,197.55,On Hold,17-10-23
+PROJ0773,TravelNest,152.79,Cancelled,14-01-24
+PROJ0774,retailnest,113.72,In Progress,12-06-21
+PROJ0775,GreenEnergy,10.3,completed,08-12-23
+PROJ0776,retailnest,221.1,In Progress,21-09-21
+PROJ0777,AutoDrive Co,171.99,Completed,02-08-24
+PROJ0778,insureNow,8.4,Cancelled,05-08-21
+PROJ0779,smartgov,234.62,in progress,09-07-23
+PROJ0780,PayQuick,,In Progress,22-01-21
+PROJ0781,insureNow,100.38,Completed,02-04-21
+PROJ0782,AutoDrive Co ,162.28,Delayed,07-05-23
+PROJ0783,LogiTrack,187.4,In Progress,19-02-24
+PROJ0784,smartgov,188.59,completed,24-01-21
+PROJ0785,insureNow,50.63,Completed,03-01-25
+PROJ0786,RetailNest,,in progress,31-05-21
+PROJ0787,insureNow,130.26,In Progress,29-12-24
+PROJ0788,BuildRight,137.02,in progress,05-09-22
+PROJ0789,retailnest,133.4,Completed,28-01-25
+PROJ0790,MediaStream,90.89,Cancelled,14-04-24
+PROJ0791,EduSpark Inc,139.62,in progress,09-02-21
+PROJ0792,globalbank ltd,196.79,In Progress,26-10-22
+PROJ0793,InsureNow,7.84,Cancelled,20-07-22
+PROJ0794,EduSpark Inc,151.4,On Hold,27-10-23
+PROJ0795,EduSpark Inc,222.55,completed,20-04-21
+PROJ0796,PayQuick,135.9,Cancelled,12-03-24
+PROJ0797,GreenEnergy,155.19,Delayed,24-01-22
+PROJ0798,HealthFirst,233.85,Completed,16-06-24
+PROJ0799,retailnest,196.58,Completed,18-12-24
+PROJ0800,insureNow,141.01,completed,15-12-24

@@ -1,0 +1,2501 @@
+Ticket_ID,Employee_ID,Client_Name,Priority,Resolution_Days,Assigned_Team,Satisfaction_Score
+TKT00001,EMP1199,LOGITRACK,Critical,4.3,Team Alpha,2.8
+TKT00002,EMP0776,TravelNest,Low,6.9,Team Beta,2.5
+TKT00003,EMP0767,smartgov,medium,12.3,Team Alpha,3.5
+TKT00004,EMP0230,smartgov,Medium,19.9,team beta,1.1
+TKT00005,EMP1060,LogiTrack,high,14.9,Team Delta,2
+TKT00006,EMP1042,EduSpark Inc,CRITICAL,18,Team Beta,4.6
+TKT00007,EMP0997,retailnest,Medium,11.3,Team Beta,4
+TKT00008,EMP0890,SmartGov,medium,6.3,Team Alpha,4.6
+TKT00009,EMP0195,AgroTech,CRITICAL,5.9,Team Gamma,2.7
+TKT00010,EMP0018,EduSpark Inc,medium,26.5,Team Beta,4.9
+TKT00011,EMP0273,LOGITRACK,medium,21.3,Team Beta,2.1
+TKT00012,EMP0481,AutoDrive Co ,High,,Team Alpha,4.3
+TKT00013,EMP0015,InsureNow,high,24,Team Gamma,1.8
+TKT00014,EMP0116,SmartGov,CRITICAL,9.7,Team Alpha,4.8
+TKT00015,EMP1155,LogiTrack,medium,29.1,Team Gamma,3.1
+TKT00016,EMP0242,MediCore Systems,Critical,26.2,Team Gamma,3
+TKT00017,EMP0920,smartgov,Critical,13,team beta,2.3
+TKT00018,EMP0695,TravelNest,medium,3.2,Team Delta,1.4
+TKT00019,EMP1197,LOGITRACK,medium,29.1,Team Gamma,4.9
+TKT00020,EMP0031,HealthFirst,CRITICAL,29.7,Team Beta,1.4
+TKT00021,EMP1388,GreenEnergy,medium,15.6,team beta,3.2
+TKT00022,EMP0667,EduSpark Inc,Critical,19.1,Team Beta,2.2
+TKT00023,EMP0741,PayQuick,high,26.7,Team Alpha,3.2
+TKT00024,EMP0863,HealthFirst,Low,29.7,team beta,4.6
+TKT00025,EMP0851,MediCore Systems,Low,15.2,Team Gamma ,3.2
+TKT00026,EMP0773,GreenEnergy,high,14.7,Team Gamma,2.7
+TKT00027,EMP1103,MediCore Systems ,CRITICAL,18.9,Team Gamma,4.8
+TKT00028,EMP1170,RetailNest,High,23.2,Team Alpha,1.9
+TKT00029,EMP1191,SmartGov,High,29.6,Team Beta,2.3
+TKT00030,EMP0077,PayQuick,Medium,8.4,Team Gamma ,2.1
+TKT00031,EMP1444,globalbank ltd,High,15.1,Team Gamma,1.3
+TKT00032,EMP1345,RetailNest,medium,6.5,team beta,1.6
+TKT00033,EMP0504,HealthFirst,High,5.8,Team Delta,3.2
+TKT00034,EMP0653,PayQuick,high,29.6,Team Beta,4
+TKT00035,EMP1416,AutoDrive Co ,High,6.4,Team Gamma ,1.1
+TKT00036,EMP0844,MediCore Systems,CRITICAL,6.2,Team Alpha,4.7
+TKT00037,EMP0891,LogiTrack,CRITICAL,13.2,Team Beta,3
+TKT00038,EMP0040,SmartGov,medium,,Team Alpha,2.9
+TKT00039,EMP0511,smartgov,CRITICAL,22.3,Team Alpha,1.2
+TKT00040,EMP0344,LogiTrack,CRITICAL,13,Team Delta,4.7
+TKT00041,EMP0108,AgroTech,medium,24.4,team beta,1.9
+TKT00042,EMP1167,TravelNest,CRITICAL,2.1,Team Delta,2.9
+TKT00043,EMP0446,PayQuick,Critical,29.7,Team Beta,3.9
+TKT00044,EMP0344,EduSpark Inc,CRITICAL,27.1,Team Alpha,1.4
+TKT00045,EMP0449,PayQuick,CRITICAL,10.9,Team Delta,4.8
+TKT00046,EMP0311,globalbank ltd,Medium,23.4,Team Alpha,4.3
+TKT00047,EMP1130,PayQuick,medium,9.8,Team Alpha,1.7
+TKT00048,EMP0670,MediCore Systems,CRITICAL,22.6,Team Gamma ,3.1
+TKT00049,EMP0032,MediaStream,medium,14.5,Team Gamma,4.3
+TKT00050,EMP0429,PayQuick,Medium,18,Team Alpha,2
+TKT00051,EMP0619,smartgov,high,19.4,Team Alpha,3.2
+TKT00052,EMP0958,GreenEnergy,Critical,19.8,Team Alpha,1.9
+TKT00053,EMP1033,TravelNest,Critical,19.1,Team Beta,1.4
+TKT00054,EMP0697,RetailNest,Medium,27.9,team beta,4
+TKT00055,EMP1166,SmartGov,high,9.8,Team Delta,2.7
+TKT00056,EMP0413,MediCore Systems,high,19.6,Team Beta,3.5
+TKT00057,EMP0168,SmartGov,high,29.9,Team Gamma,3.7
+TKT00058,EMP0958,AutoDrive Co,Medium,18.3,Team Alpha,1.2
+TKT00059,EMP1386,globalbank ltd,Critical,,Team Alpha,2.1
+TKT00060,EMP0288,RetailNest,medium,8.2,Team Alpha,3
+TKT00061,EMP0332,TravelNest,High,20.2,team beta,2.2
+TKT00062,EMP0967,BuildRight,high,18,Team Alpha,4.4
+TKT00063,EMP1341,MediCore Systems,CRITICAL,13.7,Team Alpha,4.4
+TKT00064,EMP0560,MediaStream,Critical,1.6,team beta,1.8
+TKT00065,EMP1258,MediCore Systems,Low,29.6,Team Beta,3.5
+TKT00066,EMP1003,MediCore Systems,medium,23.4,Team Alpha,1.2
+TKT00067,EMP1221,GreenEnergy,Critical,10,Team Gamma,1.3
+TKT00068,EMP1072,MediCore Systems ,High,12.2,Team Gamma ,3.9
+TKT00069,EMP0752,SmartGov,medium,29.1,team beta,3.8
+TKT00070,EMP0392,InsureNow,High,25.9,Team Alpha,3.7
+TKT00071,EMP0141,EduSpark Inc,Medium,19,Team Alpha,
+TKT00072,EMP1497,AutoDrive Co ,High,,Team Beta,4.3
+TKT00073,EMP0107,PayQuick,Medium,18.4,Team Alpha,1.6
+TKT00074,EMP1340,RetailNest,Medium,21.6,Team Alpha,2.8
+TKT00075,EMP1354,GlobalBank Ltd,CRITICAL,3.9,team beta,2.7
+TKT00076,EMP0789,BuildRight,CRITICAL,9.3,Team Gamma ,4.7
+TKT00077,EMP1445,InsureNow,High,18.1,Team Delta,3.8
+TKT00078,EMP0938,HealthFirst,Critical,5,Team Alpha,1.2
+TKT00079,EMP0354,EduSpark Inc,High,23.2,Team Alpha,1.4
+TKT00080,EMP0126,AutoDrive Co,high,12.6,Team Alpha,3.3
+TKT00081,EMP0547,InsureNow,Medium,13.1,Team Alpha,3.3
+TKT00082,EMP0952,MediCore Systems ,Medium,1.2,team beta,3
+TKT00083,EMP1035,HealthFirst,Low,2.3,Team Delta,1.8
+TKT00084,EMP1018,AutoDrive Co,medium,5.2,Team Beta,2.2
+TKT00085,EMP0146,AgroTech,medium,16.6,Team Delta,3.6
+TKT00086,EMP0875,RetailNest,Critical,17.7,Team Delta,1.2
+TKT00087,EMP0370,AutoDrive Co,medium,20.9,Team Gamma,2.7
+TKT00088,EMP1208,SmartGov,High,10.3,Team Delta,2.4
+TKT00089,EMP1277,InsureNow,Critical,21.7,Team Gamma,1.9
+TKT00090,EMP1369,SmartGov,Low,26.3,Team Gamma,2.6
+TKT00091,EMP0738,LogiTrack,Medium,1.5,Team Gamma ,2.8
+TKT00092,EMP0530,HealthFirst,medium,11.9,Team Gamma,4.3
+TKT00093,EMP1178,MediaStream,high,2,Team Alpha,1.4
+TKT00094,EMP1329,RetailNest,Critical,8.4,Team Alpha,1.9
+TKT00095,EMP1394,retailnest,Critical,20.1,Team Alpha,2.1
+TKT00096,EMP1003,GreenEnergy,CRITICAL,4.4,Team Gamma,1.8
+TKT00097,EMP0189,TravelNest,CRITICAL,19.8,Team Gamma,3.2
+TKT00098,EMP1224,PayQuick,Critical,27,Team Gamma ,
+TKT00099,EMP1230,AutoDrive Co ,Low,21.8,team beta,1
+TKT00100,EMP1047,retailnest,CRITICAL,23.6,Team Alpha,2.8
+TKT00101,EMP1113,LOGITRACK,CRITICAL,,Team Gamma,3.8
+TKT00102,EMP0822,AutoDrive Co,high,25.3,Team Beta,1.2
+TKT00103,EMP0613,SmartGov,CRITICAL,4.7,Team Beta,4.3
+TKT00104,EMP1228,LogiTrack,High,5.1,Team Alpha,
+TKT00105,EMP0325,smartgov,Medium,15.1,Team Gamma ,4.1
+TKT00106,EMP0198,MediCore Systems,Low,20.3,Team Beta,4.9
+TKT00107,EMP1001,AutoDrive Co,high,23.9,team beta,4.8
+TKT00108,EMP0456,GreenEnergy,medium,19.2,Team Beta,1.3
+TKT00109,EMP1373,MediaStream,CRITICAL,21.7,Team Alpha,
+TKT00110,EMP1423,LogiTrack,Critical,18.2,Team Delta,1.1
+TKT00111,EMP1264,GlobalBank Ltd,CRITICAL,8.1,team beta,4.8
+TKT00112,EMP0103,smartgov,Medium,,Team Alpha,4
+TKT00113,EMP0859,GreenEnergy,medium,19.6,team beta,2.7
+TKT00114,EMP1188,MediCore Systems ,High,23.7,Team Delta,2.4
+TKT00115,EMP0370,GreenEnergy,High,,team beta,5
+TKT00116,EMP0865,AutoDrive Co ,high,20,team beta,4.5
+TKT00117,EMP1095,smartgov,CRITICAL,1.9,Team Beta,3.9
+TKT00118,EMP1075,BuildRight,Low,22.6,team beta,4.7
+TKT00119,EMP0446,LOGITRACK,Medium,7.4,Team Beta,3.3
+TKT00120,EMP0477,SmartGov,Critical,15.3,Team Gamma ,4.3
+TKT00121,EMP0660,PayQuick,medium,19.9,team beta,1.5
+TKT00122,EMP0521,globalbank ltd,Low,6.1,Team Delta,4.4
+TKT00123,EMP0968,RetailNest,Critical,4.6,Team Alpha,1.7
+TKT00124,EMP0103,GreenEnergy,CRITICAL,19.1,Team Alpha,1.1
+TKT00125,EMP1490,insureNow,high,14.9,Team Beta,1.4
+TKT00126,EMP1325,EduSpark Inc,Critical,6.8,Team Alpha,4.9
+TKT00127,EMP1317,SmartGov,CRITICAL,,Team Alpha,1.2
+TKT00128,EMP0480,BuildRight,high,18.8,Team Gamma ,3.3
+TKT00129,EMP0340,globalbank ltd,medium,2.1,Team Gamma,4.8
+TKT00130,EMP1047,LOGITRACK,High,1.4,Team Delta,3.3
+TKT00131,EMP0050,MediaStream,Low,15.7,Team Delta,4.9
+TKT00132,EMP0190,smartgov,High,,Team Gamma,3.8
+TKT00133,EMP0416,GlobalBank Ltd,CRITICAL,24,Team Delta,3.7
+TKT00134,EMP1374,SmartGov,Low,10,team beta,3.4
+TKT00135,EMP0571,retailnest,CRITICAL,19.8,team beta,1.8
+TKT00136,EMP0233,globalbank ltd,CRITICAL,12.4,Team Alpha,3.6
+TKT00137,EMP0847,retailnest,medium,21.4,team beta,2.9
+TKT00138,EMP0259,GlobalBank Ltd,Critical,25,Team Gamma ,3.9
+TKT00139,EMP0185,BuildRight,CRITICAL,,Team Alpha,1.7
+TKT00140,EMP0394,retailnest,Low,15,Team Alpha,2.2
+TKT00141,EMP0699,HealthFirst,High,8.4,Team Gamma,1.8
+TKT00142,EMP1011,LOGITRACK,Medium,9.8,Team Delta,3.1
+TKT00143,EMP0672,GlobalBank Ltd,High,22.2,Team Beta,2.2
+TKT00144,EMP0119,insureNow,Low,14.8,Team Beta,2.5
+TKT00145,EMP0128,smartgov,High,6.8,Team Gamma ,3.4
+TKT00146,EMP0992,globalbank ltd,Low,21.9,Team Alpha,2
+TKT00147,EMP0416,LOGITRACK,CRITICAL,24.2,Team Gamma,3.8
+TKT00148,EMP0922,retailnest,Low,23.9,Team Alpha,2.6
+TKT00149,EMP0125,globalbank ltd,Medium,9.3,Team Beta,5
+TKT00150,EMP0327,EduSpark Inc,medium,,Team Beta,3.7
+TKT00151,EMP1061,PayQuick,Critical,24.3,team beta,2.5
+TKT00152,EMP0320,smartgov,high,24,team beta,2
+TKT00153,EMP1223,PayQuick,CRITICAL,25.9,Team Gamma ,2.8
+TKT00154,EMP0900,LogiTrack,Low,28.5,team beta,1.5
+TKT00155,EMP0397,LOGITRACK,Low,2.8,Team Gamma ,1.9
+TKT00156,EMP0176,EduSpark Inc,CRITICAL,17.5,Team Alpha,1.5
+TKT00157,EMP0742,InsureNow,CRITICAL,8.9,Team Gamma ,2.1
+TKT00158,EMP1043,MediaStream,Low,26.3,Team Alpha,2.5
+TKT00159,EMP1290,GlobalBank Ltd,CRITICAL,,Team Gamma,1.4
+TKT00160,EMP0320,HealthFirst,CRITICAL,18.7,Team Alpha,3.8
+TKT00161,EMP0585,TravelNest,High,25,Team Beta,3.7
+TKT00162,EMP0792,insureNow,high,13.5,Team Alpha,4.7
+TKT00163,EMP0741,LOGITRACK,Medium,18.2,Team Beta,
+TKT00164,EMP1176,globalbank ltd,Medium,24.2,Team Gamma,1.9
+TKT00165,EMP0572,insureNow,CRITICAL,17.2,Team Beta,1
+TKT00166,EMP0874,GlobalBank Ltd,CRITICAL,23.3,Team Beta,2.9
+TKT00167,EMP0309,AutoDrive Co ,Medium,12.2,Team Beta,3.4
+TKT00168,EMP0023,EduSpark Inc,High,12.6,Team Alpha,1.7
+TKT00169,EMP1381,GlobalBank Ltd,High,8.9,Team Gamma,3.5
+TKT00170,EMP1273,LogiTrack,CRITICAL,9.7,Team Gamma,3
+TKT00171,EMP0765,MediaStream,High,10.1,Team Alpha,1.2
+TKT00172,EMP0512,RetailNest,Medium,16.1,Team Beta,3.9
+TKT00173,EMP0092,MediCore Systems,Medium,28.7,team beta,1.7
+TKT00174,EMP1420,MediCore Systems,medium,7,Team Gamma ,2.3
+TKT00175,EMP0098,InsureNow,Critical,19.6,Team Alpha,2.4
+TKT00176,EMP0712,LogiTrack,high,3,Team Alpha,3.7
+TKT00177,EMP0876,AutoDrive Co,Low,9.1,Team Alpha,3.1
+TKT00178,EMP1125,insureNow,Low,27.4,Team Gamma,1.7
+TKT00179,EMP0319,LogiTrack,High,28.1,team beta,2.9
+TKT00180,EMP0728,AgroTech,medium,4.3,Team Delta,2.2
+TKT00181,EMP0827,AutoDrive Co,medium,7.4,team beta,2.9
+TKT00182,EMP0300,MediCore Systems,high,18.7,Team Gamma ,5
+TKT00183,EMP0922,insureNow,Critical,24,Team Gamma ,4.7
+TKT00184,EMP0022,SmartGov,Critical,16.9,Team Beta,2
+TKT00185,EMP0805,HealthFirst,CRITICAL,21.8,Team Delta,3.4
+TKT00186,EMP0289,InsureNow,High,2,Team Gamma,4.2
+TKT00187,EMP0411,MediCore Systems,Low,28.4,Team Alpha,3.6
+TKT00188,EMP0670,SmartGov,Critical,20.2,Team Delta,1.4
+TKT00189,EMP0147,MediCore Systems ,Low,21.3,Team Alpha,4
+TKT00190,EMP0834,InsureNow,High,8.7,Team Alpha,2.3
+TKT00191,EMP1427,TravelNest,Low,2.3,team beta,3.9
+TKT00192,EMP0856,AgroTech,high,10.3,Team Gamma,3.1
+TKT00193,EMP1112,RetailNest,high,28.1,Team Alpha,2.5
+TKT00194,EMP0388,insureNow,high,13.5,Team Alpha,2
+TKT00195,EMP0974,AutoDrive Co,Medium,9.7,Team Delta,2.6
+TKT00196,EMP1041,GreenEnergy,High,8.9,Team Gamma ,4.4
+TKT00197,EMP0603,PayQuick,Critical,11.5,team beta,1.8
+TKT00198,EMP0066,globalbank ltd,Critical,13.3,Team Gamma,1.5
+TKT00199,EMP1191,AutoDrive Co,High,18,Team Beta,3.1
+TKT00200,EMP0984,PayQuick,High,1,Team Delta,2.6
+TKT00201,EMP1071,retailnest,Critical,11.8,Team Alpha,
+TKT00202,EMP0164,insureNow,Low,,Team Beta,3.9
+TKT00203,EMP0321,InsureNow,medium,,team beta,1.4
+TKT00204,EMP0579,BuildRight,high,29.5,Team Gamma,2.4
+TKT00205,EMP0688,PayQuick,Low,24.4,Team Gamma ,4.1
+TKT00206,EMP0249,GlobalBank Ltd,Medium,5.4,Team Beta,3.1
+TKT00207,EMP0538,GlobalBank Ltd,Low,26.7,Team Gamma,4.4
+TKT00208,EMP0671,insureNow,Medium,24.5,Team Beta,4.6
+TKT00209,EMP0249,AutoDrive Co,High,15.9,Team Delta,2.6
+TKT00210,EMP1446,LogiTrack,Critical,,Team Alpha,4.6
+TKT00211,EMP0350,LogiTrack,medium,9.6,Team Beta,3.9
+TKT00212,EMP0176,RetailNest,Medium,21.4,team beta,4.3
+TKT00213,EMP1361,LogiTrack,medium,3.1,Team Delta,4.5
+TKT00214,EMP1035,GreenEnergy,High,4.4,Team Alpha,2.6
+TKT00215,EMP0967,BuildRight,medium,23.3,Team Beta,1.7
+TKT00216,EMP0977,RetailNest,Critical,6.1,Team Alpha,2.9
+TKT00217,EMP1054,EduSpark Inc,Medium,2.7,team beta,2.2
+TKT00218,EMP1190,EduSpark Inc,Medium,18.7,Team Gamma ,3.4
+TKT00219,EMP0416,BuildRight,CRITICAL,3.4,Team Gamma ,1.2
+TKT00220,EMP0839,RetailNest,CRITICAL,12.9,Team Gamma,4.9
+TKT00221,EMP0514,GreenEnergy,medium,27.7,Team Delta,3.1
+TKT00222,EMP0727,GlobalBank Ltd,High,20.9,Team Alpha,2.6
+TKT00223,EMP0780,RetailNest,high,2.6,team beta,1.1
+TKT00224,EMP0013,InsureNow,Low,2.7,Team Alpha,3.2
+TKT00225,EMP0468,AutoDrive Co,medium,13.8,Team Beta,1
+TKT00226,EMP0824,GreenEnergy,high,8.9,Team Delta,1.3
+TKT00227,EMP0261,MediCore Systems,Low,11.7,Team Beta,3.9
+TKT00228,EMP0587,HealthFirst,high,23.4,team beta,4.5
+TKT00229,EMP0262,globalbank ltd,medium,19.4,Team Alpha,1.7
+TKT00230,EMP0575,MediaStream,Critical,,Team Beta,2.8
+TKT00231,EMP0718,HealthFirst,Critical,20,Team Gamma ,1.9
+TKT00232,EMP1067,AutoDrive Co ,Critical,27.9,Team Beta,1.8
+TKT00233,EMP0587,AutoDrive Co ,medium,12.9,Team Gamma ,4.8
+TKT00234,EMP0120,MediCore Systems,Low,28.7,Team Alpha,3.4
+TKT00235,EMP1377,retailnest,high,17.7,team beta,4.5
+TKT00236,EMP0454,InsureNow,Low,18.6,Team Delta,4.5
+TKT00237,EMP0228,SmartGov,medium,22,Team Alpha,4
+TKT00238,EMP0121,GlobalBank Ltd,CRITICAL,22.6,Team Gamma,3.9
+TKT00239,EMP1416,MediCore Systems ,high,8.2,Team Gamma ,1.1
+TKT00240,EMP1166,HealthFirst,high,12.3,Team Gamma,1.1
+TKT00241,EMP0741,LOGITRACK,medium,3.5,Team Beta,2.7
+TKT00242,EMP0409,MediCore Systems,Low,14.2,Team Gamma ,4.6
+TKT00243,EMP0438,GreenEnergy,medium,3.1,Team Gamma ,3.6
+TKT00244,EMP1275,BuildRight,High,3.2,Team Delta,1.3
+TKT00245,EMP1324,HealthFirst,Low,6.8,Team Alpha,4.4
+TKT00246,EMP0314,PayQuick,Medium,2.3,Team Beta,2.5
+TKT00247,EMP0095,EduSpark Inc,High,14,Team Delta,1.3
+TKT00248,EMP0299,insureNow,medium,22.6,Team Beta,4.1
+TKT00249,EMP1460,MediaStream,Low,5.1,Team Alpha,3.6
+TKT00250,EMP1300,SmartGov,Critical,18.7,Team Alpha,1
+TKT00251,EMP0683,SmartGov,CRITICAL,5.8,team beta,3.2
+TKT00252,EMP0401,EduSpark Inc,Critical,16.2,team beta,3.9
+TKT00253,EMP0264,insureNow,medium,6.1,team beta,2.1
+TKT00254,EMP0310,MediaStream,Critical,18.9,Team Beta,3.5
+TKT00255,EMP1341,AgroTech,high,12.3,Team Alpha,2.4
+TKT00256,EMP0425,globalbank ltd,High,17.8,Team Alpha,2.2
+TKT00257,EMP0522,MediCore Systems,CRITICAL,14.7,Team Alpha,4.7
+TKT00258,EMP0469,LogiTrack,CRITICAL,23.9,Team Alpha,4.5
+TKT00259,EMP0346,MediaStream,Low,2.6,Team Gamma ,4.9
+TKT00260,EMP0404,AutoDrive Co ,CRITICAL,12.4,Team Gamma,1.1
+TKT00261,EMP0735,TravelNest,Critical,4.3,Team Gamma ,2.2
+TKT00262,EMP0657,LogiTrack,High,2,Team Delta,1.6
+TKT00263,EMP0591,AgroTech,High,23,team beta,3.4
+TKT00264,EMP0624,AgroTech,Low,21.4,Team Alpha,1.5
+TKT00265,EMP1009,AutoDrive Co ,high,20.8,Team Delta,3.8
+TKT00266,EMP0414,MediCore Systems,high,12.6,Team Alpha,1.7
+TKT00267,EMP1317,InsureNow,High,16.5,Team Gamma,1.4
+TKT00268,EMP0706,GlobalBank Ltd,CRITICAL,22.6,Team Beta,1.6
+TKT00269,EMP1372,PayQuick,Medium,9.5,Team Alpha,3.4
+TKT00270,EMP0457,TravelNest,High,23.2,Team Alpha,2.7
+TKT00271,EMP0921,MediCore Systems ,high,7.7,Team Beta,2.9
+TKT00272,EMP0523,LogiTrack,high,0.9,Team Delta,2.6
+TKT00273,EMP0746,MediCore Systems ,CRITICAL,27.1,Team Gamma,4.1
+TKT00274,EMP0959,MediCore Systems,Low,8.2,Team Delta,2.7
+TKT00275,EMP0708,globalbank ltd,CRITICAL,28.2,Team Gamma ,4.2
+TKT00276,EMP1328,RetailNest,medium,20.2,Team Gamma,2
+TKT00277,EMP0220,MediaStream,Medium,3.5,Team Gamma ,2.7
+TKT00278,EMP0571,GreenEnergy,Low,28.4,Team Alpha,2.7
+TKT00279,EMP1465,BuildRight,high,29.9,Team Delta,1.1
+TKT00280,EMP0720,EduSpark Inc,high,5.3,Team Alpha,1.6
+TKT00281,EMP1429,SmartGov,Critical,13.4,team beta,3.1
+TKT00282,EMP0083,LOGITRACK,Critical,15.1,Team Gamma,1.1
+TKT00283,EMP0048,insureNow,Medium,21,Team Delta,3.8
+TKT00284,EMP0961,globalbank ltd,Low,8.7,Team Beta,4.2
+TKT00285,EMP1370,LOGITRACK,high,4.1,Team Alpha,1.7
+TKT00286,EMP1082,GlobalBank Ltd,medium,26.1,Team Beta,3.7
+TKT00287,EMP0666,BuildRight,Medium,23.1,Team Alpha,2.7
+TKT00288,EMP0330,AutoDrive Co ,medium,3.3,Team Alpha,1.2
+TKT00289,EMP0497,GreenEnergy,Medium,3.3,Team Delta,3.9
+TKT00290,EMP0706,EduSpark Inc,High,1.4,Team Beta,2.9
+TKT00291,EMP0582,PayQuick,Low,8.7,Team Delta,2.4
+TKT00292,EMP1176,globalbank ltd,high,16.8,Team Gamma ,1.1
+TKT00293,EMP1227,BuildRight,high,1.6,Team Alpha,2.9
+TKT00294,EMP0410,MediCore Systems,CRITICAL,8,Team Delta,3.2
+TKT00295,EMP1341,TravelNest,Medium,4.5,Team Gamma,2
+TKT00296,EMP0824,InsureNow,CRITICAL,16,Team Gamma ,2.1
+TKT00297,EMP0566,GreenEnergy,High,10.9,Team Gamma ,2.3
+TKT00298,EMP0424,AutoDrive Co ,high,6.3,Team Gamma ,
+TKT00299,EMP0681,smartgov,Medium,6.8,Team Delta,
+TKT00300,EMP0033,InsureNow,Critical,16.5,Team Alpha,4.3
+TKT00301,EMP0234,GreenEnergy,high,14.1,Team Beta,1.4
+TKT00302,EMP0401,HealthFirst,Medium,29.9,Team Beta,1.3
+TKT00303,EMP1089,AutoDrive Co ,CRITICAL,25.5,Team Gamma,3.5
+TKT00304,EMP1275,RetailNest,Low,18.4,Team Delta,4.7
+TKT00305,EMP0128,MediaStream,Critical,11.8,Team Beta,2.5
+TKT00306,EMP0481,SmartGov,Medium,29.9,Team Delta,4.4
+TKT00307,EMP1325,LogiTrack,high,4.9,Team Alpha,4.5
+TKT00308,EMP0003,RetailNest,High,,team beta,2.3
+TKT00309,EMP0615,MediaStream,Low,25.4,Team Beta,4.2
+TKT00310,EMP1371,MediCore Systems ,high,23,Team Gamma,4.2
+TKT00311,EMP0692,PayQuick,Low,8.2,Team Gamma,3.4
+TKT00312,EMP1318,LogiTrack,Medium,19.4,Team Alpha,3.4
+TKT00313,EMP0302,LOGITRACK,Medium,16.2,Team Beta,5
+TKT00314,EMP0950,InsureNow,high,6.8,Team Beta,1.4
+TKT00315,EMP0745,EduSpark Inc,CRITICAL,28.9,Team Gamma,1.9
+TKT00316,EMP0659,InsureNow,CRITICAL,7.1,Team Gamma,5
+TKT00317,EMP1140,AgroTech,Low,28.1,team beta,1.8
+TKT00318,EMP0838,LOGITRACK,high,1.8,Team Alpha,2.2
+TKT00319,EMP0890,RetailNest,medium,1,Team Gamma ,2.6
+TKT00320,EMP1229,BuildRight,medium,2.3,team beta,2.7
+TKT00321,EMP0266,globalbank ltd,Low,24.3,Team Delta,2
+TKT00322,EMP0122,GreenEnergy,High,26,team beta,2.4
+TKT00323,EMP0503,SmartGov,Critical,27.6,Team Gamma,2.2
+TKT00324,EMP0466,smartgov,CRITICAL,0.8,Team Gamma ,4.1
+TKT00325,EMP0261,retailnest,Low,17,Team Gamma ,1.6
+TKT00326,EMP1115,retailnest,high,15.5,Team Alpha,2
+TKT00327,EMP1488,AutoDrive Co,CRITICAL,21.8,Team Gamma,
+TKT00328,EMP1131,globalbank ltd,High,28.1,Team Gamma ,1.9
+TKT00329,EMP0929,InsureNow,Medium,14.5,Team Alpha,1.1
+TKT00330,EMP0746,GreenEnergy,high,,Team Gamma,3.9
+TKT00331,EMP0421,MediCore Systems,Medium,23.4,team beta,1.7
+TKT00332,EMP0920,AutoDrive Co ,Low,5.8,Team Delta,1.6
+TKT00333,EMP0781,globalbank ltd,CRITICAL,4.1,Team Delta,2.4
+TKT00334,EMP0549,LOGITRACK,High,18.9,Team Gamma,2.3
+TKT00335,EMP0654,AutoDrive Co ,High,24.9,Team Delta,2.4
+TKT00336,EMP1453,AutoDrive Co ,Medium,23.9,Team Gamma,4.2
+TKT00337,EMP1290,EduSpark Inc,high,19.2,Team Delta,4.7
+TKT00338,EMP0934,HealthFirst,High,3.7,Team Gamma ,4.5
+TKT00339,EMP0522,LOGITRACK,Medium,26.6,Team Gamma ,1.3
+TKT00340,EMP0610,HealthFirst,Medium,15.3,Team Gamma ,3.9
+TKT00341,EMP0970,MediCore Systems ,medium,6.3,Team Gamma ,1.3
+TKT00342,EMP1258,GlobalBank Ltd,Medium,3.9,Team Delta,1.6
+TKT00343,EMP0567,BuildRight,Low,23.7,Team Delta,2.9
+TKT00344,EMP1330,SmartGov,CRITICAL,12.7,Team Gamma,1.7
+TKT00345,EMP0448,GlobalBank Ltd,CRITICAL,1.1,Team Delta,1.7
+TKT00346,EMP0629,LOGITRACK,Low,21.6,Team Gamma,3.5
+TKT00347,EMP0363,AutoDrive Co ,Low,19.3,Team Alpha,3.3
+TKT00348,EMP1235,MediaStream,Low,10.6,Team Beta,1
+TKT00349,EMP0758,MediCore Systems,Low,23.3,Team Alpha,1.1
+TKT00350,EMP0562,AutoDrive Co ,Low,1.2,Team Alpha,1.9
+TKT00351,EMP0046,AutoDrive Co ,Critical,14.7,Team Beta,
+TKT00352,EMP1479,InsureNow,Critical,17.6,Team Alpha,3.6
+TKT00353,EMP1493,InsureNow,Medium,21.9,Team Alpha,3
+TKT00354,EMP0007,AutoDrive Co ,medium,22.2,team beta,4.9
+TKT00355,EMP0474,LogiTrack,Critical,9.2,Team Alpha,4
+TKT00356,EMP0507,LogiTrack,high,27.5,Team Delta,2.4
+TKT00357,EMP0421,MediCore Systems,Critical,19.4,Team Alpha,2.3
+TKT00358,EMP0395,RetailNest,medium,27,Team Alpha,1.7
+TKT00359,EMP1262,InsureNow,Critical,10.9,Team Gamma ,4.5
+TKT00360,EMP1348,LOGITRACK,medium,,Team Gamma,3.6
+TKT00361,EMP1485,LogiTrack,medium,10.1,team beta,1.9
+TKT00362,EMP0790,InsureNow,Low,,team beta,3.4
+TKT00363,EMP0368,EduSpark Inc,high,14.5,Team Gamma,4
+TKT00364,EMP0089,RetailNest,Critical,30,Team Beta,3.8
+TKT00365,EMP1323,LogiTrack,Low,27.4,Team Gamma,4.7
+TKT00366,EMP0109,smartgov,Medium,11.6,Team Delta,4.4
+TKT00367,EMP1201,EduSpark Inc,Critical,2.7,Team Gamma,2.3
+TKT00368,EMP0614,retailnest,High,17.8,Team Gamma ,2
+TKT00369,EMP1115,SmartGov,medium,15.3,Team Alpha,2.7
+TKT00370,EMP1064,globalbank ltd,CRITICAL,4,Team Gamma ,1.1
+TKT00371,EMP0891,LogiTrack,high,11.3,Team Gamma,2.1
+TKT00372,EMP1307,retailnest,Low,,Team Delta,2.2
+TKT00373,EMP0640,GlobalBank Ltd,High,19.3,Team Alpha,4.3
+TKT00374,EMP0895,insureNow,high,7.1,Team Alpha,1.6
+TKT00375,EMP0930,BuildRight,Critical,23.3,team beta,3.9
+TKT00376,EMP1236,retailnest,CRITICAL,20.1,Team Gamma ,2.7
+TKT00377,EMP1484,GlobalBank Ltd,Medium,3.6,Team Gamma,4.8
+TKT00378,EMP0542,BuildRight,High,29.3,Team Beta,1.4
+TKT00379,EMP0313,HealthFirst,Critical,4.6,Team Gamma ,1.4
+TKT00380,EMP1490,AutoDrive Co ,High,11.1,Team Beta,4.6
+TKT00381,EMP0786,BuildRight,Critical,,Team Gamma,4.7
+TKT00382,EMP0395,globalbank ltd,medium,10.8,Team Beta,4.3
+TKT00383,EMP1247,AutoDrive Co ,High,15.5,Team Delta,4.7
+TKT00384,EMP0494,retailnest,Low,27.8,Team Gamma ,4.3
+TKT00385,EMP0376,PayQuick,Low,20.9,Team Alpha,3.4
+TKT00386,EMP1489,PayQuick,high,25.7,Team Gamma ,4
+TKT00387,EMP0743,retailnest,CRITICAL,10,Team Gamma ,1.7
+TKT00388,EMP1291,MediCore Systems ,high,10.3,Team Alpha,2.9
+TKT00389,EMP1423,MediaStream,Low,1.6,Team Gamma,1.8
+TKT00390,EMP0997,insureNow,Critical,27.9,Team Gamma,4.2
+TKT00391,EMP0667,RetailNest,Critical,12.1,Team Gamma,4.2
+TKT00392,EMP0867,BuildRight,Low,19.3,team beta,3.8
+TKT00393,EMP0973,MediCore Systems ,medium,29.9,Team Alpha,2
+TKT00394,EMP0426,PayQuick,high,19,Team Alpha,1.3
+TKT00395,EMP1020,retailnest,high,16.4,Team Alpha,2.2
+TKT00396,EMP0681,retailnest,CRITICAL,16.6,team beta,4.2
+TKT00397,EMP1123,PayQuick,high,17.7,Team Delta,4.3
+TKT00398,EMP1169,retailnest,High,26.2,Team Delta,2.2
+TKT00399,EMP1099,PayQuick,Critical,12.8,team beta,3.3
+TKT00400,EMP0519,EduSpark Inc,CRITICAL,,team beta,1.4
+TKT00401,EMP1248,TravelNest,Medium,10.1,Team Alpha,2
+TKT00402,EMP0710,smartgov,Low,25,Team Alpha,1.2
+TKT00403,EMP1364,LOGITRACK,Low,26.7,Team Alpha,2
+TKT00404,EMP1390,EduSpark Inc,Low,9.8,team beta,2.4
+TKT00405,EMP0550,smartgov,medium,15.2,team beta,3.1
+TKT00406,EMP0664,AgroTech,CRITICAL,12.5,Team Gamma ,4.9
+TKT00407,EMP0377,InsureNow,medium,20.9,Team Beta,4.2
+TKT00408,EMP0357,insureNow,Low,17.5,Team Gamma ,1.6
+TKT00409,EMP0806,HealthFirst,Low,13.2,Team Alpha,1.9
+TKT00410,EMP0557,EduSpark Inc,Critical,21.8,Team Beta,2.9
+TKT00411,EMP1199,GlobalBank Ltd,Critical,8.8,Team Delta,3.8
+TKT00412,EMP1398,GreenEnergy,high,20.8,Team Beta,3.9
+TKT00413,EMP0260,AutoDrive Co,CRITICAL,8.4,Team Beta,3.7
+TKT00414,EMP0532,MediCore Systems,Low,3.3,team beta,3.8
+TKT00415,EMP0784,MediaStream,Low,21.2,Team Alpha,1
+TKT00416,EMP0677,MediaStream,Critical,6.6,Team Alpha,4.2
+TKT00417,EMP1103,insureNow,Medium,27.5,Team Alpha,3.8
+TKT00418,EMP1495,LOGITRACK,High,23.8,Team Gamma ,
+TKT00419,EMP0854,MediaStream,medium,7.4,Team Gamma,2.6
+TKT00420,EMP0625,LogiTrack,high,15.7,Team Delta,1.8
+TKT00421,EMP1301,retailnest,Low,18.2,Team Gamma,3
+TKT00422,EMP0818,LOGITRACK,CRITICAL,28.9,Team Alpha,2.1
+TKT00423,EMP0175,retailnest,Critical,23.9,Team Delta,2.3
+TKT00424,EMP0506,GlobalBank Ltd,High,28.5,Team Alpha,4.1
+TKT00425,EMP1397,LOGITRACK,high,,Team Delta,2
+TKT00426,EMP0705,AutoDrive Co ,high,10.1,Team Beta,4
+TKT00427,EMP1140,BuildRight,Low,10.6,Team Delta,3.5
+TKT00428,EMP0917,HealthFirst,High,6,Team Gamma ,3.2
+TKT00429,EMP0857,AutoDrive Co ,Critical,7.8,Team Beta,2
+TKT00430,EMP0874,SmartGov,High,1.4,Team Alpha,2.8
+TKT00431,EMP0346,TravelNest,Low,10.6,team beta,3.1
+TKT00432,EMP1336,MediCore Systems ,Low,11.2,Team Delta,1
+TKT00433,EMP0887,EduSpark Inc,CRITICAL,18.9,Team Gamma,1.8
+TKT00434,EMP0810,LogiTrack,Low,17.8,Team Gamma ,4.3
+TKT00435,EMP1257,insureNow,high,15.4,team beta,2.6
+TKT00436,EMP0353,InsureNow,high,28.5,Team Alpha,1.4
+TKT00437,EMP1291,InsureNow,CRITICAL,14.8,Team Beta,3.2
+TKT00438,EMP0999,AutoDrive Co ,medium,13.5,Team Beta,1.9
+TKT00439,EMP1443,PayQuick,medium,4.2,Team Gamma ,2.4
+TKT00440,EMP0701,SmartGov,Low,28.5,Team Alpha,1.5
+TKT00441,EMP1139,insureNow,medium,20.3,Team Gamma,3.2
+TKT00442,EMP0164,GlobalBank Ltd,high,27.8,Team Alpha,4.2
+TKT00443,EMP0915,HealthFirst,high,18.9,Team Gamma,2
+TKT00444,EMP0262,smartgov,medium,14.1,Team Gamma ,1.4
+TKT00445,EMP0640,MediaStream,High,12.9,Team Alpha,1.5
+TKT00446,EMP0369,PayQuick,Critical,7.9,Team Beta,4.1
+TKT00447,EMP0779,MediCore Systems ,Critical,28.6,Team Alpha,3.2
+TKT00448,EMP0663,GlobalBank Ltd,CRITICAL,22.4,Team Beta,2.2
+TKT00449,EMP0364,AgroTech,CRITICAL,6,team beta,4.8
+TKT00450,EMP0156,RetailNest,CRITICAL,27.6,Team Gamma,3.9
+TKT00451,EMP1376,LogiTrack,Critical,21.7,team beta,1.6
+TKT00452,EMP0727,RetailNest,Low,13.2,Team Alpha,1.9
+TKT00453,EMP1351,AgroTech,high,7,Team Alpha,3.2
+TKT00454,EMP0654,PayQuick,Low,26.2,team beta,1.9
+TKT00455,EMP1206,HealthFirst,Critical,1.3,Team Alpha,
+TKT00456,EMP0275,GreenEnergy,High,6.3,Team Alpha,4.2
+TKT00457,EMP1390,LOGITRACK,medium,23.9,Team Alpha,3.5
+TKT00458,EMP1171,MediaStream,High,14.1,Team Alpha,3.7
+TKT00459,EMP0904,EduSpark Inc,CRITICAL,7.5,Team Alpha,3
+TKT00460,EMP1433,HealthFirst,Low,28.4,Team Delta,1.2
+TKT00461,EMP1100,SmartGov,high,23.4,Team Alpha,3.8
+TKT00462,EMP0793,retailnest,high,22.3,Team Gamma ,2.5
+TKT00463,EMP0026,SmartGov,Critical,1.9,Team Alpha,2.4
+TKT00464,EMP0564,BuildRight,Low,6.5,Team Gamma,1.6
+TKT00465,EMP1018,AutoDrive Co,High,16.2,Team Alpha,
+TKT00466,EMP0130,AutoDrive Co,CRITICAL,24.7,Team Delta,1.2
+TKT00467,EMP0235,SmartGov,High,12,Team Gamma ,4.8
+TKT00468,EMP0301,smartgov,CRITICAL,19.5,Team Gamma,
+TKT00469,EMP0882,EduSpark Inc,Critical,7.7,Team Delta,2.3
+TKT00470,EMP0435,MediaStream,High,14.9,Team Alpha,2.1
+TKT00471,EMP1142,MediaStream,Critical,14.8,Team Gamma ,3
+TKT00472,EMP0859,InsureNow,Low,4,Team Beta,4.6
+TKT00473,EMP1237,smartgov,Critical,4.4,Team Gamma ,4.1
+TKT00474,EMP0354,GlobalBank Ltd,CRITICAL,23.6,Team Alpha,4.7
+TKT00475,EMP1276,SmartGov,high,16.3,team beta,2.3
+TKT00476,EMP0371,AutoDrive Co ,CRITICAL,28,Team Delta,1.8
+TKT00477,EMP0788,EduSpark Inc,medium,8.6,Team Gamma ,3.7
+TKT00478,EMP0053,GreenEnergy,Low,28,Team Gamma,3.6
+TKT00479,EMP0836,PayQuick,High,3.8,team beta,4.4
+TKT00480,EMP0055,SmartGov,Medium,25.8,Team Alpha,1.9
+TKT00481,EMP0795,PayQuick,high,16.8,Team Delta,
+TKT00482,EMP0934,InsureNow,High,10.5,Team Gamma ,3.7
+TKT00483,EMP1019,LogiTrack,Critical,20.8,Team Gamma ,2.1
+TKT00484,EMP0270,GlobalBank Ltd,high,5.8,Team Gamma,2.5
+TKT00485,EMP0048,LogiTrack,Medium,9.3,team beta,3.1
+TKT00486,EMP0647,globalbank ltd,medium,15.1,Team Alpha,2.1
+TKT00487,EMP0015,EduSpark Inc,Critical,20.7,team beta,1.7
+TKT00488,EMP0340,globalbank ltd,High,27,Team Alpha,2.6
+TKT00489,EMP0425,AgroTech,high,15.3,Team Gamma ,1.2
+TKT00490,EMP0139,EduSpark Inc,Critical,4,Team Gamma ,4.2
+TKT00491,EMP0332,RetailNest,high,11.9,team beta,1.5
+TKT00492,EMP1230,PayQuick,high,7.9,Team Beta,1.2
+TKT00493,EMP0967,smartgov,high,22.4,Team Beta,1.1
+TKT00494,EMP0701,SmartGov,Low,28.3,team beta,5
+TKT00495,EMP0629,retailnest,High,29.7,team beta,2.5
+TKT00496,EMP0787,EduSpark Inc,CRITICAL,20.9,Team Alpha,3.8
+TKT00497,EMP0880,globalbank ltd,Critical,25.5,Team Gamma,1.4
+TKT00498,EMP1433,SmartGov,high,0.7,Team Alpha,
+TKT00499,EMP0347,EduSpark Inc,medium,20.5,Team Alpha,4.7
+TKT00500,EMP1324,retailnest,Low,,Team Gamma,1.4
+TKT00501,EMP0813,AutoDrive Co ,High,8.4,Team Alpha,4.8
+TKT00502,EMP1131,LogiTrack,medium,3.2,Team Delta,4.8
+TKT00503,EMP0310,retailnest,Critical,15.4,Team Gamma ,4.5
+TKT00504,EMP0542,insureNow,medium,14,Team Alpha,2.7
+TKT00505,EMP0839,GreenEnergy,medium,19,Team Gamma ,2.2
+TKT00506,EMP0684,retailnest,Critical,3.8,Team Gamma,3.7
+TKT00507,EMP1328,GreenEnergy,high,22.9,Team Alpha,
+TKT00508,EMP1212,LogiTrack,high,22.9,Team Beta,4.8
+TKT00509,EMP1045,retailnest,High,11.2,Team Gamma,3.5
+TKT00510,EMP1355,RetailNest,medium,18.2,Team Beta,3
+TKT00511,EMP1000,AutoDrive Co,CRITICAL,18.6,Team Alpha,4.6
+TKT00512,EMP1425,AutoDrive Co,Medium,18,Team Gamma ,1.2
+TKT00513,EMP0430,EduSpark Inc,Critical,26.8,Team Alpha,1.9
+TKT00514,EMP0622,SmartGov,CRITICAL,5.7,team beta,1.1
+TKT00515,EMP0963,MediCore Systems ,high,11.5,Team Delta,1.9
+TKT00516,EMP0842,BuildRight,Low,9.1,team beta,5
+TKT00517,EMP1363,MediCore Systems ,CRITICAL,10.3,team beta,4.9
+TKT00518,EMP0624,MediCore Systems ,CRITICAL,13.7,Team Alpha,2.1
+TKT00519,EMP0386,SmartGov,medium,14.3,Team Delta,4.4
+TKT00520,EMP0046,insureNow,High,14.5,Team Alpha,3.7
+TKT00521,EMP1229,GlobalBank Ltd,Critical,8.9,Team Delta,2.6
+TKT00522,EMP0454,InsureNow,High,26.5,Team Beta,4
+TKT00523,EMP0071,MediCore Systems,Medium,,team beta,1.7
+TKT00524,EMP0563,TravelNest,medium,9.2,team beta,4.3
+TKT00525,EMP0064,AutoDrive Co,CRITICAL,,Team Alpha,2.4
+TKT00526,EMP1488,EduSpark Inc,Critical,24.6,Team Beta,1.4
+TKT00527,EMP1175,EduSpark Inc,Critical,,Team Gamma ,4.1
+TKT00528,EMP0398,SmartGov,medium,27.2,Team Gamma,2.5
+TKT00529,EMP0894,GreenEnergy,Low,24,Team Alpha,1.1
+TKT00530,EMP1060,AutoDrive Co ,Low,0.7,Team Beta,1.6
+TKT00531,EMP0659,GreenEnergy,High,26.9,Team Delta,3.6
+TKT00532,EMP0310,RetailNest,Medium,,team beta,2.8
+TKT00533,EMP1084,HealthFirst,High,17.4,Team Delta,3.2
+TKT00534,EMP1086,LogiTrack,Critical,26.5,Team Gamma,
+TKT00535,EMP0713,TravelNest,Critical,7.5,team beta,3.1
+TKT00536,EMP0214,retailnest,High,7.5,team beta,4.6
+TKT00537,EMP1128,AutoDrive Co ,Critical,24.5,Team Gamma,4.1
+TKT00538,EMP0375,InsureNow,high,12.4,Team Gamma,4.8
+TKT00539,EMP0648,LOGITRACK,high,17.2,Team Alpha,3.5
+TKT00540,EMP0053,MediCore Systems,medium,23.9,Team Alpha,1.8
+TKT00541,EMP0470,PayQuick,Medium,26.6,Team Alpha,3.2
+TKT00542,EMP0898,AgroTech,high,27.3,team beta,3.1
+TKT00543,EMP1178,insureNow,medium,,Team Gamma,3.9
+TKT00544,EMP0426,MediCore Systems ,Critical,19.1,Team Gamma ,4.8
+TKT00545,EMP0499,PayQuick,high,7.9,Team Alpha,4.7
+TKT00546,EMP0142,TravelNest,high,1.6,Team Alpha,1.8
+TKT00547,EMP0324,AgroTech,High,10.3,Team Gamma,
+TKT00548,EMP0357,smartgov,Medium,18.5,Team Gamma,1.1
+TKT00549,EMP1138,BuildRight,High,13.4,Team Delta,3.9
+TKT00550,EMP1380,globalbank ltd,medium,27.6,Team Gamma ,1.1
+TKT00551,EMP1362,LogiTrack,high,5,Team Gamma ,2.6
+TKT00552,EMP0105,MediCore Systems ,High,22.1,team beta,1.8
+TKT00553,EMP0727,EduSpark Inc,Medium,21.3,Team Gamma ,1.5
+TKT00554,EMP1294,AutoDrive Co ,High,5.5,Team Beta,2.5
+TKT00555,EMP0889,smartgov,Medium,7.4,Team Gamma,2.5
+TKT00556,EMP0651,RetailNest,Medium,26.1,Team Gamma,
+TKT00557,EMP1246,EduSpark Inc,Low,29.6,Team Alpha,1.7
+TKT00558,EMP0481,AutoDrive Co,Critical,21,Team Alpha,2
+TKT00559,EMP1373,smartgov,high,17.2,Team Alpha,4.8
+TKT00560,EMP0309,GlobalBank Ltd,medium,24.4,Team Beta,3.4
+TKT00561,EMP1402,GreenEnergy,CRITICAL,28.5,Team Alpha,4.1
+TKT00562,EMP1040,smartgov,high,14.5,Team Alpha,2.4
+TKT00563,EMP0126,HealthFirst,CRITICAL,5.4,Team Beta,4.1
+TKT00564,EMP1443,PayQuick,Low,4,Team Delta,3.1
+TKT00565,EMP1215,PayQuick,high,18.8,Team Delta,
+TKT00566,EMP0347,insureNow,Low,23.7,Team Gamma,2.9
+TKT00567,EMP1411,MediaStream,Critical,13.9,Team Delta,1.7
+TKT00568,EMP1173,TravelNest,Low,27.1,team beta,1.7
+TKT00569,EMP0918,MediCore Systems,High,14.4,Team Gamma,4.1
+TKT00570,EMP1150,LogiTrack,high,2.9,Team Alpha,2.3
+TKT00571,EMP0040,LOGITRACK,Low,29,Team Alpha,5
+TKT00572,EMP1098,EduSpark Inc,CRITICAL,,Team Gamma,4.7
+TKT00573,EMP1300,globalbank ltd,High,6.5,Team Alpha,4.3
+TKT00574,EMP0972,MediaStream,Low,13.5,Team Gamma ,1.8
+TKT00575,EMP0153,LOGITRACK,CRITICAL,,Team Alpha,4.9
+TKT00576,EMP1174,GlobalBank Ltd,high,22.6,team beta,3.7
+TKT00577,EMP0985,SmartGov,medium,9.7,Team Delta,1.6
+TKT00578,EMP0705,GlobalBank Ltd,High,4.9,Team Alpha,4.6
+TKT00579,EMP0545,LOGITRACK,Critical,22,team beta,2.9
+TKT00580,EMP1358,MediCore Systems,medium,28.7,team beta,3
+TKT00581,EMP1362,globalbank ltd,high,27.8,Team Beta,4.8
+TKT00582,EMP0356,MediCore Systems,medium,25.8,Team Alpha,3.6
+TKT00583,EMP1169,GlobalBank Ltd,CRITICAL,5.1,Team Delta,2
+TKT00584,EMP0988,insureNow,Medium,17.8,Team Gamma,3.8
+TKT00585,EMP1419,TravelNest,High,3.9,Team Alpha,4
+TKT00586,EMP1098,TravelNest,high,20,Team Gamma ,3.5
+TKT00587,EMP0862,BuildRight,High,24,Team Gamma ,1.4
+TKT00588,EMP1089,EduSpark Inc,Low,21.9,Team Alpha,1.1
+TKT00589,EMP0136,EduSpark Inc,Low,9.8,Team Alpha,3.1
+TKT00590,EMP1092,smartgov,Medium,23.9,Team Gamma ,1.7
+TKT00591,EMP0567,AgroTech,Critical,0.9,Team Gamma ,4.7
+TKT00592,EMP0670,GlobalBank Ltd,medium,26.9,team beta,1.7
+TKT00593,EMP1337,BuildRight,Critical,20.7,Team Gamma ,4.4
+TKT00594,EMP0529,MediCore Systems ,High,10.9,Team Gamma ,3.3
+TKT00595,EMP1307,AgroTech,CRITICAL,25.1,team beta,4.4
+TKT00596,EMP1363,LOGITRACK,medium,24.9,Team Gamma,4.4
+TKT00597,EMP0286,RetailNest,Low,8.2,Team Alpha,2.3
+TKT00598,EMP0791,globalbank ltd,Medium,26.2,Team Gamma ,2.5
+TKT00599,EMP1385,LogiTrack,CRITICAL,25.8,Team Alpha,
+TKT00600,EMP0611,PayQuick,medium,4.7,team beta,2.8
+TKT00601,EMP1194,MediCore Systems,Low,7.3,team beta,2.3
+TKT00602,EMP0605,PayQuick,high,7.8,team beta,2.5
+TKT00603,EMP0750,EduSpark Inc,High,11.6,Team Gamma,4.8
+TKT00604,EMP0780,MediCore Systems,Low,17.3,team beta,3.6
+TKT00605,EMP0222,GreenEnergy,Medium,19.8,Team Delta,3.1
+TKT00606,EMP1138,InsureNow,high,17.6,Team Gamma,4.3
+TKT00607,EMP0395,AutoDrive Co ,CRITICAL,2.4,Team Alpha,3.1
+TKT00608,EMP0620,AutoDrive Co ,CRITICAL,29.7,Team Alpha,1.9
+TKT00609,EMP0695,LogiTrack,CRITICAL,26.6,Team Gamma,2.3
+TKT00610,EMP1271,SmartGov,High,21.7,Team Delta,4.2
+TKT00611,EMP1011,insureNow,Medium,22.1,Team Delta,1.3
+TKT00612,EMP1329,AgroTech,medium,15,Team Gamma ,1.6
+TKT00613,EMP0441,RetailNest,high,29.3,Team Gamma ,3
+TKT00614,EMP0732,EduSpark Inc,Low,15.7,Team Beta,4.6
+TKT00615,EMP0452,EduSpark Inc,High,22.7,Team Alpha,4.3
+TKT00616,EMP1146,TravelNest,Low,17.6,Team Gamma,4.8
+TKT00617,EMP0547,EduSpark Inc,Critical,19.8,team beta,2
+TKT00618,EMP1345,TravelNest,High,20.8,Team Delta,2.1
+TKT00619,EMP0352,MediaStream,Low,13.5,Team Beta,4.5
+TKT00620,EMP1322,globalbank ltd,medium,20.5,Team Gamma,3.7
+TKT00621,EMP0268,InsureNow,Low,11.2,Team Gamma,1.2
+TKT00622,EMP0458,AutoDrive Co ,high,7.9,Team Alpha,2.7
+TKT00623,EMP1076,MediCore Systems ,medium,29.3,Team Beta,4.3
+TKT00624,EMP0331,RetailNest,Medium,10.4,Team Delta,2
+TKT00625,EMP1117,EduSpark Inc,Low,24.4,team beta,4.8
+TKT00626,EMP0831,TravelNest,CRITICAL,8.8,Team Alpha,4.8
+TKT00627,EMP0152,LOGITRACK,Medium,1.1,Team Gamma,2.8
+TKT00628,EMP0631,RetailNest,Critical,11.4,Team Beta,
+TKT00629,EMP0406,retailnest,Medium,5,Team Gamma ,3.4
+TKT00630,EMP1119,PayQuick,Critical,7.8,Team Alpha,4.9
+TKT00631,EMP0407,insureNow,Critical,26.4,Team Beta,1.7
+TKT00632,EMP0368,SmartGov,Critical,15.4,team beta,2.8
+TKT00633,EMP0375,globalbank ltd,Critical,16.6,Team Alpha,3.8
+TKT00634,EMP0587,globalbank ltd,high,11.1,team beta,5
+TKT00635,EMP0361,MediCore Systems ,Critical,8.2,Team Alpha,4.1
+TKT00636,EMP0712,MediaStream,CRITICAL,18.4,Team Alpha,
+TKT00637,EMP0822,BuildRight,Medium,16.6,Team Alpha,2.5
+TKT00638,EMP0854,RetailNest,medium,9.9,Team Gamma,3.7
+TKT00639,EMP1312,MediCore Systems ,medium,24,Team Delta,2.2
+TKT00640,EMP0024,InsureNow,CRITICAL,0.6,Team Alpha,3.7
+TKT00641,EMP0910,GlobalBank Ltd,Medium,0.6,team beta,2.4
+TKT00642,EMP0852,EduSpark Inc,Low,5.6,Team Delta,4.7
+TKT00643,EMP1494,RetailNest,Low,3.1,Team Alpha,2.2
+TKT00644,EMP0513,LOGITRACK,Low,13.2,Team Alpha,3.7
+TKT00645,EMP1110,PayQuick,High,14.4,Team Alpha,3.3
+TKT00646,EMP1409,HealthFirst,medium,27.1,Team Gamma ,4.3
+TKT00647,EMP0521,RetailNest,medium,1.1,Team Beta,3.3
+TKT00648,EMP0192,RetailNest,Medium,10.3,Team Alpha,4.6
+TKT00649,EMP0717,GlobalBank Ltd,Critical,15.7,Team Delta,4.9
+TKT00650,EMP0063,EduSpark Inc,High,,Team Delta,3.6
+TKT00651,EMP1145,AutoDrive Co ,Critical,20.3,Team Delta,4.1
+TKT00652,EMP1206,GlobalBank Ltd,CRITICAL,9.2,Team Alpha,1.5
+TKT00653,EMP1294,HealthFirst,Low,5.1,Team Beta,3.2
+TKT00654,EMP0283,MediaStream,Medium,13.3,Team Delta,2.2
+TKT00655,EMP1276,EduSpark Inc,medium,26,Team Beta,1.9
+TKT00656,EMP0350,AutoDrive Co,Medium,7.7,team beta,3.9
+TKT00657,EMP1022,BuildRight,medium,4.3,team beta,4
+TKT00658,EMP0374,MediCore Systems ,Critical,4.3,Team Beta,1.3
+TKT00659,EMP1308,retailnest,high,21.5,Team Gamma,3.9
+TKT00660,EMP0407,InsureNow,medium,26.6,Team Beta,4
+TKT00661,EMP0725,insureNow,medium,7.2,Team Alpha,2
+TKT00662,EMP1048,HealthFirst,Critical,26.8,Team Alpha,1.8
+TKT00663,EMP0023,AutoDrive Co,Low,13.7,Team Alpha,2.9
+TKT00664,EMP0528,BuildRight,CRITICAL,11.5,Team Gamma,1.2
+TKT00665,EMP0180,AgroTech,high,6.7,Team Beta,3.2
+TKT00666,EMP0288,InsureNow,medium,12.9,Team Alpha,3
+TKT00667,EMP0235,retailnest,Critical,2.7,Team Gamma ,4.3
+TKT00668,EMP1277,MediCore Systems ,medium,22.9,Team Gamma ,1.2
+TKT00669,EMP1181,RetailNest,high,8.4,Team Alpha,1.7
+TKT00670,EMP0941,PayQuick,Medium,18.8,Team Gamma,4.6
+TKT00671,EMP0942,AutoDrive Co ,Low,9.4,Team Gamma ,1.8
+TKT00672,EMP0437,RetailNest,Medium,8.7,Team Delta,1.5
+TKT00673,EMP0176,globalbank ltd,High,12.6,Team Gamma,2.1
+TKT00674,EMP0228,AutoDrive Co ,Low,18.3,Team Beta,1.5
+TKT00675,EMP0345,AgroTech,Medium,19.8,Team Gamma ,1.1
+TKT00676,EMP1083,LOGITRACK,Critical,1.8,Team Alpha,3.1
+TKT00677,EMP0664,InsureNow,Low,4.1,Team Alpha,1.4
+TKT00678,EMP0790,insureNow,medium,6.1,Team Gamma ,3.9
+TKT00679,EMP0924,globalbank ltd,High,25.2,Team Alpha,3.2
+TKT00680,EMP1103,AgroTech,medium,12.7,Team Gamma,3.1
+TKT00681,EMP1092,GlobalBank Ltd,High,2.9,Team Delta,3.3
+TKT00682,EMP0062,TravelNest,Medium,7.8,Team Beta,3.5
+TKT00683,EMP1322,retailnest,Critical,10.6,Team Gamma ,2.3
+TKT00684,EMP0879,LOGITRACK,High,25.8,Team Beta,4.7
+TKT00685,EMP0548,SmartGov,Medium,17.8,team beta,2.1
+TKT00686,EMP1389,AutoDrive Co,Medium,16,team beta,3.9
+TKT00687,EMP1209,GreenEnergy,medium,24.9,team beta,3.7
+TKT00688,EMP1310,HealthFirst,medium,23.9,Team Delta,3.6
+TKT00689,EMP0954,HealthFirst,High,26.2,Team Gamma ,3.5
+TKT00690,EMP0796,HealthFirst,Critical,9,Team Alpha,4.1
+TKT00691,EMP0870,SmartGov,high,8.4,team beta,4.7
+TKT00692,EMP1402,MediCore Systems,medium,24.8,Team Delta,1
+TKT00693,EMP0264,RetailNest,medium,13.2,team beta,3.8
+TKT00694,EMP0946,TravelNest,high,7.8,Team Gamma ,2.6
+TKT00695,EMP1032,AutoDrive Co ,CRITICAL,10.6,Team Delta,1.7
+TKT00696,EMP0715,BuildRight,medium,12.3,Team Gamma ,2.7
+TKT00697,EMP1345,MediCore Systems,Low,28.2,Team Alpha,1.7
+TKT00698,EMP0892,smartgov,Low,25.2,Team Beta,3.9
+TKT00699,EMP1114,AutoDrive Co ,Low,,Team Gamma,3
+TKT00700,EMP0921,EduSpark Inc,High,10.9,team beta,3.2
+TKT00701,EMP0342,globalbank ltd,high,22.3,Team Gamma ,2.1
+TKT00702,EMP0732,AutoDrive Co,Low,8.8,Team Alpha,4.8
+TKT00703,EMP0160,EduSpark Inc,Low,12.3,Team Gamma ,2.1
+TKT00704,EMP1464,EduSpark Inc,Critical,28.3,Team Beta,3.7
+TKT00705,EMP0478,AutoDrive Co ,high,23.1,Team Alpha,2.4
+TKT00706,EMP0583,GlobalBank Ltd,high,26.8,Team Alpha,1.8
+TKT00707,EMP1247,EduSpark Inc,high,3.2,team beta,2.4
+TKT00708,EMP0153,SmartGov,high,6.9,Team Alpha,4.1
+TKT00709,EMP0739,LogiTrack,Medium,7.1,Team Gamma ,4.7
+TKT00710,EMP0452,insureNow,Medium,8.8,team beta,3.7
+TKT00711,EMP1080,HealthFirst,medium,3,Team Alpha,2.5
+TKT00712,EMP0261,GreenEnergy,Medium,10.7,Team Delta,3.6
+TKT00713,EMP0693,TravelNest,Medium,22.6,Team Alpha,4.6
+TKT00714,EMP0320,MediCore Systems,Medium,25.3,Team Beta,4.8
+TKT00715,EMP0549,GreenEnergy,Medium,15.3,Team Delta,2
+TKT00716,EMP0268,BuildRight,high,6.3,Team Delta,4.1
+TKT00717,EMP0907,SmartGov,CRITICAL,28,Team Gamma ,4.7
+TKT00718,EMP0246,GreenEnergy,high,3.9,Team Delta,2.6
+TKT00719,EMP0022,SmartGov,high,12,team beta,1.3
+TKT00720,EMP0092,MediCore Systems ,Medium,,Team Beta,4.5
+TKT00721,EMP0344,AutoDrive Co ,high,15.7,Team Delta,3.3
+TKT00722,EMP0477,SmartGov,Low,14.1,team beta,2.4
+TKT00723,EMP0609,RetailNest,CRITICAL,1.3,Team Gamma,3.1
+TKT00724,EMP1140,GlobalBank Ltd,medium,6.4,Team Alpha,2.9
+TKT00725,EMP1417,LogiTrack,high,23.8,Team Beta,1.7
+TKT00726,EMP1390,AutoDrive Co,Low,2.7,team beta,2
+TKT00727,EMP0518,HealthFirst,Critical,11.3,Team Delta,2.1
+TKT00728,EMP0817,RetailNest,Low,14.4,Team Gamma ,1.4
+TKT00729,EMP0819,MediaStream,medium,18.1,Team Beta,4.1
+TKT00730,EMP1106,MediaStream,medium,12,Team Alpha,1.8
+TKT00731,EMP0377,MediCore Systems ,Critical,15.8,team beta,4.3
+TKT00732,EMP1290,EduSpark Inc,Medium,24.1,team beta,
+TKT00733,EMP1196,RetailNest,medium,1.6,Team Alpha,2.4
+TKT00734,EMP1410,TravelNest,medium,3.8,Team Alpha,4.1
+TKT00735,EMP1407,AgroTech,CRITICAL,19.2,Team Alpha,3.4
+TKT00736,EMP0076,LOGITRACK,medium,20.7,Team Gamma ,3.3
+TKT00737,EMP1123,MediCore Systems,Critical,14,Team Alpha,3.5
+TKT00738,EMP0180,TravelNest,Medium,10.9,Team Alpha,3.9
+TKT00739,EMP0701,AutoDrive Co ,Low,26.1,team beta,2.2
+TKT00740,EMP0024,SmartGov,Critical,27.5,team beta,4.7
+TKT00741,EMP0767,EduSpark Inc,Medium,8.3,Team Gamma,1.6
+TKT00742,EMP1057,AutoDrive Co,medium,10.2,Team Beta,3.5
+TKT00743,EMP1193,retailnest,high,7.8,Team Alpha,4.5
+TKT00744,EMP0481,AgroTech,Low,29.4,Team Beta,2.1
+TKT00745,EMP0737,TravelNest,High,14.2,Team Gamma,2.8
+TKT00746,EMP0860,TravelNest,high,27.5,Team Gamma,3.2
+TKT00747,EMP0578,GreenEnergy,Medium,5.5,team beta,2.8
+TKT00748,EMP0327,retailnest,Medium,12,Team Delta,1.9
+TKT00749,EMP1301,HealthFirst,medium,25.7,Team Gamma,2.2
+TKT00750,EMP0632,GreenEnergy,Low,12.6,Team Gamma,
+TKT00751,EMP0465,retailnest,Low,27.6,Team Gamma,2.6
+TKT00752,EMP0737,AutoDrive Co ,high,1,Team Gamma ,3
+TKT00753,EMP0495,BuildRight,medium,27.7,Team Alpha,3
+TKT00754,EMP1425,smartgov,high,2.7,Team Alpha,1.2
+TKT00755,EMP0047,RetailNest,Critical,,team beta,4.8
+TKT00756,EMP0285,AutoDrive Co,CRITICAL,26.6,Team Alpha,1.7
+TKT00757,EMP1410,AutoDrive Co ,High,11.2,team beta,2.7
+TKT00758,EMP0074,InsureNow,high,24.2,Team Gamma ,4.6
+TKT00759,EMP1124,globalbank ltd,Critical,16.6,Team Gamma,5
+TKT00760,EMP0288,smartgov,Critical,5.7,Team Alpha,
+TKT00761,EMP1474,SmartGov,high,27.6,team beta,3.6
+TKT00762,EMP1244,AgroTech,high,11.7,Team Alpha,3.6
+TKT00763,EMP0535,HealthFirst,High,3.9,Team Beta,3.8
+TKT00764,EMP0542,AutoDrive Co ,High,29.2,Team Delta,4.1
+TKT00765,EMP0212,GlobalBank Ltd,Low,5.8,Team Alpha,2.8
+TKT00766,EMP1283,globalbank ltd,Low,5.8,Team Delta,2
+TKT00767,EMP1350,InsureNow,Critical,19.9,Team Delta,3.5
+TKT00768,EMP1145,LOGITRACK,Critical,,Team Alpha,4.8
+TKT00769,EMP1327,SmartGov,medium,12.3,Team Gamma ,3.3
+TKT00770,EMP0665,EduSpark Inc,Medium,27.7,Team Delta,
+TKT00771,EMP1191,MediCore Systems ,High,8.8,Team Alpha,4.5
+TKT00772,EMP0123,TravelNest,high,26.7,team beta,3.7
+TKT00773,EMP0249,smartgov,Critical,30,Team Alpha,4.5
+TKT00774,EMP1305,EduSpark Inc,Medium,18.1,Team Alpha,1.4
+TKT00775,EMP1242,smartgov,Low,4,team beta,2.6
+TKT00776,EMP0325,insureNow,Low,16.3,Team Alpha,1.2
+TKT00777,EMP1495,smartgov,Critical,1.6,team beta,4.4
+TKT00778,EMP1435,MediCore Systems ,High,28.3,Team Gamma ,4.5
+TKT00779,EMP0244,SmartGov,CRITICAL,28.7,Team Alpha,1.4
+TKT00780,EMP1013,GlobalBank Ltd,high,24.9,Team Beta,2.2
+TKT00781,EMP0506,TravelNest,Critical,6.6,Team Alpha,1.1
+TKT00782,EMP0804,AgroTech,high,23.8,Team Alpha,
+TKT00783,EMP0245,InsureNow,Critical,24.8,Team Alpha,2.7
+TKT00784,EMP1037,MediaStream,CRITICAL,23.1,Team Gamma,1.5
+TKT00785,EMP0046,MediCore Systems,high,16.8,Team Beta,1.7
+TKT00786,EMP1337,AutoDrive Co ,High,14.4,Team Gamma,3.6
+TKT00787,EMP0055,BuildRight,High,29.5,Team Gamma ,3.2
+TKT00788,EMP1041,LOGITRACK,high,8.9,Team Beta,1.7
+TKT00789,EMP1264,LOGITRACK,high,5,Team Delta,4.1
+TKT00790,EMP0151,PayQuick,Low,11.7,Team Alpha,4.1
+TKT00791,EMP0556,BuildRight,Critical,18.3,Team Delta,2.4
+TKT00792,EMP0190,MediCore Systems ,Medium,20.7,Team Gamma,3.7
+TKT00793,EMP0065,PayQuick,high,1.8,Team Gamma ,1.6
+TKT00794,EMP0131,MediCore Systems ,Low,1.9,Team Alpha,3.5
+TKT00795,EMP1435,EduSpark Inc,medium,,Team Alpha,4.5
+TKT00796,EMP0204,BuildRight,CRITICAL,16.1,Team Beta,2
+TKT00797,EMP0645,InsureNow,CRITICAL,10.9,Team Gamma,2.6
+TKT00798,EMP0095,AgroTech,medium,11.1,Team Gamma ,3.8
+TKT00799,EMP0780,EduSpark Inc,medium,10.4,Team Delta,1
+TKT00800,EMP1049,smartgov,medium,9.6,team beta,3.6
+TKT00801,EMP0516,smartgov,Critical,12.9,Team Alpha,3
+TKT00802,EMP1095,SmartGov,High,21.3,Team Delta,4.7
+TKT00803,EMP1204,AutoDrive Co,Critical,22.5,Team Alpha,1
+TKT00804,EMP0682,EduSpark Inc,medium,24,Team Delta,2.1
+TKT00805,EMP0830,MediCore Systems ,high,26.6,Team Delta,1.3
+TKT00806,EMP1204,AutoDrive Co ,CRITICAL,11.5,Team Alpha,3.7
+TKT00807,EMP0356,AutoDrive Co,Critical,23,team beta,
+TKT00808,EMP0211,insureNow,Medium,18.9,Team Alpha,4.4
+TKT00809,EMP0874,LogiTrack,Low,14.8,Team Alpha,3.1
+TKT00810,EMP1467,insureNow,medium,23.2,Team Alpha,1.1
+TKT00811,EMP1023,MediCore Systems,CRITICAL,15.7,Team Gamma ,3.1
+TKT00812,EMP1281,LOGITRACK,medium,12,Team Alpha,2
+TKT00813,EMP0056,EduSpark Inc,CRITICAL,6.9,team beta,3.6
+TKT00814,EMP1062,AutoDrive Co,medium,20.4,Team Alpha,3.6
+TKT00815,EMP0233,RetailNest,medium,20.5,Team Alpha,2.8
+TKT00816,EMP0826,HealthFirst,medium,4.9,Team Gamma ,1
+TKT00817,EMP1434,retailnest,High,23.8,Team Gamma ,2.1
+TKT00818,EMP1413,MediCore Systems ,CRITICAL,11.5,Team Alpha,1.1
+TKT00819,EMP1162,RetailNest,Medium,26.7,Team Alpha,1.6
+TKT00820,EMP0199,AgroTech,CRITICAL,20.8,Team Delta,3.6
+TKT00821,EMP1257,PayQuick,High,12.6,Team Beta,3.2
+TKT00822,EMP0510,retailnest,medium,24.5,team beta,2.6
+TKT00823,EMP0137,EduSpark Inc,high,25.8,Team Gamma,3.3
+TKT00824,EMP0033,RetailNest,Medium,24.9,Team Alpha,3.8
+TKT00825,EMP0081,GreenEnergy,CRITICAL,14.1,Team Delta,1.6
+TKT00826,EMP0060,GlobalBank Ltd,Medium,6.5,Team Gamma ,4.1
+TKT00827,EMP1190,MediCore Systems,High,28.6,Team Gamma,3.6
+TKT00828,EMP0513,AgroTech,medium,12.5,Team Alpha,1.9
+TKT00829,EMP0579,retailnest,Low,27.7,Team Gamma ,2.4
+TKT00830,EMP0709,HealthFirst,high,2.4,Team Delta,1.5
+TKT00831,EMP0727,MediCore Systems,medium,22,team beta,4.9
+TKT00832,EMP0551,AgroTech,high,13.1,team beta,4.8
+TKT00833,EMP0944,GreenEnergy,CRITICAL,2.5,Team Gamma ,2.4
+TKT00834,EMP0479,RetailNest,high,20.3,Team Delta,3.9
+TKT00835,EMP0982,smartgov,Critical,29.6,Team Alpha,1.1
+TKT00836,EMP0623,EduSpark Inc,medium,3.8,Team Gamma ,4.5
+TKT00837,EMP0486,RetailNest,CRITICAL,14.4,Team Alpha,4.1
+TKT00838,EMP1220,EduSpark Inc,Critical,6.6,Team Delta,1.8
+TKT00839,EMP0444,EduSpark Inc,high,27.6,Team Alpha,1.1
+TKT00840,EMP1224,EduSpark Inc,Critical,22.3,Team Alpha,1.7
+TKT00841,EMP1007,globalbank ltd,Critical,27.3,team beta,2.9
+TKT00842,EMP0373,MediCore Systems ,Critical,25.6,Team Beta,2.5
+TKT00843,EMP0250,LogiTrack,Medium,5.8,Team Gamma ,3.7
+TKT00844,EMP0156,AutoDrive Co ,CRITICAL,8.2,Team Beta,3.2
+TKT00845,EMP0977,smartgov,Critical,29,Team Beta,4
+TKT00846,EMP0241,LogiTrack,medium,19.1,Team Alpha,2.2
+TKT00847,EMP0510,smartgov,Low,25.4,Team Beta,4.3
+TKT00848,EMP0038,smartgov,CRITICAL,9,Team Beta,1.1
+TKT00849,EMP1466,AgroTech,CRITICAL,13.1,Team Delta,2.9
+TKT00850,EMP1251,retailnest,High,9.8,team beta,2.8
+TKT00851,EMP0775,MediCore Systems,high,26.3,Team Beta,2.9
+TKT00852,EMP0171,EduSpark Inc,Medium,27,Team Delta,2.7
+TKT00853,EMP1178,AutoDrive Co ,medium,5.7,team beta,3.3
+TKT00854,EMP0623,LogiTrack,Medium,9,Team Delta,4.3
+TKT00855,EMP0614,EduSpark Inc,CRITICAL,23.8,Team Delta,2.1
+TKT00856,EMP0023,TravelNest,CRITICAL,2.6,Team Gamma,1.4
+TKT00857,EMP0912,MediaStream,medium,25.5,Team Alpha,2
+TKT00858,EMP0129,LOGITRACK,Low,15.9,Team Alpha,4.7
+TKT00859,EMP0842,BuildRight,CRITICAL,9.8,Team Delta,2.9
+TKT00860,EMP0342,HealthFirst,Medium,12.5,Team Gamma,3.7
+TKT00861,EMP0297,GreenEnergy,medium,6.1,Team Alpha,4.1
+TKT00862,EMP1395,HealthFirst,CRITICAL,28.4,Team Beta,4
+TKT00863,EMP0134,insureNow,CRITICAL,9.5,Team Alpha,1.3
+TKT00864,EMP1440,SmartGov,High,7.7,Team Beta,2.5
+TKT00865,EMP0551,insureNow,High,13.3,Team Beta,2.5
+TKT00866,EMP0185,AgroTech,Low,21.8,Team Gamma ,3
+TKT00867,EMP0625,GreenEnergy,High,5.2,Team Delta,3.8
+TKT00868,EMP0619,globalbank ltd,Medium,28.3,Team Beta,2.4
+TKT00869,EMP0393,RetailNest,High,25.2,Team Gamma,4.3
+TKT00870,EMP1308,EduSpark Inc,CRITICAL,9.5,Team Gamma,1.4
+TKT00871,EMP1207,retailnest,high,9.1,Team Gamma ,4.3
+TKT00872,EMP0977,MediCore Systems ,Medium,18.1,Team Gamma,3.3
+TKT00873,EMP1279,LogiTrack,CRITICAL,22.2,Team Delta,3.2
+TKT00874,EMP0692,LogiTrack,Medium,19.8,Team Alpha,1.5
+TKT00875,EMP1073,EduSpark Inc,Critical,12,Team Gamma,5
+TKT00876,EMP0235,MediCore Systems ,High,20.8,Team Gamma,
+TKT00877,EMP0428,insureNow,High,29.9,team beta,5
+TKT00878,EMP0161,GlobalBank Ltd,Critical,27,Team Alpha,3.8
+TKT00879,EMP1398,RetailNest,CRITICAL,10.7,Team Alpha,1.1
+TKT00880,EMP1365,RetailNest,CRITICAL,6.6,Team Gamma ,1.2
+TKT00881,EMP0919,EduSpark Inc,High,22.9,team beta,4.6
+TKT00882,EMP1048,SmartGov,Medium,22.4,team beta,1.9
+TKT00883,EMP1023,AgroTech,high,27.9,Team Gamma ,4.5
+TKT00884,EMP0454,globalbank ltd,medium,21.1,Team Beta,2.5
+TKT00885,EMP0726,globalbank ltd,Critical,5,Team Beta,4.6
+TKT00886,EMP0125,globalbank ltd,medium,10.9,Team Delta,3.1
+TKT00887,EMP0613,LOGITRACK,Medium,13,Team Alpha,2.2
+TKT00888,EMP1262,PayQuick,CRITICAL,8.9,Team Alpha,2.8
+TKT00889,EMP1483,AgroTech,High,18.7,Team Beta,3.5
+TKT00890,EMP1135,EduSpark Inc,Medium,20,Team Beta,3.1
+TKT00891,EMP1281,TravelNest,medium,16.1,Team Gamma,4.8
+TKT00892,EMP0309,LogiTrack,Low,26.8,Team Beta,1.4
+TKT00893,EMP0447,InsureNow,medium,5.6,Team Alpha,2.6
+TKT00894,EMP0458,EduSpark Inc,Critical,13.6,Team Gamma ,2.9
+TKT00895,EMP0854,AutoDrive Co ,CRITICAL,24.5,team beta,1.7
+TKT00896,EMP0041,LogiTrack,medium,,team beta,1.9
+TKT00897,EMP0121,retailnest,Critical,1.6,team beta,3.2
+TKT00898,EMP0027,GlobalBank Ltd,Critical,20.6,team beta,3.9
+TKT00899,EMP1234,insureNow,High,22.7,team beta,4
+TKT00900,EMP0733,LOGITRACK,medium,19.9,Team Gamma ,3.6
+TKT00901,EMP0131,AgroTech,Medium,19.9,Team Gamma ,1.9
+TKT00902,EMP0059,smartgov,High,3.7,Team Alpha,3.5
+TKT00903,EMP1297,PayQuick,Medium,14.6,Team Alpha,4.1
+TKT00904,EMP0258,AutoDrive Co,Medium,20.4,Team Alpha,4.2
+TKT00905,EMP0882,TravelNest,high,5.4,team beta,4.4
+TKT00906,EMP0712,GlobalBank Ltd,CRITICAL,27.1,Team Gamma,4.6
+TKT00907,EMP1253,EduSpark Inc,CRITICAL,10.8,Team Delta,3.2
+TKT00908,EMP1417,InsureNow,Medium,8.8,Team Gamma ,1.4
+TKT00909,EMP1452,AutoDrive Co ,high,21.6,Team Alpha,2.9
+TKT00910,EMP0066,BuildRight,medium,14.4,Team Beta,4.6
+TKT00911,EMP0875,TravelNest,Medium,3.8,team beta,1.9
+TKT00912,EMP0813,LogiTrack,High,23.9,Team Delta,3.1
+TKT00913,EMP1384,RetailNest,CRITICAL,20.1,Team Alpha,1.2
+TKT00914,EMP1255,AutoDrive Co ,High,10.1,team beta,1
+TKT00915,EMP1130,RetailNest,Medium,23.7,Team Alpha,2.7
+TKT00916,EMP1219,SmartGov,Critical,24.2,Team Gamma,2.7
+TKT00917,EMP0175,insureNow,Medium,2.1,team beta,1.4
+TKT00918,EMP0949,EduSpark Inc,CRITICAL,4.2,Team Delta,3.2
+TKT00919,EMP0005,LogiTrack,Low,18.9,Team Alpha,2.8
+TKT00920,EMP0650,retailnest,CRITICAL,4.1,Team Gamma ,1.7
+TKT00921,EMP0921,InsureNow,High,4.9,Team Alpha,
+TKT00922,EMP0702,TravelNest,High,1.6,team beta,3.8
+TKT00923,EMP0421,BuildRight,High,25.2,team beta,2.3
+TKT00924,EMP0994,TravelNest,CRITICAL,27.9,Team Alpha,
+TKT00925,EMP0442,retailnest,CRITICAL,28.6,Team Beta,2.3
+TKT00926,EMP0592,EduSpark Inc,Medium,15.6,Team Alpha,1.2
+TKT00927,EMP0435,LogiTrack,CRITICAL,24.7,Team Gamma,2.5
+TKT00928,EMP1247,SmartGov,Critical,1.3,Team Delta,3.5
+TKT00929,EMP1010,AutoDrive Co ,CRITICAL,9.1,Team Delta,1.9
+TKT00930,EMP0196,BuildRight,Low,25,Team Gamma,3.5
+TKT00931,EMP0780,GlobalBank Ltd,High,25,Team Gamma ,2.1
+TKT00932,EMP0897,MediCore Systems,Critical,29,Team Alpha,1.9
+TKT00933,EMP0647,SmartGov,Low,1.4,Team Gamma ,1.8
+TKT00934,EMP1292,EduSpark Inc,CRITICAL,8,Team Alpha,1.1
+TKT00935,EMP0164,TravelNest,Medium,23.8,Team Delta,3
+TKT00936,EMP0080,EduSpark Inc,Critical,18.5,Team Gamma ,4.9
+TKT00937,EMP1027,LogiTrack,high,3,Team Delta,2.9
+TKT00938,EMP0642,retailnest,Low,3.4,Team Delta,2.1
+TKT00939,EMP0464,MediCore Systems ,CRITICAL,16.5,team beta,
+TKT00940,EMP1028,AutoDrive Co ,High,7.4,Team Delta,4.8
+TKT00941,EMP0198,TravelNest,Medium,1.1,team beta,
+TKT00942,EMP0022,HealthFirst,CRITICAL,29.4,Team Gamma,4.3
+TKT00943,EMP1226,LogiTrack,Low,23.9,team beta,4.5
+TKT00944,EMP0478,AutoDrive Co,high,16.2,Team Gamma,3.5
+TKT00945,EMP0994,GlobalBank Ltd,Medium,4.3,Team Alpha,2.3
+TKT00946,EMP0658,EduSpark Inc,High,8.9,Team Gamma,2.2
+TKT00947,EMP0639,GreenEnergy,high,28.1,Team Alpha,1.7
+TKT00948,EMP0129,LOGITRACK,Low,2.9,Team Gamma,1.1
+TKT00949,EMP0238,MediaStream,medium,29.4,Team Alpha,2.8
+TKT00950,EMP0703,GreenEnergy,medium,20.8,Team Delta,1.6
+TKT00951,EMP0875,BuildRight,High,13.5,Team Beta,3.4
+TKT00952,EMP0029,GlobalBank Ltd,High,17.9,team beta,3.7
+TKT00953,EMP0704,PayQuick,high,29.9,Team Gamma,1.3
+TKT00954,EMP0742,InsureNow,Critical,2.1,Team Delta,4
+TKT00955,EMP0316,RetailNest,high,1.6,Team Beta,4.3
+TKT00956,EMP0395,smartgov,Critical,,Team Beta,2.9
+TKT00957,EMP1430,EduSpark Inc,high,14.3,Team Alpha,1.3
+TKT00958,EMP0644,GreenEnergy,medium,10.5,Team Alpha,4.1
+TKT00959,EMP1289,RetailNest,Critical,13.7,Team Alpha,4.2
+TKT00960,EMP0793,smartgov,CRITICAL,23.3,Team Gamma ,4.7
+TKT00961,EMP0821,MediCore Systems,CRITICAL,1.1,Team Beta,
+TKT00962,EMP1444,GlobalBank Ltd,Low,14,Team Beta,4.1
+TKT00963,EMP0148,MediCore Systems ,Low,6.1,Team Gamma,2.1
+TKT00964,EMP0728,globalbank ltd,Critical,13.5,Team Beta,3.3
+TKT00965,EMP1332,HealthFirst,High,13.1,Team Delta,
+TKT00966,EMP0570,MediCore Systems ,CRITICAL,,Team Beta,1
+TKT00967,EMP1399,GlobalBank Ltd,medium,,Team Beta,5
+TKT00968,EMP1337,BuildRight,Critical,,team beta,2.1
+TKT00969,EMP1290,GreenEnergy,Critical,12.1,Team Beta,3.9
+TKT00970,EMP1282,EduSpark Inc,High,1.2,Team Delta,1.8
+TKT00971,EMP0735,LOGITRACK,Medium,9.6,Team Alpha,2.6
+TKT00972,EMP0977,globalbank ltd,high,4.4,Team Gamma,2.4
+TKT00973,EMP0152,retailnest,High,15.3,Team Alpha,3.6
+TKT00974,EMP0503,InsureNow,medium,19.7,Team Gamma ,4.9
+TKT00975,EMP1091,HealthFirst,Medium,4.9,Team Beta,3.1
+TKT00976,EMP0019,BuildRight,Low,27.2,team beta,2.9
+TKT00977,EMP0565,MediCore Systems,Low,20.5,Team Beta,4.9
+TKT00978,EMP0051,MediaStream,Low,14.5,Team Beta,4.1
+TKT00979,EMP1198,EduSpark Inc,medium,29.6,Team Gamma ,3.3
+TKT00980,EMP1101,EduSpark Inc,Medium,9.2,Team Beta,4.4
+TKT00981,EMP1496,AutoDrive Co,medium,16.3,Team Gamma,4.6
+TKT00982,EMP0858,globalbank ltd,High,10.5,Team Gamma,1.8
+TKT00983,EMP1356,MediCore Systems,High,8.1,Team Gamma,4.1
+TKT00984,EMP1135,AutoDrive Co,High,2.3,Team Alpha,4.3
+TKT00985,EMP1361,AutoDrive Co ,medium,11.5,Team Delta,2.7
+TKT00986,EMP1265,globalbank ltd,medium,10.1,Team Delta,3.3
+TKT00987,EMP0805,GreenEnergy,Critical,23.6,team beta,2.3
+TKT00988,EMP1056,LOGITRACK,medium,28.1,Team Alpha,
+TKT00989,EMP0377,GreenEnergy,Low,6.4,Team Delta,3.9
+TKT00990,EMP0367,EduSpark Inc,CRITICAL,,Team Alpha,4.7
+TKT00991,EMP0105,SmartGov,high,10.5,Team Gamma ,4.8
+TKT00992,EMP0280,LogiTrack,medium,5.8,Team Gamma,3.5
+TKT00993,EMP0921,PayQuick,medium,20.2,team beta,1.4
+TKT00994,EMP1109,PayQuick,High,5.1,Team Alpha,4.9
+TKT00995,EMP1172,GlobalBank Ltd,high,16.1,team beta,1.6
+TKT00996,EMP0237,TravelNest,CRITICAL,28.7,Team Gamma,1.4
+TKT00997,EMP1149,LOGITRACK,Medium,13.5,Team Gamma,4.5
+TKT00998,EMP0223,LogiTrack,high,13.7,Team Alpha,3.7
+TKT00999,EMP0951,RetailNest,High,5.8,Team Alpha,2.5
+TKT01000,EMP0217,MediCore Systems ,Low,10,Team Beta,3.4
+TKT01001,EMP0523,GreenEnergy,Critical,,Team Gamma,2.2
+TKT01002,EMP0057,globalbank ltd,medium,16.5,Team Beta,3.3
+TKT01003,EMP0942,InsureNow,High,17.6,Team Beta,3.3
+TKT01004,EMP1482,SmartGov,Critical,15.4,Team Beta,2.2
+TKT01005,EMP1009,TravelNest,medium,9,Team Alpha,2.2
+TKT01006,EMP0539,LogiTrack,High,26.8,Team Gamma ,3.3
+TKT01007,EMP0882,GlobalBank Ltd,Low,13,Team Delta,2.9
+TKT01008,EMP0694,LOGITRACK,Critical,11.9,Team Alpha,5
+TKT01009,EMP0005,retailnest,medium,29.9,Team Gamma ,4.3
+TKT01010,EMP0370,MediCore Systems ,CRITICAL,14.4,Team Alpha,3.7
+TKT01011,EMP0789,PayQuick,medium,27.7,team beta,4.1
+TKT01012,EMP1088,BuildRight,medium,25.4,Team Alpha,1.1
+TKT01013,EMP0985,MediCore Systems ,CRITICAL,0.8,Team Gamma,3.4
+TKT01014,EMP0805,RetailNest,high,7.8,Team Alpha,4.6
+TKT01015,EMP0117,LOGITRACK,Critical,17.5,team beta,4.3
+TKT01016,EMP0896,EduSpark Inc,medium,19.1,Team Beta,3.2
+TKT01017,EMP0701,MediaStream,medium,17.9,Team Gamma ,1.9
+TKT01018,EMP0914,EduSpark Inc,Critical,,Team Delta,1.7
+TKT01019,EMP0883,SmartGov,Low,15,team beta,4.6
+TKT01020,EMP0781,AgroTech,High,29,team beta,4
+TKT01021,EMP0956,SmartGov,High,19.5,Team Gamma,2.5
+TKT01022,EMP0113,RetailNest,Critical,2.5,Team Beta,3.7
+TKT01023,EMP1157,smartgov,high,17.6,team beta,2.9
+TKT01024,EMP1107,InsureNow,Low,10.5,Team Alpha,1.3
+TKT01025,EMP1067,GreenEnergy,high,18.5,Team Gamma ,1.6
+TKT01026,EMP1171,PayQuick,High,21.1,Team Alpha,4.9
+TKT01027,EMP0145,AgroTech,high,9.2,team beta,3.1
+TKT01028,EMP0385,AgroTech,high,15.6,Team Beta,3.5
+TKT01029,EMP1092,EduSpark Inc,medium,19.4,Team Gamma,3
+TKT01030,EMP0380,RetailNest,medium,4.5,Team Alpha,2.3
+TKT01031,EMP0873,globalbank ltd,CRITICAL,29.2,team beta,3.3
+TKT01032,EMP0325,GreenEnergy,High,29.4,Team Gamma ,1.5
+TKT01033,EMP0793,MediaStream,CRITICAL,26.3,Team Delta,3.1
+TKT01034,EMP0681,AutoDrive Co,medium,24.3,Team Alpha,2.3
+TKT01035,EMP0944,SmartGov,medium,,team beta,1.4
+TKT01036,EMP0645,LogiTrack,High,4.1,Team Alpha,3.1
+TKT01037,EMP1375,RetailNest,Low,27.6,team beta,4.5
+TKT01038,EMP1204,AutoDrive Co ,Medium,18,Team Alpha,2
+TKT01039,EMP1071,BuildRight,Medium,2,team beta,3
+TKT01040,EMP1078,EduSpark Inc,High,9.9,Team Alpha,3.8
+TKT01041,EMP1023,RetailNest,medium,8.4,Team Beta,2.6
+TKT01042,EMP0473,AgroTech,Critical,13.3,Team Beta,1.2
+TKT01043,EMP0184,LogiTrack,Medium,17.3,Team Beta,
+TKT01044,EMP1048,MediCore Systems ,Critical,,team beta,4
+TKT01045,EMP0160,retailnest,Critical,27.6,Team Gamma,3.8
+TKT01046,EMP1370,GlobalBank Ltd,High,7.1,Team Alpha,4.3
+TKT01047,EMP0454,MediCore Systems ,medium,,team beta,2.9
+TKT01048,EMP0882,EduSpark Inc,High,5.1,Team Gamma,1.9
+TKT01049,EMP0416,EduSpark Inc,Critical,27.4,Team Delta,2.9
+TKT01050,EMP0035,AutoDrive Co,CRITICAL,10,Team Delta,4.4
+TKT01051,EMP0381,RetailNest,CRITICAL,3.3,Team Delta,1.4
+TKT01052,EMP1393,EduSpark Inc,medium,22.9,Team Alpha,3.8
+TKT01053,EMP0312,AutoDrive Co,High,13,Team Alpha,1.5
+TKT01054,EMP0816,MediCore Systems,Medium,11.9,Team Gamma ,4.5
+TKT01055,EMP0931,insureNow,Medium,2.3,team beta,3.7
+TKT01056,EMP0635,MediaStream,Low,25.7,Team Alpha,4.1
+TKT01057,EMP0052,GreenEnergy,high,2.7,team beta,2.7
+TKT01058,EMP0176,RetailNest,medium,5.3,Team Gamma ,3.1
+TKT01059,EMP0124,smartgov,High,2.7,Team Gamma,2.8
+TKT01060,EMP0894,globalbank ltd,Low,14.6,team beta,3.7
+TKT01061,EMP0241,smartgov,High,1.6,Team Beta,2
+TKT01062,EMP1435,insureNow,Critical,21.6,Team Gamma,4.2
+TKT01063,EMP0950,AutoDrive Co ,CRITICAL,27.5,Team Alpha,3.7
+TKT01064,EMP1104,GreenEnergy,Medium,1.4,Team Gamma ,1.7
+TKT01065,EMP0076,AutoDrive Co,CRITICAL,12.8,Team Alpha,
+TKT01066,EMP0683,MediCore Systems,Medium,29.4,Team Beta,3.2
+TKT01067,EMP0212,AutoDrive Co,Low,22.6,Team Delta,4.3
+TKT01068,EMP0507,AgroTech,high,12.6,Team Beta,1
+TKT01069,EMP0416,MediCore Systems,Low,9.1,Team Gamma,1.9
+TKT01070,EMP1318,globalbank ltd,Critical,26.4,Team Alpha,2.3
+TKT01071,EMP0283,insureNow,high,7.8,Team Alpha,2.9
+TKT01072,EMP1341,PayQuick,Medium,24.1,Team Alpha,2.3
+TKT01073,EMP0664,InsureNow,Low,17.3,Team Alpha,4.2
+TKT01074,EMP0144,GreenEnergy,Critical,5.6,Team Gamma,4.1
+TKT01075,EMP1274,PayQuick,Critical,8.7,Team Alpha,3.4
+TKT01076,EMP0409,BuildRight,medium,4.4,Team Alpha,1.2
+TKT01077,EMP0908,RetailNest,CRITICAL,14.3,Team Delta,1.9
+TKT01078,EMP0475,EduSpark Inc,CRITICAL,20.4,Team Delta,2.8
+TKT01079,EMP0787,LogiTrack,Low,20.4,Team Beta,3.1
+TKT01080,EMP0422,globalbank ltd,medium,1.9,Team Alpha,2.7
+TKT01081,EMP1331,AutoDrive Co ,high,3,Team Gamma,
+TKT01082,EMP1296,retailnest,medium,23.6,Team Alpha,4
+TKT01083,EMP1044,HealthFirst,medium,4.8,Team Beta,4.8
+TKT01084,EMP0330,SmartGov,high,14.6,Team Gamma ,3.8
+TKT01085,EMP1418,RetailNest,Medium,16.9,Team Delta,4.3
+TKT01086,EMP1012,EduSpark Inc,High,24.8,Team Gamma ,2.8
+TKT01087,EMP0982,insureNow,Medium,20.9,Team Gamma ,1.4
+TKT01088,EMP0202,AutoDrive Co,High,2.4,Team Gamma ,3.3
+TKT01089,EMP0956,EduSpark Inc,Low,16.5,Team Alpha,1.2
+TKT01090,EMP1211,HealthFirst,high,29.9,Team Alpha,
+TKT01091,EMP0984,SmartGov,Medium,21.1,team beta,4.1
+TKT01092,EMP0439,retailnest,Medium,11.2,team beta,1.6
+TKT01093,EMP0880,PayQuick,Medium,1.3,Team Beta,2.8
+TKT01094,EMP0290,LOGITRACK,Critical,5.7,team beta,1.2
+TKT01095,EMP1040,EduSpark Inc,CRITICAL,19.8,Team Alpha,3.3
+TKT01096,EMP1499,GreenEnergy,high,11.4,Team Gamma ,4.5
+TKT01097,EMP0522,insureNow,Medium,0.6,Team Beta,1.6
+TKT01098,EMP1148,EduSpark Inc,medium,4.9,Team Alpha,1.5
+TKT01099,EMP0507,MediCore Systems ,High,3.7,Team Beta,2.3
+TKT01100,EMP0664,MediCore Systems ,high,20.7,Team Beta,4.2
+TKT01101,EMP0175,retailnest,high,15.5,Team Delta,1.4
+TKT01102,EMP1054,globalbank ltd,medium,22,Team Alpha,3.8
+TKT01103,EMP0429,retailnest,High,23.3,team beta,3.8
+TKT01104,EMP0167,AutoDrive Co,High,9.5,Team Gamma ,2.4
+TKT01105,EMP1325,InsureNow,Medium,6.9,Team Gamma ,
+TKT01106,EMP0020,AgroTech,CRITICAL,25,Team Alpha,4.1
+TKT01107,EMP0328,LOGITRACK,High,1.9,Team Beta,4.7
+TKT01108,EMP0268,RetailNest,High,1.5,Team Gamma ,4
+TKT01109,EMP1374,LOGITRACK,Medium,14.6,Team Alpha,2.7
+TKT01110,EMP0936,retailnest,high,25.7,Team Alpha,4.9
+TKT01111,EMP0580,AutoDrive Co,Critical,1.5,Team Gamma ,3
+TKT01112,EMP1029,retailnest,medium,25,Team Gamma,4.1
+TKT01113,EMP0275,AutoDrive Co ,High,4.6,Team Alpha,4
+TKT01114,EMP0632,BuildRight,CRITICAL,18.1,Team Alpha,1
+TKT01115,EMP0595,GlobalBank Ltd,high,11.5,Team Alpha,1.1
+TKT01116,EMP0009,MediCore Systems,Critical,5,Team Alpha,2.8
+TKT01117,EMP1023,AutoDrive Co,CRITICAL,8.5,Team Gamma ,1.2
+TKT01118,EMP1395,EduSpark Inc,Low,21.8,Team Gamma,2.2
+TKT01119,EMP1345,BuildRight,CRITICAL,15.8,Team Alpha,2.8
+TKT01120,EMP0877,SmartGov,CRITICAL,13.8,Team Gamma,1.3
+TKT01121,EMP0970,GreenEnergy,Low,20,Team Gamma,4.2
+TKT01122,EMP1037,LogiTrack,medium,3.3,Team Alpha,3.9
+TKT01123,EMP1347,retailnest,Medium,16,Team Delta,2.6
+TKT01124,EMP0373,globalbank ltd,Low,6,Team Alpha,1.1
+TKT01125,EMP0388,EduSpark Inc,Critical,5.7,Team Beta,
+TKT01126,EMP1411,PayQuick,high,25.1,Team Gamma ,4.1
+TKT01127,EMP1067,PayQuick,Low,14.6,Team Alpha,4.4
+TKT01128,EMP0749,EduSpark Inc,medium,11.4,Team Delta,1.9
+TKT01129,EMP0715,InsureNow,High,24.7,Team Alpha,3.5
+TKT01130,EMP0930,LogiTrack,Low,29.3,Team Gamma,2.5
+TKT01131,EMP0955,PayQuick,CRITICAL,28.1,team beta,4.8
+TKT01132,EMP0120,EduSpark Inc,CRITICAL,2.8,Team Gamma ,4.5
+TKT01133,EMP0852,RetailNest,High,19.9,Team Gamma,2.3
+TKT01134,EMP0309,RetailNest,High,29.6,Team Gamma,2.4
+TKT01135,EMP1072,MediaStream,Critical,20.5,Team Gamma ,1.7
+TKT01136,EMP0214,EduSpark Inc,Medium,29.9,Team Gamma ,1.8
+TKT01137,EMP1424,GreenEnergy,Low,24.6,Team Delta,4.8
+TKT01138,EMP1351,MediaStream,medium,27,Team Beta,1.5
+TKT01139,EMP0650,EduSpark Inc,Medium,14.9,Team Delta,4.1
+TKT01140,EMP0044,retailnest,high,3.5,Team Alpha,2.6
+TKT01141,EMP0232,smartgov,medium,24.9,team beta,
+TKT01142,EMP0864,TravelNest,Low,29.4,Team Alpha,4.4
+TKT01143,EMP1347,EduSpark Inc,High,16.3,Team Beta,2.9
+TKT01144,EMP1470,AutoDrive Co ,high,27.3,Team Gamma,1.3
+TKT01145,EMP0951,AgroTech,CRITICAL,23.7,Team Beta,4.9
+TKT01146,EMP0204,LogiTrack,medium,26.2,Team Alpha,2.7
+TKT01147,EMP0480,PayQuick,High,15.5,Team Alpha,3.2
+TKT01148,EMP0982,InsureNow,medium,28.6,Team Gamma,1.3
+TKT01149,EMP0169,BuildRight,High,2.2,Team Alpha,3.8
+TKT01150,EMP0075,TravelNest,CRITICAL,18,Team Alpha,1.6
+TKT01151,EMP1048,HealthFirst,high,0.9,Team Gamma,3.2
+TKT01152,EMP1331,GreenEnergy,high,,Team Alpha,2.7
+TKT01153,EMP0870,HealthFirst,high,22.5,Team Beta,4.4
+TKT01154,EMP1391,globalbank ltd,high,22,team beta,3.4
+TKT01155,EMP0741,AutoDrive Co,High,5.7,Team Delta,3.6
+TKT01156,EMP0994,retailnest,Low,9.2,Team Gamma,3.8
+TKT01157,EMP0084,GreenEnergy,medium,,Team Gamma ,1.5
+TKT01158,EMP0120,GreenEnergy,Low,27.6,team beta,1.3
+TKT01159,EMP0528,EduSpark Inc,CRITICAL,17.6,Team Gamma ,3.4
+TKT01160,EMP0916,GlobalBank Ltd,Low,15.3,team beta,3.5
+TKT01161,EMP0354,smartgov,Critical,10,Team Beta,3.2
+TKT01162,EMP0916,AutoDrive Co,High,18.5,Team Beta,5
+TKT01163,EMP1301,GreenEnergy,Medium,10.4,Team Alpha,1.3
+TKT01164,EMP0265,HealthFirst,Critical,1.9,Team Beta,3.5
+TKT01165,EMP1312,AutoDrive Co ,Critical,20,Team Gamma,3.1
+TKT01166,EMP0109,smartgov,Critical,21.8,Team Beta,2.8
+TKT01167,EMP0855,AutoDrive Co,High,16.7,Team Alpha,4.3
+TKT01168,EMP0446,LogiTrack,High,7.3,Team Delta,2.5
+TKT01169,EMP1106,InsureNow,Medium,19.4,Team Alpha,1.4
+TKT01170,EMP0286,RetailNest,high,24.5,Team Alpha,4.1
+TKT01171,EMP1091,EduSpark Inc,Medium,24.7,Team Beta,
+TKT01172,EMP0554,MediaStream,Critical,2.2,Team Gamma,4.3
+TKT01173,EMP0224,TravelNest,high,15.5,Team Gamma,2.1
+TKT01174,EMP1331,InsureNow,High,4.8,Team Gamma,3.7
+TKT01175,EMP0938,insureNow,high,29.5,Team Alpha,2.3
+TKT01176,EMP0393,GreenEnergy,Low,22.6,Team Delta,1.2
+TKT01177,EMP0455,SmartGov,Critical,,Team Gamma ,1.5
+TKT01178,EMP1372,GlobalBank Ltd,Critical,29.9,Team Delta,2.9
+TKT01179,EMP1028,HealthFirst,medium,23.1,Team Gamma ,2
+TKT01180,EMP0428,smartgov,Critical,5.3,Team Delta,2.7
+TKT01181,EMP0606,LOGITRACK,high,26,Team Alpha,1.1
+TKT01182,EMP0278,LogiTrack,Low,2.8,Team Alpha,3.4
+TKT01183,EMP0048,MediCore Systems ,medium,7.6,team beta,
+TKT01184,EMP0556,AutoDrive Co ,Low,23.8,Team Gamma,2.6
+TKT01185,EMP1263,AutoDrive Co ,medium,6.9,team beta,4.5
+TKT01186,EMP0029,PayQuick,High,18.5,Team Gamma ,1.6
+TKT01187,EMP0979,AgroTech,CRITICAL,14,Team Alpha,2.1
+TKT01188,EMP0538,SmartGov,Critical,2.1,team beta,4.9
+TKT01189,EMP0967,MediCore Systems ,Critical,6.7,Team Delta,3
+TKT01190,EMP0135,EduSpark Inc,Medium,1.1,Team Gamma,2.2
+TKT01191,EMP0819,insureNow,high,23.9,Team Gamma ,3
+TKT01192,EMP0664,GreenEnergy,Low,27.5,Team Alpha,1.3
+TKT01193,EMP1426,insureNow,High,12.1,Team Gamma ,1.7
+TKT01194,EMP0641,GreenEnergy,Critical,4.3,Team Beta,4.7
+TKT01195,EMP0099,AgroTech,Medium,11.9,Team Alpha,2.9
+TKT01196,EMP0990,InsureNow,High,18.6,team beta,4
+TKT01197,EMP1446,TravelNest,CRITICAL,29.1,Team Gamma,2.6
+TKT01198,EMP1085,GreenEnergy,Low,4.3,Team Delta,3.7
+TKT01199,EMP0822,retailnest,High,24,Team Beta,2.6
+TKT01200,EMP1500,AgroTech,High,3.7,Team Alpha,4.3
+TKT01201,EMP1130,PayQuick,medium,2.7,Team Alpha,4.3
+TKT01202,EMP0295,EduSpark Inc,Medium,29.4,Team Gamma,3.6
+TKT01203,EMP0912,AutoDrive Co,CRITICAL,3.3,team beta,3.4
+TKT01204,EMP0156,RetailNest,medium,,Team Beta,4.1
+TKT01205,EMP1008,AgroTech,high,17.2,Team Alpha,3.4
+TKT01206,EMP0610,InsureNow,Critical,26.9,Team Beta,2.9
+TKT01207,EMP1495,MediaStream,high,27.3,Team Gamma ,3
+TKT01208,EMP1288,GlobalBank Ltd,medium,2.3,Team Gamma,1
+TKT01209,EMP1083,EduSpark Inc,Medium,5.9,Team Delta,3.4
+TKT01210,EMP0596,EduSpark Inc,Critical,21.1,Team Alpha,4.8
+TKT01211,EMP0393,HealthFirst,medium,21.9,team beta,4.2
+TKT01212,EMP0339,EduSpark Inc,medium,19.8,Team Delta,1.1
+TKT01213,EMP1364,LOGITRACK,High,4.4,Team Alpha,2.4
+TKT01214,EMP0533,AutoDrive Co,Low,27,Team Alpha,4
+TKT01215,EMP0031,GlobalBank Ltd,high,14.7,Team Gamma ,2.9
+TKT01216,EMP1335,globalbank ltd,CRITICAL,15.4,Team Alpha,4.5
+TKT01217,EMP0447,AgroTech,Critical,19.9,Team Delta,3.4
+TKT01218,EMP1336,AgroTech,High,2.9,Team Alpha,1.5
+TKT01219,EMP1039,LOGITRACK,High,13.6,Team Gamma,2.9
+TKT01220,EMP1477,EduSpark Inc,Low,21,Team Alpha,3.3
+TKT01221,EMP0197,HealthFirst,CRITICAL,22.7,Team Alpha,1.9
+TKT01222,EMP1456,GlobalBank Ltd,CRITICAL,17.8,Team Alpha,2.2
+TKT01223,EMP0145,LOGITRACK,Critical,4.9,Team Gamma,2.3
+TKT01224,EMP1362,retailnest,Low,22.7,Team Delta,1
+TKT01225,EMP1033,LogiTrack,Critical,9.5,team beta,2.7
+TKT01226,EMP0271,SmartGov,High,22.3,team beta,4.5
+TKT01227,EMP1472,globalbank ltd,CRITICAL,1.8,Team Alpha,4.2
+TKT01228,EMP0409,RetailNest,medium,8.6,Team Alpha,2
+TKT01229,EMP1384,MediCore Systems ,CRITICAL,3.3,team beta,2.5
+TKT01230,EMP0421,MediCore Systems,high,8.3,Team Alpha,1.2
+TKT01231,EMP0424,globalbank ltd,High,16.3,Team Alpha,2.1
+TKT01232,EMP0048,retailnest,CRITICAL,,Team Alpha,4.2
+TKT01233,EMP0551,MediCore Systems ,CRITICAL,24.3,Team Beta,1.9
+TKT01234,EMP0240,GlobalBank Ltd,medium,8.2,Team Gamma,2.8
+TKT01235,EMP1327,GlobalBank Ltd,medium,7.9,Team Alpha,4
+TKT01236,EMP0924,AutoDrive Co,High,7.5,Team Delta,
+TKT01237,EMP1386,SmartGov,medium,3.3,Team Beta,4.6
+TKT01238,EMP0395,PayQuick,medium,2.8,team beta,4.7
+TKT01239,EMP0660,BuildRight,High,8.8,Team Delta,1.4
+TKT01240,EMP0668,HealthFirst,CRITICAL,13.3,Team Gamma ,4.4
+TKT01241,EMP0005,LogiTrack,high,26.5,Team Alpha,3.8
+TKT01242,EMP0506,globalbank ltd,Critical,6.3,Team Alpha,
+TKT01243,EMP0786,GlobalBank Ltd,high,5.3,Team Alpha,4.1
+TKT01244,EMP0531,MediCore Systems ,High,11.8,Team Delta,4.3
+TKT01245,EMP1393,MediCore Systems ,CRITICAL,4.5,Team Alpha,4.1
+TKT01246,EMP0861,AgroTech,CRITICAL,8.7,Team Delta,4
+TKT01247,EMP0392,SmartGov,Low,10.4,Team Alpha,2.8
+TKT01248,EMP0803,RetailNest,Medium,21.7,Team Gamma,4.2
+TKT01249,EMP0532,insureNow,Medium,23.3,Team Gamma,4.7
+TKT01250,EMP0134,AutoDrive Co ,CRITICAL,19.7,Team Alpha,2.5
+TKT01251,EMP1441,EduSpark Inc,CRITICAL,,Team Alpha,1.6
+TKT01252,EMP0784,TravelNest,High,1.4,Team Beta,4.1
+TKT01253,EMP1114,GreenEnergy,high,17.6,team beta,4.4
+TKT01254,EMP0935,TravelNest,High,26.4,team beta,3.4
+TKT01255,EMP0718,AutoDrive Co,high,5.6,Team Gamma,2.6
+TKT01256,EMP1325,AgroTech,High,12,Team Gamma ,2.7
+TKT01257,EMP0654,LogiTrack,Medium,18,Team Delta,5
+TKT01258,EMP1479,MediCore Systems,high,25.4,Team Gamma ,3.4
+TKT01259,EMP0999,AgroTech,high,25,team beta,2.9
+TKT01260,EMP1029,MediaStream,CRITICAL,9.3,Team Gamma,4.4
+TKT01261,EMP0171,AgroTech,Critical,6.9,Team Alpha,4.3
+TKT01262,EMP0355,PayQuick,Critical,19.6,Team Alpha,1.9
+TKT01263,EMP1113,smartgov,medium,,Team Gamma ,1.1
+TKT01264,EMP0203,AgroTech,High,24,Team Gamma ,2.2
+TKT01265,EMP0849,globalbank ltd,CRITICAL,12.3,Team Alpha,4.3
+TKT01266,EMP1065,HealthFirst,High,20.5,Team Gamma ,2
+TKT01267,EMP1004,InsureNow,Medium,28.4,Team Gamma ,
+TKT01268,EMP0488,RetailNest,Medium,17.5,Team Alpha,3.3
+TKT01269,EMP1219,globalbank ltd,CRITICAL,14.2,Team Beta,2.9
+TKT01270,EMP1356,SmartGov,Critical,23.3,Team Alpha,2.6
+TKT01271,EMP0093,AgroTech,Critical,24.8,team beta,4
+TKT01272,EMP1203,LOGITRACK,high,26.5,Team Beta,
+TKT01273,EMP0078,AutoDrive Co ,high,2.2,Team Delta,2.6
+TKT01274,EMP0560,AutoDrive Co,CRITICAL,,Team Alpha,4.4
+TKT01275,EMP0331,MediaStream,High,24.9,Team Delta,4.2
+TKT01276,EMP1070,HealthFirst,High,29.9,Team Alpha,3.4
+TKT01277,EMP0829,EduSpark Inc,high,11,Team Alpha,
+TKT01278,EMP1302,RetailNest,Critical,22.1,Team Beta,4.7
+TKT01279,EMP0209,MediaStream,Low,6.5,team beta,4.2
+TKT01280,EMP0322,AutoDrive Co,CRITICAL,17,Team Gamma,3
+TKT01281,EMP0383,LOGITRACK,Medium,20.4,Team Gamma ,3.1
+TKT01282,EMP0555,SmartGov,high,29.3,Team Alpha,3.7
+TKT01283,EMP0180,EduSpark Inc,medium,27.3,Team Alpha,4.6
+TKT01284,EMP0685,AutoDrive Co ,Low,15.8,team beta,1.2
+TKT01285,EMP1457,EduSpark Inc,High,18.5,team beta,1.9
+TKT01286,EMP0788,LOGITRACK,High,8.9,Team Alpha,4.8
+TKT01287,EMP0734,HealthFirst,CRITICAL,12.7,Team Beta,3.9
+TKT01288,EMP0892,insureNow,Critical,11.6,Team Delta,3.4
+TKT01289,EMP0429,smartgov,Low,9.9,Team Delta,1.2
+TKT01290,EMP0552,SmartGov,High,18.5,Team Gamma,4.3
+TKT01291,EMP0819,MediCore Systems ,CRITICAL,28.1,Team Alpha,3.9
+TKT01292,EMP0577,EduSpark Inc,High,9.6,Team Beta,3.1
+TKT01293,EMP0193,GlobalBank Ltd,medium,6.7,Team Gamma ,2
+TKT01294,EMP0817,MediaStream,High,,Team Alpha,1
+TKT01295,EMP0451,EduSpark Inc,Critical,,Team Beta,4.6
+TKT01296,EMP1234,AgroTech,Critical,14.4,team beta,4
+TKT01297,EMP0794,MediaStream,CRITICAL,4.9,Team Alpha,3.3
+TKT01298,EMP0625,MediCore Systems,Low,,Team Gamma,
+TKT01299,EMP1122,BuildRight,Critical,14.5,Team Beta,1.9
+TKT01300,EMP0504,GlobalBank Ltd,high,2.4,Team Alpha,3.9
+TKT01301,EMP1054,HealthFirst,CRITICAL,5.8,Team Beta,2.6
+TKT01302,EMP1184,GlobalBank Ltd,medium,12.9,Team Gamma ,2.6
+TKT01303,EMP1407,GlobalBank Ltd,high,18.6,Team Alpha,4.1
+TKT01304,EMP0249,globalbank ltd,Critical,22.6,team beta,
+TKT01305,EMP0722,RetailNest,CRITICAL,2.1,Team Alpha,3.6
+TKT01306,EMP0681,AutoDrive Co ,Low,17.6,Team Alpha,4.4
+TKT01307,EMP0526,LogiTrack,High,8.3,Team Alpha,
+TKT01308,EMP0731,MediCore Systems ,Medium,15.6,team beta,4
+TKT01309,EMP0924,LogiTrack,High,24.7,Team Delta,2.3
+TKT01310,EMP1442,InsureNow,Low,29.1,team beta,1.5
+TKT01311,EMP0235,insureNow,Critical,22,Team Alpha,2.7
+TKT01312,EMP1228,LOGITRACK,high,22.4,Team Gamma,3.9
+TKT01313,EMP0704,AgroTech,CRITICAL,0.9,Team Gamma ,4.9
+TKT01314,EMP0611,EduSpark Inc,CRITICAL,21.6,Team Alpha,
+TKT01315,EMP1232,MediCore Systems,high,6.5,Team Delta,3.1
+TKT01316,EMP0661,RetailNest,Medium,26.6,Team Gamma,3.2
+TKT01317,EMP1252,retailnest,Low,15.4,Team Gamma ,1.8
+TKT01318,EMP0134,retailnest,medium,27.8,Team Beta,1.3
+TKT01319,EMP0746,retailnest,CRITICAL,20.4,Team Alpha,4.6
+TKT01320,EMP0030,TravelNest,high,5.2,Team Gamma ,2.7
+TKT01321,EMP0580,HealthFirst,high,19.2,Team Gamma,2.4
+TKT01322,EMP1418,MediaStream,Medium,20.5,Team Alpha,2.5
+TKT01323,EMP0885,EduSpark Inc,High,27.9,Team Gamma,4.6
+TKT01324,EMP0512,LogiTrack,high,19.9,Team Alpha,4.4
+TKT01325,EMP0417,smartgov,high,1.9,Team Beta,2.8
+TKT01326,EMP0766,LOGITRACK,Critical,9.6,Team Delta,4.5
+TKT01327,EMP1370,MediCore Systems,Low,13.8,Team Alpha,4.1
+TKT01328,EMP0039,TravelNest,High,,Team Alpha,1.4
+TKT01329,EMP1253,SmartGov,High,20.9,Team Alpha,4.1
+TKT01330,EMP0976,LOGITRACK,Low,3.2,Team Alpha,
+TKT01331,EMP1353,MediCore Systems,High,7.8,Team Delta,1.7
+TKT01332,EMP0712,GlobalBank Ltd,medium,23.9,Team Delta,2.6
+TKT01333,EMP0747,LogiTrack,high,2.7,Team Gamma,4.7
+TKT01334,EMP0644,EduSpark Inc,high,1.8,team beta,2.3
+TKT01335,EMP1047,GreenEnergy,High,13.7,team beta,2
+TKT01336,EMP1201,HealthFirst,Low,11.6,team beta,4.7
+TKT01337,EMP0613,MediCore Systems ,High,21.2,Team Beta,1.2
+TKT01338,EMP1405,RetailNest,medium,,Team Alpha,4.5
+TKT01339,EMP0549,LogiTrack,medium,23,Team Gamma,2.4
+TKT01340,EMP0783,RetailNest,Low,5.3,team beta,2.2
+TKT01341,EMP1301,MediaStream,Medium,20.5,Team Alpha,3.6
+TKT01342,EMP0774,SmartGov,medium,6.6,Team Gamma ,3.8
+TKT01343,EMP0362,BuildRight,High,22.4,Team Delta,4.2
+TKT01344,EMP1436,AutoDrive Co ,High,21.9,team beta,1.3
+TKT01345,EMP1146,retailnest,Low,2.9,Team Gamma ,4.2
+TKT01346,EMP0147,insureNow,Low,23.6,Team Alpha,1.3
+TKT01347,EMP0460,retailnest,CRITICAL,23.2,team beta,1.8
+TKT01348,EMP0296,LogiTrack,High,16.7,Team Alpha,3.6
+TKT01349,EMP1271,MediCore Systems ,High,28.7,Team Delta,2.5
+TKT01350,EMP0218,MediCore Systems ,Medium,22.6,Team Alpha,1.4
+TKT01351,EMP1069,InsureNow,Low,25.9,Team Gamma ,1.6
+TKT01352,EMP0922,MediCore Systems,medium,13,Team Alpha,3.5
+TKT01353,EMP1123,AutoDrive Co ,Medium,2.5,Team Alpha,1.5
+TKT01354,EMP0158,insureNow,Low,3.7,team beta,1.1
+TKT01355,EMP0988,MediCore Systems,Low,5,Team Alpha,5
+TKT01356,EMP0794,AutoDrive Co ,High,15.6,team beta,4.6
+TKT01357,EMP1434,GlobalBank Ltd,medium,13.1,team beta,2.6
+TKT01358,EMP0689,globalbank ltd,Critical,1.2,Team Beta,2.4
+TKT01359,EMP1497,retailnest,Critical,8.3,Team Delta,
+TKT01360,EMP1392,TravelNest,medium,12.4,Team Gamma ,
+TKT01361,EMP0315,MediCore Systems,Critical,13.7,Team Alpha,2
+TKT01362,EMP0180,BuildRight,CRITICAL,8.3,Team Beta,1.3
+TKT01363,EMP0055,AgroTech,Medium,,Team Gamma,1.6
+TKT01364,EMP1468,HealthFirst,medium,3.6,Team Alpha,3
+TKT01365,EMP0639,MediaStream,High,22,team beta,3.6
+TKT01366,EMP1227,EduSpark Inc,Medium,27.3,Team Delta,2.7
+TKT01367,EMP1477,LogiTrack,medium,8.9,Team Alpha,1
+TKT01368,EMP1413,RetailNest,Medium,8.3,Team Beta,4.3
+TKT01369,EMP1240,GreenEnergy,high,15.8,Team Delta,2.3
+TKT01370,EMP1304,insureNow,Critical,17,Team Delta,3.6
+TKT01371,EMP0559,LogiTrack,Critical,27.9,Team Gamma,2.2
+TKT01372,EMP0987,TravelNest,CRITICAL,7.1,Team Gamma ,4.5
+TKT01373,EMP0954,globalbank ltd,Medium,18.1,Team Beta,3.1
+TKT01374,EMP0315,retailnest,CRITICAL,3.6,Team Beta,3.9
+TKT01375,EMP1047,AutoDrive Co ,Low,6.9,Team Alpha,1.5
+TKT01376,EMP1120,TravelNest,Critical,28.2,Team Gamma ,4.9
+TKT01377,EMP0378,HealthFirst,Medium,16.9,Team Alpha,3.9
+TKT01378,EMP0581,GlobalBank Ltd,Critical,4.9,Team Alpha,4.5
+TKT01379,EMP0018,PayQuick,Low,13.4,Team Alpha,
+TKT01380,EMP0813,HealthFirst,Low,21.1,Team Alpha,1.1
+TKT01381,EMP1486,HealthFirst,Low,27.8,Team Beta,2.1
+TKT01382,EMP1228,GlobalBank Ltd,CRITICAL,1.7,Team Gamma ,4
+TKT01383,EMP0626,globalbank ltd,High,7.7,Team Gamma,3.2
+TKT01384,EMP0871,MediCore Systems,Low,8.7,Team Gamma,1.3
+TKT01385,EMP0798,PayQuick,Critical,6.5,Team Alpha,1.9
+TKT01386,EMP0749,TravelNest,CRITICAL,6,Team Alpha,3.5
+TKT01387,EMP0003,retailnest,CRITICAL,18.2,Team Gamma ,4.9
+TKT01388,EMP1314,AutoDrive Co ,Low,15.8,Team Gamma ,2.2
+TKT01389,EMP0639,AutoDrive Co,Critical,17.5,Team Alpha,3.9
+TKT01390,EMP0631,PayQuick,Medium,5,Team Alpha,1
+TKT01391,EMP1440,PayQuick,Medium,21.5,Team Alpha,1.4
+TKT01392,EMP1100,TravelNest,CRITICAL,14.7,Team Delta,2
+TKT01393,EMP1486,SmartGov,CRITICAL,19,Team Alpha,4.4
+TKT01394,EMP1471,globalbank ltd,High,8.5,Team Beta,4
+TKT01395,EMP0842,LOGITRACK,medium,16.3,Team Alpha,2.7
+TKT01396,EMP0745,retailnest,CRITICAL,11.5,team beta,3.4
+TKT01397,EMP0300,RetailNest,medium,2.4,team beta,3.1
+TKT01398,EMP1412,BuildRight,High,9.7,Team Gamma ,4.7
+TKT01399,EMP1376,retailnest,CRITICAL,4.1,team beta,1.9
+TKT01400,EMP1205,EduSpark Inc,High,7.6,Team Delta,3.6
+TKT01401,EMP0406,LOGITRACK,medium,28.1,Team Gamma,2.7
+TKT01402,EMP0852,HealthFirst,CRITICAL,12.9,Team Gamma ,5
+TKT01403,EMP1214,retailnest,high,5.5,team beta,3.5
+TKT01404,EMP1310,GreenEnergy,Medium,21.1,Team Gamma,
+TKT01405,EMP1370,MediCore Systems,High,11,Team Gamma,2.3
+TKT01406,EMP0751,MediaStream,medium,10.3,team beta,4.4
+TKT01407,EMP1449,MediCore Systems ,Critical,18,Team Beta,2.3
+TKT01408,EMP0003,smartgov,Low,30,Team Alpha,2.9
+TKT01409,EMP0127,smartgov,Low,24.1,Team Alpha,1.1
+TKT01410,EMP0046,EduSpark Inc,Low,12.8,Team Alpha,4.4
+TKT01411,EMP1112,MediaStream,CRITICAL,3.3,Team Delta,1.5
+TKT01412,EMP0329,MediaStream,Medium,,Team Alpha,3
+TKT01413,EMP1024,GlobalBank Ltd,medium,17.4,Team Beta,2.1
+TKT01414,EMP0560,SmartGov,high,15.9,Team Beta,5
+TKT01415,EMP0493,GreenEnergy,Medium,11.5,Team Gamma ,3.9
+TKT01416,EMP0007,TravelNest,Medium,6.5,Team Alpha,1.5
+TKT01417,EMP0547,AgroTech,Critical,14.5,Team Gamma ,4
+TKT01418,EMP0895,AgroTech,CRITICAL,13.7,Team Alpha,3.7
+TKT01419,EMP0220,InsureNow,Low,11.1,Team Beta,2.4
+TKT01420,EMP0494,AutoDrive Co ,high,21.9,Team Alpha,4.4
+TKT01421,EMP0722,SmartGov,Low,15.1,Team Alpha,3.7
+TKT01422,EMP0939,MediCore Systems,Critical,5.4,Team Alpha,4.8
+TKT01423,EMP0715,AgroTech,Medium,19.4,Team Alpha,1.6
+TKT01424,EMP1139,InsureNow,CRITICAL,27,Team Beta,4.1
+TKT01425,EMP0467,LOGITRACK,High,12.8,team beta,4
+TKT01426,EMP0155,retailnest,Low,,Team Gamma ,1.5
+TKT01427,EMP1439,MediCore Systems,Critical,7.6,team beta,2.5
+TKT01428,EMP1141,SmartGov,high,6.8,Team Delta,3.1
+TKT01429,EMP0301,MediCore Systems ,medium,0.5,Team Delta,2.9
+TKT01430,EMP0783,globalbank ltd,Low,27.5,Team Delta,1.2
+TKT01431,EMP0498,EduSpark Inc,Medium,16.8,Team Beta,1.8
+TKT01432,EMP0147,MediCore Systems ,medium,25.2,Team Alpha,3.8
+TKT01433,EMP0646,retailnest,high,28.6,Team Delta,2.3
+TKT01434,EMP0838,SmartGov,Critical,27,Team Alpha,4.5
+TKT01435,EMP1346,MediCore Systems ,Critical,26.3,team beta,1.7
+TKT01436,EMP1362,BuildRight,Medium,17.8,Team Gamma,4.1
+TKT01437,EMP0512,globalbank ltd,CRITICAL,23.1,team beta,3.6
+TKT01438,EMP1126,LogiTrack,High,13.8,Team Gamma,4.1
+TKT01439,EMP1047,MediaStream,Critical,6.4,Team Gamma ,3.7
+TKT01440,EMP0029,smartgov,high,29,Team Beta,1.8
+TKT01441,EMP0476,retailnest,CRITICAL,20.8,Team Alpha,4
+TKT01442,EMP0652,EduSpark Inc,Critical,4.7,Team Gamma ,2.6
+TKT01443,EMP1319,insureNow,Critical,24.6,Team Delta,3.5
+TKT01444,EMP0578,GlobalBank Ltd,Critical,13.8,Team Gamma,1.5
+TKT01445,EMP1200,LOGITRACK,medium,2.7,Team Gamma ,
+TKT01446,EMP1348,GreenEnergy,High,,Team Beta,3.7
+TKT01447,EMP1126,MediCore Systems ,Medium,29.3,team beta,2
+TKT01448,EMP1272,GlobalBank Ltd,Low,27.3,Team Alpha,2.8
+TKT01449,EMP1383,MediCore Systems ,Medium,27.1,team beta,2.1
+TKT01450,EMP0498,BuildRight,Medium,9.7,Team Alpha,4.5
+TKT01451,EMP0585,SmartGov,CRITICAL,3.7,Team Gamma ,2.8
+TKT01452,EMP0646,LOGITRACK,medium,19,Team Alpha,3.7
+TKT01453,EMP0341,AutoDrive Co,high,11.2,Team Alpha,4.9
+TKT01454,EMP0264,GlobalBank Ltd,high,16.2,Team Alpha,1.9
+TKT01455,EMP1349,insureNow,medium,15.2,Team Beta,1.3
+TKT01456,EMP0985,SmartGov,Low,,Team Alpha,2.3
+TKT01457,EMP0835,insureNow,high,29.1,team beta,1.9
+TKT01458,EMP0502,LOGITRACK,CRITICAL,11.9,Team Gamma ,3.1
+TKT01459,EMP1272,SmartGov,Low,29,Team Gamma ,3.5
+TKT01460,EMP0103,PayQuick,high,27.6,Team Gamma ,2.5
+TKT01461,EMP1446,globalbank ltd,Medium,29.7,Team Alpha,4.8
+TKT01462,EMP0721,MediCore Systems ,high,13.9,Team Alpha,3.4
+TKT01463,EMP0897,insureNow,Critical,15,Team Alpha,4.7
+TKT01464,EMP0028,BuildRight,CRITICAL,1.9,team beta,2.4
+TKT01465,EMP1420,LogiTrack,medium,8.1,Team Gamma,3.7
+TKT01466,EMP0958,BuildRight,Medium,16.6,Team Alpha,2.7
+TKT01467,EMP1363,TravelNest,Medium,21.8,team beta,4.8
+TKT01468,EMP0685,AutoDrive Co,medium,20.7,Team Alpha,2.3
+TKT01469,EMP0858,smartgov,Low,18.5,Team Delta,1.9
+TKT01470,EMP0544,InsureNow,medium,11.6,Team Alpha,5
+TKT01471,EMP0665,smartgov,High,5.3,Team Gamma,1.4
+TKT01472,EMP1409,smartgov,high,16.6,Team Gamma ,2.5
+TKT01473,EMP0846,smartgov,CRITICAL,21.7,team beta,3.3
+TKT01474,EMP1294,insureNow,Medium,17.2,team beta,
+TKT01475,EMP1316,TravelNest,medium,18.1,Team Delta,2.4
+TKT01476,EMP0802,MediCore Systems,high,28.7,team beta,1
+TKT01477,EMP0043,LOGITRACK,Critical,12,Team Alpha,4.3
+TKT01478,EMP0609,GlobalBank Ltd,high,16.7,Team Alpha,3
+TKT01479,EMP0607,GlobalBank Ltd,Medium,13.2,Team Gamma,3.9
+TKT01480,EMP1325,EduSpark Inc,medium,21.9,Team Gamma ,2
+TKT01481,EMP1024,insureNow,Low,15.2,Team Alpha,4.4
+TKT01482,EMP0461,LogiTrack,Critical,,Team Beta,2.8
+TKT01483,EMP0808,MediCore Systems ,Low,14.9,Team Alpha,1.3
+TKT01484,EMP0029,AutoDrive Co ,Low,21.1,Team Gamma,1.2
+TKT01485,EMP1233,EduSpark Inc,high,15.9,Team Alpha,2
+TKT01486,EMP1471,GreenEnergy,high,2,Team Delta,2.7
+TKT01487,EMP0319,GlobalBank Ltd,medium,8.4,Team Gamma ,3.2
+TKT01488,EMP1068,MediCore Systems ,Critical,24.9,Team Gamma,
+TKT01489,EMP0775,GreenEnergy,Low,23,Team Gamma ,1.9
+TKT01490,EMP0581,EduSpark Inc,medium,8.8,Team Gamma,2.7
+TKT01491,EMP1203,HealthFirst,Medium,5.8,Team Alpha,
+TKT01492,EMP1385,GlobalBank Ltd,Critical,21.7,Team Beta,5
+TKT01493,EMP0821,smartgov,High,8.6,Team Delta,4.5
+TKT01494,EMP0391,GlobalBank Ltd,CRITICAL,24.8,team beta,1.7
+TKT01495,EMP0124,InsureNow,Low,25.8,team beta,
+TKT01496,EMP0243,globalbank ltd,High,0.8,Team Delta,4.2
+TKT01497,EMP0842,InsureNow,Medium,25.3,Team Gamma ,4.6
+TKT01498,EMP0928,LogiTrack,CRITICAL,27.4,Team Alpha,5
+TKT01499,EMP1001,retailnest,Low,19.2,team beta,1.7
+TKT01500,EMP0530,SmartGov,Low,7.6,Team Beta,1.8
+TKT01501,EMP1380,AutoDrive Co,Low,,Team Alpha,4.9
+TKT01502,EMP0669,SmartGov,medium,24.1,Team Gamma ,1.6
+TKT01503,EMP0774,BuildRight,Medium,12.4,Team Gamma,1.7
+TKT01504,EMP0369,MediCore Systems,medium,10.4,Team Alpha,3.5
+TKT01505,EMP0768,GreenEnergy,Low,24.9,Team Gamma,1.9
+TKT01506,EMP1013,AutoDrive Co,Critical,3.3,Team Beta,3.2
+TKT01507,EMP0145,AutoDrive Co,High,17.4,Team Alpha,1.5
+TKT01508,EMP0176,RetailNest,medium,2.3,Team Alpha,2.6
+TKT01509,EMP0710,MediCore Systems ,Medium,23.1,Team Alpha,
+TKT01510,EMP1416,AgroTech,High,29.3,Team Gamma ,3.8
+TKT01511,EMP0473,GreenEnergy,high,11.6,Team Gamma ,4.7
+TKT01512,EMP0979,EduSpark Inc,high,20.7,team beta,4.8
+TKT01513,EMP1151,MediCore Systems ,medium,19.2,Team Gamma,3.8
+TKT01514,EMP0559,BuildRight,Medium,15.7,Team Delta,3.9
+TKT01515,EMP0698,LOGITRACK,Medium,10,Team Alpha,2.3
+TKT01516,EMP0950,PayQuick,High,19.5,Team Delta,3.7
+TKT01517,EMP1205,MediCore Systems ,Low,21.3,Team Gamma,
+TKT01518,EMP1220,insureNow,Critical,7,Team Beta,3.8
+TKT01519,EMP0259,AutoDrive Co,high,24.8,Team Beta,5
+TKT01520,EMP1213,MediaStream,CRITICAL,7.5,team beta,2.3
+TKT01521,EMP0322,globalbank ltd,medium,12.6,Team Gamma,3.4
+TKT01522,EMP1204,AutoDrive Co ,CRITICAL,15.5,Team Alpha,1.8
+TKT01523,EMP1352,GlobalBank Ltd,CRITICAL,17,Team Alpha,3.8
+TKT01524,EMP0427,BuildRight,Low,27.4,Team Gamma ,4.1
+TKT01525,EMP1304,SmartGov,CRITICAL,13.4,team beta,5
+TKT01526,EMP1432,GreenEnergy,High,20.1,Team Alpha,1
+TKT01527,EMP0812,MediaStream,Low,12.2,Team Alpha,1.1
+TKT01528,EMP0329,MediCore Systems ,high,8.7,Team Alpha,1.4
+TKT01529,EMP1400,InsureNow,Critical,10.6,Team Alpha,
+TKT01530,EMP0324,AutoDrive Co,medium,1.2,Team Beta,3.5
+TKT01531,EMP0340,BuildRight,Medium,22.2,Team Alpha,3.1
+TKT01532,EMP0001,MediCore Systems ,high,5,Team Beta,1.3
+TKT01533,EMP0382,GlobalBank Ltd,CRITICAL,6.6,Team Alpha,2.2
+TKT01534,EMP1010,AgroTech,Low,17.4,Team Gamma,
+TKT01535,EMP0004,AutoDrive Co ,Low,9.9,Team Alpha,4.9
+TKT01536,EMP1084,smartgov,Low,26.1,team beta,2.2
+TKT01537,EMP1177,AgroTech,Low,29.7,Team Delta,3.7
+TKT01538,EMP0033,InsureNow,Critical,1.1,Team Gamma,1
+TKT01539,EMP0377,BuildRight,High,16.6,Team Alpha,1.3
+TKT01540,EMP0072,EduSpark Inc,medium,27.5,Team Delta,4.1
+TKT01541,EMP0636,HealthFirst,High,7.6,Team Delta,4.8
+TKT01542,EMP1378,AutoDrive Co ,high,26.2,Team Beta,2.5
+TKT01543,EMP0849,EduSpark Inc,Low,25.5,Team Gamma ,3.2
+TKT01544,EMP0229,RetailNest,High,17.1,Team Delta,1.1
+TKT01545,EMP1132,RetailNest,High,14.6,Team Gamma ,1.9
+TKT01546,EMP1100,globalbank ltd,medium,3.2,Team Alpha,2
+TKT01547,EMP1119,MediaStream,High,27.1,Team Alpha,1.6
+TKT01548,EMP0131,AutoDrive Co,high,14.3,Team Alpha,1.3
+TKT01549,EMP0648,AutoDrive Co ,high,17.1,Team Gamma ,2.8
+TKT01550,EMP0392,AgroTech,Critical,4.5,Team Gamma ,3.3
+TKT01551,EMP0383,GlobalBank Ltd,Low,22,team beta,1.4
+TKT01552,EMP0097,RetailNest,Low,3,Team Delta,3.6
+TKT01553,EMP1436,BuildRight,high,24.5,Team Delta,4.6
+TKT01554,EMP1325,TravelNest,Low,23.7,team beta,
+TKT01555,EMP0121,BuildRight,high,7.1,Team Alpha,3.9
+TKT01556,EMP1276,GlobalBank Ltd,High,17.5,team beta,4.7
+TKT01557,EMP1340,EduSpark Inc,CRITICAL,13.2,Team Beta,1.2
+TKT01558,EMP0849,GreenEnergy,high,28.2,team beta,3.7
+TKT01559,EMP0704,AutoDrive Co ,CRITICAL,12.8,Team Beta,2.2
+TKT01560,EMP0280,SmartGov,Medium,3.8,Team Gamma ,3.1
+TKT01561,EMP0792,TravelNest,high,11,Team Delta,4
+TKT01562,EMP0896,AutoDrive Co,CRITICAL,6.7,Team Alpha,4
+TKT01563,EMP0051,retailnest,Low,24.3,Team Gamma ,1.5
+TKT01564,EMP0459,LOGITRACK,high,5.4,Team Delta,3.1
+TKT01565,EMP0450,EduSpark Inc,Low,15.1,Team Alpha,4
+TKT01566,EMP1009,GreenEnergy,Critical,16.6,Team Gamma ,2.5
+TKT01567,EMP0566,AgroTech,Critical,5,Team Gamma,1.6
+TKT01568,EMP0072,HealthFirst,high,4.5,Team Delta,1.1
+TKT01569,EMP0550,SmartGov,Critical,23.3,Team Beta,3.4
+TKT01570,EMP0223,insureNow,Medium,18.8,Team Delta,
+TKT01571,EMP0170,RetailNest,Low,8.3,Team Alpha,
+TKT01572,EMP0117,AutoDrive Co ,CRITICAL,0.6,Team Delta,3.6
+TKT01573,EMP0276,MediCore Systems,high,10.2,Team Alpha,4.1
+TKT01574,EMP0060,PayQuick,CRITICAL,,Team Gamma,1.2
+TKT01575,EMP1350,LOGITRACK,high,19.3,Team Delta,4.3
+TKT01576,EMP0984,HealthFirst,High,2.1,Team Gamma ,1.7
+TKT01577,EMP0118,MediCore Systems,High,25.6,Team Alpha,4.4
+TKT01578,EMP1159,HealthFirst,High,28.7,Team Delta,2.5
+TKT01579,EMP0762,EduSpark Inc,Low,,Team Gamma ,3.3
+TKT01580,EMP0573,PayQuick,Critical,7.6,Team Beta,4.2
+TKT01581,EMP1058,InsureNow,Critical,26.2,team beta,1.8
+TKT01582,EMP1353,LogiTrack,medium,10.9,team beta,3.6
+TKT01583,EMP0240,BuildRight,Critical,23.4,team beta,2.4
+TKT01584,EMP0597,EduSpark Inc,high,26.2,Team Gamma,2.9
+TKT01585,EMP0970,AutoDrive Co ,high,16.9,Team Delta,1.3
+TKT01586,EMP0694,BuildRight,Critical,19.9,team beta,
+TKT01587,EMP1149,globalbank ltd,High,16.9,Team Alpha,2.6
+TKT01588,EMP0546,insureNow,high,11.7,Team Gamma ,2.6
+TKT01589,EMP0479,HealthFirst,High,6.4,Team Beta,4.9
+TKT01590,EMP1281,MediCore Systems ,Low,4.8,Team Delta,
+TKT01591,EMP0163,MediCore Systems ,CRITICAL,25.6,Team Gamma ,2.5
+TKT01592,EMP0383,MediCore Systems ,Low,7,Team Beta,3.1
+TKT01593,EMP0158,retailnest,Critical,,Team Gamma ,4.8
+TKT01594,EMP0072,smartgov,Medium,10.8,Team Gamma,3.8
+TKT01595,EMP0876,globalbank ltd,Medium,27.9,team beta,4.6
+TKT01596,EMP1281,LogiTrack,CRITICAL,11.8,Team Gamma,4.7
+TKT01597,EMP0418,globalbank ltd,high,14.5,Team Gamma ,3.1
+TKT01598,EMP0185,PayQuick,medium,26.9,Team Beta,1.5
+TKT01599,EMP0300,retailnest,high,20.1,Team Gamma,
+TKT01600,EMP0241,PayQuick,High,29.7,Team Alpha,3.7
+TKT01601,EMP0815,MediCore Systems,CRITICAL,10,Team Beta,4.8
+TKT01602,EMP1459,MediCore Systems ,Low,9.7,Team Alpha,3.2
+TKT01603,EMP0834,SmartGov,high,17.5,Team Beta,2
+TKT01604,EMP1246,GlobalBank Ltd,Medium,9.6,Team Gamma ,2.9
+TKT01605,EMP0122,TravelNest,Medium,10.2,Team Gamma ,2.2
+TKT01606,EMP1014,EduSpark Inc,Medium,26.3,Team Delta,3.6
+TKT01607,EMP1264,TravelNest,CRITICAL,3.2,team beta,2.6
+TKT01608,EMP0827,PayQuick,High,25.5,Team Alpha,1.8
+TKT01609,EMP1193,HealthFirst,Medium,16.9,Team Beta,
+TKT01610,EMP1467,InsureNow,Medium,26.2,Team Beta,1.9
+TKT01611,EMP1481,GlobalBank Ltd,Low,,Team Gamma,4.8
+TKT01612,EMP0936,EduSpark Inc,CRITICAL,20.7,Team Alpha,3.7
+TKT01613,EMP1467,smartgov,High,29.8,Team Alpha,3.5
+TKT01614,EMP0112,EduSpark Inc,Low,16.2,Team Gamma,1.5
+TKT01615,EMP0536,BuildRight,Medium,3.6,Team Beta,
+TKT01616,EMP0095,GreenEnergy,Low,14.6,Team Beta,2.7
+TKT01617,EMP1305,AgroTech,High,7.9,Team Delta,
+TKT01618,EMP0051,AutoDrive Co ,Medium,20.2,Team Delta,3.8
+TKT01619,EMP1163,EduSpark Inc,Critical,29,team beta,5
+TKT01620,EMP0871,AgroTech,high,17.2,Team Delta,1.1
+TKT01621,EMP0745,SmartGov,High,7.3,Team Beta,1.6
+TKT01622,EMP0785,retailnest,Medium,15.9,Team Gamma,1.2
+TKT01623,EMP1098,LOGITRACK,High,16.6,Team Gamma ,2.3
+TKT01624,EMP1037,AutoDrive Co,High,18.3,Team Alpha,3.2
+TKT01625,EMP1469,PayQuick,Medium,6.2,Team Beta,2.2
+TKT01626,EMP0216,EduSpark Inc,medium,26.6,team beta,3.2
+TKT01627,EMP0175,globalbank ltd,medium,22.4,Team Gamma,1.1
+TKT01628,EMP0595,MediCore Systems,CRITICAL,16.9,Team Beta,2.9
+TKT01629,EMP1098,AgroTech,Medium,5.3,Team Beta,2.9
+TKT01630,EMP1427,MediCore Systems,medium,23.3,Team Alpha,1.6
+TKT01631,EMP0910,smartgov,medium,29.4,Team Alpha,4.6
+TKT01632,EMP0349,InsureNow,Low,12.5,team beta,4.1
+TKT01633,EMP0322,BuildRight,Medium,10.7,Team Delta,
+TKT01634,EMP0376,MediCore Systems ,Critical,17.9,Team Gamma ,1.2
+TKT01635,EMP0583,AutoDrive Co ,CRITICAL,8.9,team beta,4
+TKT01636,EMP1356,EduSpark Inc,Medium,6.9,team beta,4.2
+TKT01637,EMP1420,AutoDrive Co ,medium,10.6,team beta,3.2
+TKT01638,EMP0214,LogiTrack,medium,16.6,team beta,2.4
+TKT01639,EMP0169,PayQuick,Low,22.6,Team Beta,4
+TKT01640,EMP1233,EduSpark Inc,Medium,24.1,Team Alpha,4
+TKT01641,EMP0317,MediCore Systems ,medium,28.9,Team Alpha,3.3
+TKT01642,EMP1431,EduSpark Inc,CRITICAL,17.3,team beta,3.9
+TKT01643,EMP0426,BuildRight,Medium,12.4,Team Beta,4.2
+TKT01644,EMP1215,retailnest,medium,28.7,Team Alpha,4.2
+TKT01645,EMP0859,HealthFirst,CRITICAL,14,Team Beta,3.4
+TKT01646,EMP0541,MediaStream,Medium,2.8,Team Gamma ,4.4
+TKT01647,EMP0632,SmartGov,Critical,12.4,Team Gamma,1.2
+TKT01648,EMP1141,MediCore Systems ,Critical,18.6,Team Alpha,1.7
+TKT01649,EMP1250,LOGITRACK,Medium,14.4,team beta,4.9
+TKT01650,EMP1379,MediaStream,CRITICAL,0.8,Team Beta,1.5
+TKT01651,EMP0570,AutoDrive Co,medium,12,Team Delta,4.2
+TKT01652,EMP0272,HealthFirst,Medium,10.5,Team Gamma,3.4
+TKT01653,EMP0934,LOGITRACK,high,5.6,Team Gamma,
+TKT01654,EMP0680,TravelNest,CRITICAL,2,Team Gamma,3.3
+TKT01655,EMP1077,LogiTrack,Low,29.4,Team Alpha,2.5
+TKT01656,EMP1399,InsureNow,medium,1.9,Team Beta,3
+TKT01657,EMP0690,RetailNest,CRITICAL,3.5,Team Alpha,2.2
+TKT01658,EMP1234,AutoDrive Co ,medium,7.5,Team Alpha,4.5
+TKT01659,EMP0330,AgroTech,high,11.2,Team Delta,3
+TKT01660,EMP0062,HealthFirst,CRITICAL,14.1,team beta,2.4
+TKT01661,EMP0823,RetailNest,high,5.1,team beta,
+TKT01662,EMP0039,AutoDrive Co,CRITICAL,24.1,team beta,2.7
+TKT01663,EMP1204,TravelNest,CRITICAL,16.3,Team Gamma ,4.4
+TKT01664,EMP1131,LogiTrack,Critical,15.3,Team Gamma,1.8
+TKT01665,EMP0331,AgroTech,Medium,2.4,Team Alpha,4.8
+TKT01666,EMP1472,SmartGov,high,12.7,Team Delta,4.4
+TKT01667,EMP1458,AutoDrive Co,high,19.6,team beta,4.9
+TKT01668,EMP1379,GlobalBank Ltd,high,11.6,team beta,1.1
+TKT01669,EMP1272,TravelNest,Medium,6.6,team beta,4.7
+TKT01670,EMP0069,MediCore Systems,High,17.7,Team Alpha,3.2
+TKT01671,EMP0282,EduSpark Inc,High,27.4,team beta,1.2
+TKT01672,EMP0432,AutoDrive Co,Medium,,Team Alpha,4.1
+TKT01673,EMP1230,AgroTech,medium,4.7,Team Alpha,1.2
+TKT01674,EMP0848,BuildRight,CRITICAL,16.8,Team Delta,4.8
+TKT01675,EMP0562,AgroTech,CRITICAL,14.3,team beta,2.3
+TKT01676,EMP0136,globalbank ltd,medium,24.5,Team Beta,
+TKT01677,EMP1007,TravelNest,Low,8.2,team beta,2.1
+TKT01678,EMP1117,MediCore Systems,Critical,10.9,Team Beta,
+TKT01679,EMP0142,MediaStream,high,17.3,team beta,2.4
+TKT01680,EMP1079,AutoDrive Co ,high,22.7,Team Gamma,
+TKT01681,EMP1065,smartgov,Critical,10.9,Team Beta,3.4
+TKT01682,EMP0978,AutoDrive Co ,High,8,Team Delta,2.3
+TKT01683,EMP1307,HealthFirst,Medium,26.6,Team Delta,1.9
+TKT01684,EMP0273,globalbank ltd,medium,16.8,team beta,2.5
+TKT01685,EMP0351,globalbank ltd,medium,2.3,Team Beta,1.4
+TKT01686,EMP1184,MediCore Systems ,Low,20.5,Team Gamma,3.7
+TKT01687,EMP0885,GlobalBank Ltd,medium,4.3,Team Alpha,1.3
+TKT01688,EMP0708,GreenEnergy,high,5.6,Team Gamma ,2
+TKT01689,EMP0952,MediCore Systems,High,23.8,Team Beta,4.1
+TKT01690,EMP0817,insureNow,High,29.4,Team Alpha,3
+TKT01691,EMP1144,smartgov,Low,19.1,Team Alpha,3.5
+TKT01692,EMP1097,AutoDrive Co,high,13.3,Team Alpha,4
+TKT01693,EMP0577,PayQuick,CRITICAL,,Team Gamma,3.1
+TKT01694,EMP0111,EduSpark Inc,High,14.2,Team Gamma ,1
+TKT01695,EMP0529,MediCore Systems ,High,13.6,Team Gamma,4.2
+TKT01696,EMP1387,GlobalBank Ltd,medium,17.2,Team Delta,2.9
+TKT01697,EMP0060,AutoDrive Co,Critical,9.2,Team Beta,4.8
+TKT01698,EMP0119,AutoDrive Co ,Medium,,Team Alpha,2.1
+TKT01699,EMP1322,GlobalBank Ltd,Medium,27.5,Team Alpha,1.5
+TKT01700,EMP0691,EduSpark Inc,Medium,16.2,team beta,4
+TKT01701,EMP0182,LOGITRACK,Medium,24.7,Team Gamma ,3.9
+TKT01702,EMP1262,PayQuick,medium,3.2,Team Gamma ,1.2
+TKT01703,EMP0899,RetailNest,Critical,19.4,Team Alpha,2.8
+TKT01704,EMP0925,AutoDrive Co,High,11.7,Team Alpha,1.2
+TKT01705,EMP0926,MediaStream,Medium,1.9,Team Beta,4.2
+TKT01706,EMP1222,HealthFirst,Low,20.1,Team Gamma ,4.5
+TKT01707,EMP0446,EduSpark Inc,Medium,1.4,Team Gamma,4.1
+TKT01708,EMP0499,GreenEnergy,Critical,26.4,Team Gamma,3.7
+TKT01709,EMP0416,globalbank ltd,CRITICAL,3.4,Team Beta,2.7
+TKT01710,EMP0485,HealthFirst,Medium,26.6,Team Alpha,3.4
+TKT01711,EMP0452,LOGITRACK,Critical,3.1,Team Gamma ,4.1
+TKT01712,EMP0052,AutoDrive Co,high,19.1,Team Alpha,1.8
+TKT01713,EMP1008,globalbank ltd,Medium,19.3,team beta,1.5
+TKT01714,EMP0954,retailnest,Low,2,Team Alpha,1.6
+TKT01715,EMP0018,GreenEnergy,Low,27.9,Team Gamma ,1.5
+TKT01716,EMP1087,TravelNest,CRITICAL,0.8,Team Alpha,4.7
+TKT01717,EMP0820,AutoDrive Co ,High,10,Team Gamma ,2.7
+TKT01718,EMP1283,MediCore Systems,medium,13.3,Team Alpha,
+TKT01719,EMP1295,AgroTech,Critical,6,team beta,1.7
+TKT01720,EMP1349,EduSpark Inc,Critical,15.7,Team Alpha,4.2
+TKT01721,EMP0690,MediaStream,CRITICAL,21.9,Team Beta,2.4
+TKT01722,EMP0984,LOGITRACK,CRITICAL,3.1,Team Gamma,3.5
+TKT01723,EMP1199,insureNow,High,13.7,Team Beta,2.1
+TKT01724,EMP0335,MediCore Systems ,high,16.9,team beta,3.3
+TKT01725,EMP0483,insureNow,medium,17.9,Team Beta,3
+TKT01726,EMP0241,EduSpark Inc,CRITICAL,0.6,team beta,3.5
+TKT01727,EMP0698,LOGITRACK,CRITICAL,21,team beta,4
+TKT01728,EMP1305,RetailNest,medium,2.8,Team Gamma,2.5
+TKT01729,EMP1064,MediaStream,High,14.6,Team Alpha,1.9
+TKT01730,EMP0447,HealthFirst,Medium,14.7,Team Beta,4.2
+TKT01731,EMP0593,smartgov,medium,20.8,Team Gamma,4.5
+TKT01732,EMP0707,TravelNest,CRITICAL,29,Team Alpha,2.2
+TKT01733,EMP0967,globalbank ltd,Low,1.2,team beta,2.5
+TKT01734,EMP1432,TravelNest,Critical,27,Team Delta,4.3
+TKT01735,EMP0253,MediaStream,CRITICAL,11.9,Team Gamma,1.2
+TKT01736,EMP0192,GlobalBank Ltd,Low,1.5,Team Alpha,1.5
+TKT01737,EMP1323,smartgov,Medium,25.2,Team Delta,4.4
+TKT01738,EMP0519,LOGITRACK,high,17.3,Team Alpha,4.7
+TKT01739,EMP0294,MediCore Systems ,High,,team beta,3.6
+TKT01740,EMP0767,RetailNest,high,1.1,team beta,1.9
+TKT01741,EMP0697,GreenEnergy,Low,25.3,Team Gamma ,2.8
+TKT01742,EMP0005,AutoDrive Co ,High,7,Team Beta,1.6
+TKT01743,EMP0211,RetailNest,medium,22,team beta,5
+TKT01744,EMP0950,smartgov,CRITICAL,1.4,Team Beta,2.4
+TKT01745,EMP0323,HealthFirst,Low,14.5,Team Gamma ,3.3
+TKT01746,EMP0958,globalbank ltd,Low,21.5,Team Delta,3.5
+TKT01747,EMP0932,HealthFirst,Low,2.8,Team Gamma,1.3
+TKT01748,EMP1095,PayQuick,High,21,Team Alpha,4.2
+TKT01749,EMP0040,GreenEnergy,CRITICAL,18.3,Team Delta,3.4
+TKT01750,EMP1462,MediaStream,CRITICAL,10.3,Team Delta,4.5
+TKT01751,EMP1048,MediaStream,medium,26.3,Team Alpha,1.4
+TKT01752,EMP1472,GlobalBank Ltd,High,22.7,team beta,4.6
+TKT01753,EMP0682,SmartGov,Critical,8.1,Team Gamma,2.8
+TKT01754,EMP1258,insureNow,high,19,Team Beta,
+TKT01755,EMP1066,insureNow,Low,17,Team Delta,1
+TKT01756,EMP0715,HealthFirst,medium,8.7,Team Beta,1.3
+TKT01757,EMP1284,PayQuick,medium,8.3,Team Gamma,3.5
+TKT01758,EMP0538,GreenEnergy,medium,3.9,Team Delta,3.4
+TKT01759,EMP0446,insureNow,CRITICAL,9.1,Team Gamma ,4.2
+TKT01760,EMP1447,AutoDrive Co,High,15.4,Team Alpha,4.6
+TKT01761,EMP0828,LOGITRACK,Critical,27.4,Team Alpha,2.2
+TKT01762,EMP0196,GlobalBank Ltd,CRITICAL,20.5,Team Alpha,1.9
+TKT01763,EMP1068,EduSpark Inc,Low,6.8,Team Alpha,2.9
+TKT01764,EMP0264,insureNow,High,14.8,Team Alpha,4.4
+TKT01765,EMP0407,AutoDrive Co ,Low,24.8,Team Alpha,2.2
+TKT01766,EMP0375,BuildRight,CRITICAL,6.3,Team Gamma,1.3
+TKT01767,EMP0296,TravelNest,high,10.6,Team Alpha,4.4
+TKT01768,EMP0169,insureNow,High,27.8,Team Beta,3.2
+TKT01769,EMP0974,LOGITRACK,medium,3.2,Team Delta,3.2
+TKT01770,EMP0689,InsureNow,Critical,26.6,Team Delta,3.7
+TKT01771,EMP1263,insureNow,High,16.4,Team Gamma,2.4
+TKT01772,EMP0238,RetailNest,High,13.3,Team Alpha,4.1
+TKT01773,EMP0955,GlobalBank Ltd,Critical,15.8,Team Alpha,2.5
+TKT01774,EMP1256,HealthFirst,Critical,22.7,Team Gamma,3.9
+TKT01775,EMP0044,smartgov,High,21.9,Team Alpha,5
+TKT01776,EMP1482,EduSpark Inc,Critical,,Team Alpha,1.1
+TKT01777,EMP1031,GreenEnergy,High,6.6,Team Alpha,4.7
+TKT01778,EMP0683,insureNow,Medium,1.3,Team Alpha,1.5
+TKT01779,EMP0946,LogiTrack,Medium,9.5,Team Alpha,1.8
+TKT01780,EMP0503,MediCore Systems,Medium,,Team Gamma ,1
+TKT01781,EMP0970,MediCore Systems,Critical,25.1,Team Gamma ,2.6
+TKT01782,EMP0656,InsureNow,high,1.4,Team Alpha,3.8
+TKT01783,EMP0305,HealthFirst,High,25.4,team beta,3.9
+TKT01784,EMP0073,AutoDrive Co,high,15.7,Team Gamma,1.2
+TKT01785,EMP1157,AutoDrive Co,CRITICAL,27.7,Team Gamma,3.9
+TKT01786,EMP0413,retailnest,High,18.2,Team Alpha,1.6
+TKT01787,EMP1111,InsureNow,Low,16,Team Beta,2.4
+TKT01788,EMP1056,AgroTech,medium,3.3,team beta,1.6
+TKT01789,EMP1432,LogiTrack,Medium,9.6,Team Gamma ,4.5
+TKT01790,EMP1191,HealthFirst,Critical,10.6,Team Alpha,3.1
+TKT01791,EMP1202,HealthFirst,Low,23.4,Team Beta,4.6
+TKT01792,EMP0014,LOGITRACK,high,4.4,Team Alpha,3.9
+TKT01793,EMP0932,MediaStream,high,4.6,Team Gamma ,1.4
+TKT01794,EMP0547,EduSpark Inc,medium,19.3,Team Beta,1.1
+TKT01795,EMP0594,LOGITRACK,high,27.1,Team Gamma,4.1
+TKT01796,EMP0370,AutoDrive Co ,Low,12.7,Team Gamma,2.3
+TKT01797,EMP0855,SmartGov,CRITICAL,24.3,Team Alpha,4.7
+TKT01798,EMP1015,MediaStream,Medium,20.2,team beta,3.1
+TKT01799,EMP0402,globalbank ltd,High,25.8,Team Gamma,4.2
+TKT01800,EMP1082,SmartGov,CRITICAL,27,team beta,3.1
+TKT01801,EMP0710,globalbank ltd,Low,25.9,team beta,3.4
+TKT01802,EMP0191,EduSpark Inc,CRITICAL,10.7,Team Alpha,2.5
+TKT01803,EMP0822,LogiTrack,Medium,11.8,Team Alpha,1.8
+TKT01804,EMP0384,GlobalBank Ltd,high,2.4,team beta,4.4
+TKT01805,EMP0643,AgroTech,medium,21.6,Team Delta,1.3
+TKT01806,EMP0091,EduSpark Inc,High,15,Team Delta,2.7
+TKT01807,EMP0202,TravelNest,medium,17.8,Team Delta,2.6
+TKT01808,EMP1376,globalbank ltd,high,22.9,Team Gamma,3
+TKT01809,EMP0523,MediaStream,Low,26,Team Gamma,1.5
+TKT01810,EMP1053,AutoDrive Co,High,8.6,Team Gamma,4.6
+TKT01811,EMP0011,EduSpark Inc,Critical,19.7,Team Alpha,1.9
+TKT01812,EMP1326,MediCore Systems,high,13.8,Team Alpha,4.1
+TKT01813,EMP1112,SmartGov,Medium,16.1,team beta,4.9
+TKT01814,EMP1262,EduSpark Inc,Low,22.9,Team Beta,2.9
+TKT01815,EMP0431,InsureNow,medium,8.1,Team Alpha,4.3
+TKT01816,EMP0112,BuildRight,CRITICAL,14.2,Team Delta,1.4
+TKT01817,EMP0372,retailnest,Critical,10,Team Gamma,1.2
+TKT01818,EMP0272,BuildRight,CRITICAL,11.6,Team Alpha,3.9
+TKT01819,EMP0811,MediaStream,high,25.5,Team Beta,4.8
+TKT01820,EMP1280,EduSpark Inc,Low,8.4,Team Delta,2.7
+TKT01821,EMP1259,TravelNest,CRITICAL,,Team Alpha,2.4
+TKT01822,EMP0256,SmartGov,medium,4.3,Team Gamma,2.3
+TKT01823,EMP0533,smartgov,Medium,26.7,Team Delta,3.6
+TKT01824,EMP1206,GlobalBank Ltd,Medium,20.5,Team Alpha,1.8
+TKT01825,EMP1384,BuildRight,CRITICAL,16.2,Team Alpha,4.8
+TKT01826,EMP0027,HealthFirst,Critical,17.9,Team Gamma,4.8
+TKT01827,EMP1475,GreenEnergy,High,3.9,Team Alpha,3.3
+TKT01828,EMP1297,GlobalBank Ltd,high,,Team Alpha,1.2
+TKT01829,EMP0343,EduSpark Inc,Critical,,Team Alpha,3.6
+TKT01830,EMP0883,HealthFirst,medium,28.9,Team Gamma,1.5
+TKT01831,EMP1336,InsureNow,high,15.6,Team Gamma ,3.6
+TKT01832,EMP1349,MediaStream,medium,10.3,Team Alpha,3.3
+TKT01833,EMP0834,MediaStream,Medium,12.3,Team Delta,3.7
+TKT01834,EMP0255,LOGITRACK,high,18.5,Team Gamma,4.6
+TKT01835,EMP0410,LogiTrack,CRITICAL,16.7,Team Beta,2.4
+TKT01836,EMP0520,BuildRight,Medium,1.9,Team Alpha,3.3
+TKT01837,EMP1004,retailnest,High,17.6,Team Alpha,3.8
+TKT01838,EMP1076,HealthFirst,Medium,14.8,Team Delta,2.6
+TKT01839,EMP0014,HealthFirst,CRITICAL,17.8,Team Delta,4.9
+TKT01840,EMP1239,AutoDrive Co ,CRITICAL,23.6,Team Alpha,2.6
+TKT01841,EMP0152,TravelNest,Low,15.8,team beta,4
+TKT01842,EMP0304,insureNow,Medium,26.9,team beta,3.6
+TKT01843,EMP0949,MediCore Systems,High,27.2,team beta,3.2
+TKT01844,EMP0151,RetailNest,Low,12.3,Team Gamma,2.9
+TKT01845,EMP0226,retailnest,High,0.8,Team Beta,4.2
+TKT01846,EMP0639,insureNow,Low,16.6,team beta,4.7
+TKT01847,EMP1250,InsureNow,medium,16.3,Team Delta,3.2
+TKT01848,EMP1070,MediCore Systems ,Low,4.7,Team Delta,2.6
+TKT01849,EMP0286,EduSpark Inc,Low,27.4,Team Gamma,4.5
+TKT01850,EMP0333,LOGITRACK,CRITICAL,,Team Beta,1.4
+TKT01851,EMP0823,GreenEnergy,CRITICAL,19.8,Team Alpha,4.4
+TKT01852,EMP1248,RetailNest,medium,9.5,Team Gamma ,1.4
+TKT01853,EMP1015,LogiTrack,Medium,1.3,Team Alpha,4.5
+TKT01854,EMP0511,AgroTech,Medium,29.2,Team Beta,2.3
+TKT01855,EMP0650,LogiTrack,Critical,18.6,Team Beta,3.9
+TKT01856,EMP0200,GreenEnergy,Medium,29.2,Team Alpha,3.6
+TKT01857,EMP0919,SmartGov,High,13.9,Team Alpha,1.5
+TKT01858,EMP0967,GreenEnergy,Medium,22.4,Team Beta,4.4
+TKT01859,EMP0950,SmartGov,medium,14.6,Team Alpha,4.6
+TKT01860,EMP1237,AgroTech,medium,,Team Gamma ,2.7
+TKT01861,EMP1144,EduSpark Inc,Medium,3.7,Team Alpha,3.3
+TKT01862,EMP0455,AutoDrive Co ,high,11.4,team beta,4.7
+TKT01863,EMP0432,MediCore Systems,CRITICAL,16,Team Alpha,1.8
+TKT01864,EMP0671,MediCore Systems,medium,29.2,Team Delta,3.2
+TKT01865,EMP0719,AutoDrive Co,high,5.3,Team Alpha,1.5
+TKT01866,EMP0577,AutoDrive Co,medium,23.8,Team Gamma,4.1
+TKT01867,EMP1043,GreenEnergy,CRITICAL,2.7,Team Gamma,2.1
+TKT01868,EMP0545,PayQuick,Critical,23.2,Team Delta,1.9
+TKT01869,EMP0026,SmartGov,CRITICAL,14,Team Alpha,2.8
+TKT01870,EMP0769,MediCore Systems,CRITICAL,20.8,Team Delta,4.1
+TKT01871,EMP1213,AgroTech,medium,16.7,team beta,4.7
+TKT01872,EMP0737,MediaStream,medium,22.9,Team Gamma,3.1
+TKT01873,EMP1032,AutoDrive Co ,Critical,20.1,Team Alpha,3.1
+TKT01874,EMP1391,insureNow,high,23.5,Team Alpha,1.9
+TKT01875,EMP0762,LOGITRACK,medium,5.2,Team Delta,2.5
+TKT01876,EMP0162,GlobalBank Ltd,CRITICAL,13,Team Alpha,2.7
+TKT01877,EMP1341,AutoDrive Co ,Medium,29.2,Team Gamma ,4.1
+TKT01878,EMP0733,MediaStream,Critical,2.7,Team Alpha,5
+TKT01879,EMP1409,AutoDrive Co ,high,22.8,Team Alpha,
+TKT01880,EMP0064,smartgov,medium,17.2,Team Gamma ,1.6
+TKT01881,EMP1095,AutoDrive Co ,Low,17.7,team beta,1.6
+TKT01882,EMP1153,globalbank ltd,medium,27.6,Team Gamma ,2.7
+TKT01883,EMP0589,AutoDrive Co ,Low,9.1,Team Gamma ,2.5
+TKT01884,EMP1057,MediCore Systems,High,16.1,Team Delta,3.7
+TKT01885,EMP0725,EduSpark Inc,High,22,Team Delta,2.2
+TKT01886,EMP0657,smartgov,High,19.2,Team Delta,2.9
+TKT01887,EMP0187,RetailNest,medium,7.4,Team Beta,3.7
+TKT01888,EMP0758,globalbank ltd,High,19.4,Team Gamma ,1.4
+TKT01889,EMP0712,insureNow,CRITICAL,20.3,Team Gamma ,1.8
+TKT01890,EMP0998,retailnest,Critical,28.8,Team Alpha,1
+TKT01891,EMP0430,MediCore Systems ,High,13.8,Team Alpha,3.2
+TKT01892,EMP0644,retailnest,high,1.9,Team Alpha,4.8
+TKT01893,EMP0334,LOGITRACK,High,2.9,Team Gamma,3.2
+TKT01894,EMP0445,AgroTech,high,29.2,Team Gamma,
+TKT01895,EMP1368,LogiTrack,Critical,19.7,team beta,1.9
+TKT01896,EMP1205,PayQuick,medium,3.8,Team Beta,2.6
+TKT01897,EMP1344,EduSpark Inc,High,1.7,Team Delta,1.3
+TKT01898,EMP0114,globalbank ltd,high,27.5,Team Gamma,4.7
+TKT01899,EMP0679,EduSpark Inc,CRITICAL,11.6,team beta,3.9
+TKT01900,EMP1245,SmartGov,High,1.2,Team Alpha,2.2
+TKT01901,EMP0131,PayQuick,high,16.2,Team Gamma,1.8
+TKT01902,EMP0523,insureNow,Low,27.9,Team Gamma ,3.5
+TKT01903,EMP0923,smartgov,Low,26.3,Team Alpha,3.7
+TKT01904,EMP0929,GreenEnergy,High,28.7,Team Gamma ,4.5
+TKT01905,EMP0007,GreenEnergy,Low,1.6,Team Delta,4.7
+TKT01906,EMP1452,EduSpark Inc,Low,29.2,Team Gamma,2.4
+TKT01907,EMP0506,LOGITRACK,medium,19.2,Team Gamma,3.7
+TKT01908,EMP0108,retailnest,CRITICAL,11.2,Team Alpha,2.5
+TKT01909,EMP1261,BuildRight,CRITICAL,4.8,Team Alpha,4.2
+TKT01910,EMP0133,retailnest,Critical,12.7,Team Delta,1.8
+TKT01911,EMP0455,GlobalBank Ltd,Medium,17.2,team beta,1.1
+TKT01912,EMP0859,AutoDrive Co ,Medium,5,Team Alpha,4.2
+TKT01913,EMP0234,LogiTrack,Critical,19.9,Team Delta,1.2
+TKT01914,EMP0888,BuildRight,medium,20,Team Delta,3.6
+TKT01915,EMP0775,TravelNest,high,2.1,Team Alpha,2.6
+TKT01916,EMP0507,insureNow,Medium,8.5,Team Gamma,2.9
+TKT01917,EMP0693,MediaStream,CRITICAL,21.5,Team Beta,2.1
+TKT01918,EMP0095,HealthFirst,CRITICAL,16.4,Team Gamma,4.4
+TKT01919,EMP0476,HealthFirst,medium,25.6,Team Delta,
+TKT01920,EMP0149,GreenEnergy,Critical,8,Team Gamma,1.6
+TKT01921,EMP0728,InsureNow,High,27.2,Team Alpha,3.1
+TKT01922,EMP1196,globalbank ltd,Low,16,Team Delta,2.8
+TKT01923,EMP1346,MediCore Systems,medium,27.6,team beta,3.8
+TKT01924,EMP0683,retailnest,Critical,17.3,Team Alpha,3.6
+TKT01925,EMP0046,InsureNow,medium,16.2,Team Delta,1.9
+TKT01926,EMP0344,insureNow,Critical,12.2,Team Gamma,2.1
+TKT01927,EMP0374,LogiTrack,High,8.1,team beta,1.6
+TKT01928,EMP1206,globalbank ltd,CRITICAL,15.5,Team Alpha,3
+TKT01929,EMP0423,TravelNest,High,14.3,Team Alpha,3.1
+TKT01930,EMP1099,GlobalBank Ltd,medium,6.7,Team Beta,4.4
+TKT01931,EMP1306,MediCore Systems,high,12.1,Team Alpha,3
+TKT01932,EMP0151,EduSpark Inc,medium,,Team Alpha,4.9
+TKT01933,EMP0711,AutoDrive Co,Critical,10.2,Team Alpha,4.1
+TKT01934,EMP0957,EduSpark Inc,Critical,2.8,Team Gamma ,1.5
+TKT01935,EMP1187,MediCore Systems ,Medium,15.8,Team Beta,1.5
+TKT01936,EMP0306,InsureNow,medium,6.4,Team Beta,3.4
+TKT01937,EMP0672,EduSpark Inc,Critical,26.6,Team Delta,1.3
+TKT01938,EMP1006,AutoDrive Co,Medium,28.4,Team Gamma,4.3
+TKT01939,EMP1106,AutoDrive Co ,Critical,17.8,Team Gamma,4.6
+TKT01940,EMP1159,EduSpark Inc,Medium,17,Team Alpha,3
+TKT01941,EMP1391,AutoDrive Co,Medium,28,Team Alpha,2.6
+TKT01942,EMP0965,TravelNest,Medium,2.3,Team Alpha,2.2
+TKT01943,EMP0079,MediaStream,Critical,6.1,Team Beta,4.8
+TKT01944,EMP1492,BuildRight,CRITICAL,9.7,team beta,4.1
+TKT01945,EMP0301,BuildRight,High,6,team beta,1.4
+TKT01946,EMP1253,LOGITRACK,medium,25.2,Team Beta,4.5
+TKT01947,EMP0674,BuildRight,high,11.2,Team Gamma,1.3
+TKT01948,EMP1292,AgroTech,Low,20.1,team beta,
+TKT01949,EMP0258,globalbank ltd,Medium,19.4,Team Alpha,4.2
+TKT01950,EMP0256,MediCore Systems,Medium,10.9,Team Delta,4.7
+TKT01951,EMP0125,AutoDrive Co,Medium,22.2,Team Gamma,1.1
+TKT01952,EMP0266,PayQuick,Low,21.5,Team Beta,
+TKT01953,EMP1212,AutoDrive Co,Critical,,Team Beta,2.4
+TKT01954,EMP0081,BuildRight,high,19,Team Delta,3.3
+TKT01955,EMP1069,AgroTech,medium,19.6,team beta,4.7
+TKT01956,EMP0554,EduSpark Inc,Medium,16.5,Team Delta,1.7
+TKT01957,EMP1000,MediCore Systems,high,1.3,Team Beta,4.5
+TKT01958,EMP1497,EduSpark Inc,Low,2.5,team beta,3
+TKT01959,EMP0222,retailnest,High,23,Team Alpha,2.4
+TKT01960,EMP0946,AutoDrive Co,Critical,11.7,Team Alpha,1.4
+TKT01961,EMP0891,smartgov,medium,16.4,team beta,1.3
+TKT01962,EMP1412,HealthFirst,medium,12.9,Team Beta,3.9
+TKT01963,EMP0481,LogiTrack,High,18,Team Gamma ,1.6
+TKT01964,EMP1424,globalbank ltd,medium,27.1,Team Beta,4.3
+TKT01965,EMP1164,MediaStream,CRITICAL,15,Team Delta,3.9
+TKT01966,EMP1285,smartgov,CRITICAL,27.7,Team Alpha,2.4
+TKT01967,EMP0099,HealthFirst,CRITICAL,6.1,Team Alpha,1.2
+TKT01968,EMP0929,EduSpark Inc,CRITICAL,21.8,Team Delta,2.4
+TKT01969,EMP1029,MediaStream,CRITICAL,18.2,Team Gamma ,2.1
+TKT01970,EMP0158,SmartGov,CRITICAL,5.9,Team Gamma ,3.1
+TKT01971,EMP1395,SmartGov,CRITICAL,21.2,Team Beta,2.9
+TKT01972,EMP1163,insureNow,high,14.5,Team Alpha,2.9
+TKT01973,EMP0154,LOGITRACK,Critical,6.1,Team Gamma ,3.1
+TKT01974,EMP1110,BuildRight,medium,29.6,team beta,3.2
+TKT01975,EMP0615,SmartGov,medium,28,Team Alpha,3.7
+TKT01976,EMP0633,LOGITRACK,Low,,Team Gamma,1.8
+TKT01977,EMP0081,HealthFirst,Medium,23.3,Team Alpha,2.8
+TKT01978,EMP0432,AutoDrive Co ,Critical,5.9,Team Delta,2.7
+TKT01979,EMP1032,LogiTrack,Low,22.1,Team Alpha,4.1
+TKT01980,EMP1170,TravelNest,medium,17.1,Team Alpha,2.5
+TKT01981,EMP0382,globalbank ltd,Low,17.8,Team Gamma,4.9
+TKT01982,EMP0553,PayQuick,CRITICAL,27.6,Team Delta,2.9
+TKT01983,EMP1309,MediCore Systems,CRITICAL,15.3,Team Alpha,4.9
+TKT01984,EMP0383,insureNow,high,,team beta,
+TKT01985,EMP1454,LogiTrack,High,9,Team Gamma,2.9
+TKT01986,EMP1097,LOGITRACK,Critical,5.7,Team Beta,3.2
+TKT01987,EMP1216,AutoDrive Co,high,15.6,Team Beta,4
+TKT01988,EMP1464,smartgov,High,27.1,Team Alpha,2.6
+TKT01989,EMP1149,PayQuick,Low,19.5,Team Gamma ,2.6
+TKT01990,EMP0819,BuildRight,high,7.9,Team Alpha,2.4
+TKT01991,EMP0118,globalbank ltd,high,23.3,Team Delta,2.1
+TKT01992,EMP0103,TravelNest,Medium,17,Team Delta,2.5
+TKT01993,EMP1230,GreenEnergy,CRITICAL,16,Team Gamma,4.9
+TKT01994,EMP0916,BuildRight,medium,26.2,Team Beta,4.2
+TKT01995,EMP0386,EduSpark Inc,CRITICAL,12.8,Team Gamma,2.5
+TKT01996,EMP0746,AutoDrive Co ,CRITICAL,4,Team Gamma,3.7
+TKT01997,EMP0456,MediCore Systems,High,9,team beta,3.9
+TKT01998,EMP0915,AutoDrive Co,Medium,20.2,Team Alpha,4.1
+TKT01999,EMP1353,MediCore Systems ,CRITICAL,14.8,Team Gamma,2.3
+TKT02000,EMP0446,smartgov,medium,14.8,Team Gamma ,
+TKT02001,EMP1027,insureNow,Medium,2.4,Team Beta,1.4
+TKT02002,EMP0013,MediCore Systems ,Low,9.6,Team Alpha,1.7
+TKT02003,EMP0998,AgroTech,Medium,3.7,Team Alpha,4.4
+TKT02004,EMP1051,insureNow,Critical,19.1,Team Delta,3.1
+TKT02005,EMP0474,smartgov,medium,1.6,Team Beta,3.8
+TKT02006,EMP0149,EduSpark Inc,medium,1.4,team beta,2.8
+TKT02007,EMP0862,PayQuick,medium,28.6,Team Gamma,
+TKT02008,EMP0280,LOGITRACK,Medium,13.7,Team Gamma,3.5
+TKT02009,EMP1198,smartgov,Low,29.8,Team Gamma,3.9
+TKT02010,EMP1434,MediCore Systems,Critical,26.4,Team Gamma,2.8
+TKT02011,EMP0118,MediaStream,Medium,29.4,Team Gamma ,2.8
+TKT02012,EMP0913,HealthFirst,Critical,15.8,Team Beta,5
+TKT02013,EMP1200,GlobalBank Ltd,medium,21.7,Team Beta,1.7
+TKT02014,EMP0064,LogiTrack,high,2.2,Team Gamma ,4.1
+TKT02015,EMP1433,LogiTrack,Medium,13.5,Team Alpha,1.2
+TKT02016,EMP0879,globalbank ltd,high,27.5,Team Delta,3
+TKT02017,EMP1144,MediaStream,Low,29.1,Team Alpha,1.6
+TKT02018,EMP0438,TravelNest,CRITICAL,9.3,Team Delta,3.7
+TKT02019,EMP0883,AgroTech,CRITICAL,12.2,Team Alpha,1.9
+TKT02020,EMP1340,EduSpark Inc,CRITICAL,17.8,team beta,2
+TKT02021,EMP1354,MediCore Systems,medium,9.1,Team Alpha,2.8
+TKT02022,EMP0214,MediaStream,Low,14.9,Team Gamma,3
+TKT02023,EMP0604,InsureNow,Medium,22.7,team beta,1.3
+TKT02024,EMP1327,LOGITRACK,Medium,16.7,Team Gamma ,4.1
+TKT02025,EMP1430,insureNow,Critical,26.4,Team Alpha,3.8
+TKT02026,EMP1355,MediCore Systems ,Low,4.6,Team Beta,2.1
+TKT02027,EMP0320,GreenEnergy,Medium,23.9,Team Gamma,
+TKT02028,EMP0527,insureNow,high,6.1,team beta,2.2
+TKT02029,EMP1217,insureNow,Low,3.4,Team Delta,4.4
+TKT02030,EMP1145,EduSpark Inc,Critical,27.8,Team Beta,4.3
+TKT02031,EMP0614,InsureNow,Critical,13,Team Gamma,3
+TKT02032,EMP1350,TravelNest,high,7.6,team beta,4.5
+TKT02033,EMP0544,InsureNow,Low,3.8,Team Beta,5
+TKT02034,EMP1463,LogiTrack,High,3.3,team beta,2
+TKT02035,EMP1134,TravelNest,CRITICAL,7.5,Team Alpha,4.1
+TKT02036,EMP0250,BuildRight,Medium,26.8,Team Alpha,4.6
+TKT02037,EMP1464,PayQuick,High,17.4,Team Gamma ,1.4
+TKT02038,EMP0480,retailnest,Low,28.8,Team Gamma ,3.6
+TKT02039,EMP1284,GreenEnergy,medium,1.3,Team Alpha,5
+TKT02040,EMP1070,TravelNest,CRITICAL,11.9,Team Gamma,1.8
+TKT02041,EMP0491,AgroTech,high,28.1,Team Alpha,3.5
+TKT02042,EMP0269,PayQuick,high,26.8,Team Gamma ,2.3
+TKT02043,EMP0194,globalbank ltd,high,7.6,Team Gamma,3.8
+TKT02044,EMP0018,HealthFirst,high,27.4,Team Gamma ,3.4
+TKT02045,EMP0164,insureNow,High,15.6,Team Alpha,3.7
+TKT02046,EMP0560,retailnest,High,1.4,Team Alpha,3.6
+TKT02047,EMP0381,LOGITRACK,medium,2.9,Team Delta,1.5
+TKT02048,EMP0554,GlobalBank Ltd,Low,3.1,Team Gamma ,4.9
+TKT02049,EMP1428,TravelNest,CRITICAL,24.1,Team Alpha,3.9
+TKT02050,EMP1043,MediaStream,high,7.3,Team Gamma ,1.3
+TKT02051,EMP1257,LogiTrack,medium,11.2,Team Delta,2.7
+TKT02052,EMP1233,TravelNest,high,22.2,Team Delta,2.4
+TKT02053,EMP0327,GreenEnergy,Critical,23.5,team beta,4.5
+TKT02054,EMP1422,AutoDrive Co ,CRITICAL,3.9,team beta,3.4
+TKT02055,EMP0460,EduSpark Inc,high,26.9,Team Gamma ,1.1
+TKT02056,EMP0046,BuildRight,High,27.1,Team Beta,1.8
+TKT02057,EMP1034,EduSpark Inc,high,13.5,Team Alpha,3.2
+TKT02058,EMP1197,TravelNest,CRITICAL,14.4,Team Gamma,3.6
+TKT02059,EMP1364,AutoDrive Co,Critical,21.8,Team Delta,2.9
+TKT02060,EMP1471,globalbank ltd,CRITICAL,9.8,Team Gamma,1.5
+TKT02061,EMP1179,insureNow,medium,0.7,Team Gamma,2.5
+TKT02062,EMP0627,TravelNest,CRITICAL,19.7,team beta,
+TKT02063,EMP1227,EduSpark Inc,Critical,23.6,Team Alpha,3.5
+TKT02064,EMP0143,TravelNest,High,26,Team Gamma,3
+TKT02065,EMP1000,EduSpark Inc,High,11.8,Team Gamma ,3.1
+TKT02066,EMP0475,MediCore Systems,CRITICAL,8.3,Team Alpha,2.4
+TKT02067,EMP1037,LOGITRACK,High,17.7,team beta,4.8
+TKT02068,EMP0952,globalbank ltd,Medium,17.1,Team Gamma,4.5
+TKT02069,EMP0035,LogiTrack,Low,25.4,Team Delta,
+TKT02070,EMP0299,GlobalBank Ltd,Medium,13.7,Team Alpha,1.3
+TKT02071,EMP0248,GlobalBank Ltd,medium,18.8,Team Beta,3
+TKT02072,EMP0232,SmartGov,Low,5.3,Team Alpha,1.7
+TKT02073,EMP1425,GlobalBank Ltd,high,8.3,Team Gamma,3.1
+TKT02074,EMP1329,AgroTech,high,3.3,Team Beta,4.8
+TKT02075,EMP0259,insureNow,medium,0.6,Team Alpha,2.5
+TKT02076,EMP0957,AgroTech,high,13.1,Team Beta,2
+TKT02077,EMP1158,insureNow,CRITICAL,29.1,Team Gamma,2.1
+TKT02078,EMP0009,insureNow,medium,26.6,Team Gamma ,5
+TKT02079,EMP0332,TravelNest,high,10.5,Team Gamma ,2.7
+TKT02080,EMP1427,AgroTech,high,13.2,Team Delta,3.4
+TKT02081,EMP0170,retailnest,high,18.2,Team Delta,4.4
+TKT02082,EMP1406,AgroTech,CRITICAL,27.8,Team Alpha,1.3
+TKT02083,EMP1363,AutoDrive Co,Medium,6.8,Team Beta,4.4
+TKT02084,EMP0649,BuildRight,High,20.1,Team Gamma ,2.4
+TKT02085,EMP0018,insureNow,Medium,21.9,Team Alpha,1.7
+TKT02086,EMP1489,GreenEnergy,medium,20.8,Team Delta,
+TKT02087,EMP0262,retailnest,High,25.7,team beta,
+TKT02088,EMP1255,globalbank ltd,Medium,15.5,team beta,3.2
+TKT02089,EMP1050,AgroTech,Low,13.3,team beta,4
+TKT02090,EMP0042,LogiTrack,Low,18,Team Alpha,1.4
+TKT02091,EMP0929,MediCore Systems ,CRITICAL,18.8,Team Gamma ,2.7
+TKT02092,EMP0254,insureNow,Low,12,Team Beta,4.5
+TKT02093,EMP1047,LOGITRACK,high,6.2,Team Gamma,1.1
+TKT02094,EMP0839,EduSpark Inc,CRITICAL,5.5,team beta,
+TKT02095,EMP0038,insureNow,medium,19.6,Team Alpha,4
+TKT02096,EMP0585,MediaStream,Critical,27.2,Team Beta,3.8
+TKT02097,EMP1168,HealthFirst,Medium,2.6,Team Gamma,4.3
+TKT02098,EMP1434,GlobalBank Ltd,Low,26,Team Gamma ,1.7
+TKT02099,EMP0575,LOGITRACK,Low,24.7,Team Delta,3
+TKT02100,EMP1104,BuildRight,High,22,Team Delta,4.6
+TKT02101,EMP1244,GlobalBank Ltd,Medium,22.6,Team Alpha,1.8
+TKT02102,EMP0228,LogiTrack,Critical,10.2,Team Alpha,
+TKT02103,EMP1052,MediaStream,medium,12.8,Team Alpha,2.1
+TKT02104,EMP1484,TravelNest,Critical,17,Team Beta,1.4
+TKT02105,EMP1147,SmartGov,medium,19.8,team beta,2.7
+TKT02106,EMP1119,MediaStream,Medium,9.1,Team Delta,4.2
+TKT02107,EMP0505,insureNow,CRITICAL,27.8,Team Alpha,2.8
+TKT02108,EMP0481,globalbank ltd,High,1.7,Team Alpha,3.5
+TKT02109,EMP0294,retailnest,medium,20.3,Team Delta,4.1
+TKT02110,EMP0829,RetailNest,Critical,7.4,team beta,1.2
+TKT02111,EMP0163,retailnest,Low,8.2,Team Gamma ,3.2
+TKT02112,EMP0648,GlobalBank Ltd,Critical,9,Team Gamma ,1.7
+TKT02113,EMP1425,GlobalBank Ltd,high,15.5,Team Delta,3.6
+TKT02114,EMP1051,smartgov,CRITICAL,22.9,Team Delta,1.5
+TKT02115,EMP0191,RetailNest,Low,10.5,Team Alpha,4.7
+TKT02116,EMP0568,insureNow,CRITICAL,10.4,Team Alpha,3.6
+TKT02117,EMP0981,AutoDrive Co,medium,15.1,Team Gamma ,1.7
+TKT02118,EMP1204,BuildRight,CRITICAL,23.1,Team Gamma,1.4
+TKT02119,EMP1344,AgroTech,Critical,,Team Beta,4.3
+TKT02120,EMP0520,AutoDrive Co,CRITICAL,12.1,team beta,2.1
+TKT02121,EMP0955,InsureNow,Critical,10.2,Team Alpha,3.1
+TKT02122,EMP1395,MediCore Systems,medium,26.6,Team Alpha,1.5
+TKT02123,EMP0482,MediCore Systems ,Critical,22.5,Team Gamma,2
+TKT02124,EMP0829,GreenEnergy,Low,10.4,Team Alpha,2.9
+TKT02125,EMP0123,AutoDrive Co ,Medium,10,Team Gamma,2.6
+TKT02126,EMP0103,LogiTrack,medium,0.5,Team Alpha,2.8
+TKT02127,EMP0934,GlobalBank Ltd,Critical,,Team Alpha,4
+TKT02128,EMP0013,InsureNow,CRITICAL,6.7,Team Gamma,3.9
+TKT02129,EMP1225,EduSpark Inc,CRITICAL,27.2,Team Beta,4.5
+TKT02130,EMP1189,insureNow,CRITICAL,3,Team Gamma,4.7
+TKT02131,EMP0919,InsureNow,Medium,13.3,Team Alpha,1.3
+TKT02132,EMP1126,EduSpark Inc,Medium,15.6,team beta,
+TKT02133,EMP0746,AutoDrive Co,medium,25.4,Team Beta,1.2
+TKT02134,EMP1043,GreenEnergy,Low,25.2,Team Alpha,3.4
+TKT02135,EMP0119,EduSpark Inc,high,10.6,Team Delta,3.9
+TKT02136,EMP0909,GreenEnergy,CRITICAL,22.1,Team Alpha,1.2
+TKT02137,EMP0304,InsureNow,Low,14.9,Team Delta,4.5
+TKT02138,EMP1035,smartgov,Low,18.6,Team Delta,4.7
+TKT02139,EMP0927,InsureNow,High,24.8,Team Alpha,1.1
+TKT02140,EMP0829,AgroTech,Critical,14.7,Team Delta,4.4
+TKT02141,EMP0772,GreenEnergy,High,6.4,Team Gamma ,3.1
+TKT02142,EMP0939,AutoDrive Co,CRITICAL,14.3,Team Gamma,2.5
+TKT02143,EMP1297,EduSpark Inc,medium,27.3,team beta,3.6
+TKT02144,EMP0926,GlobalBank Ltd,Low,7.6,Team Gamma,1.6
+TKT02145,EMP0782,TravelNest,Medium,26.2,Team Gamma ,3.2
+TKT02146,EMP1059,GlobalBank Ltd,Critical,2.8,Team Beta,1.8
+TKT02147,EMP0397,LOGITRACK,High,22.1,Team Alpha,3.3
+TKT02148,EMP0962,smartgov,Medium,26,Team Gamma,2.2
+TKT02149,EMP1211,BuildRight,Critical,2.3,Team Alpha,1.6
+TKT02150,EMP0526,EduSpark Inc,Medium,2.8,Team Beta,2.2
+TKT02151,EMP1308,MediaStream,Critical,10.9,Team Beta,2.9
+TKT02152,EMP0720,TravelNest,High,23.1,team beta,3.6
+TKT02153,EMP0736,BuildRight,Medium,6.7,Team Gamma ,4.6
+TKT02154,EMP1441,BuildRight,Low,2.7,Team Gamma,3.8
+TKT02155,EMP0051,insureNow,Medium,8.3,team beta,
+TKT02156,EMP0888,MediaStream,CRITICAL,0.6,Team Alpha,1.3
+TKT02157,EMP1017,RetailNest,CRITICAL,10.9,Team Alpha,4.8
+TKT02158,EMP0336,AutoDrive Co ,Low,23.4,Team Gamma ,4.5
+TKT02159,EMP0899,SmartGov,medium,4.8,Team Alpha,5
+TKT02160,EMP0374,MediCore Systems,Low,15.2,team beta,4
+TKT02161,EMP0894,smartgov,Low,29.5,Team Alpha,1.3
+TKT02162,EMP0448,retailnest,high,16.5,Team Gamma ,2.6
+TKT02163,EMP0538,LogiTrack,High,26.4,Team Beta,2
+TKT02164,EMP1278,LOGITRACK,Medium,26.2,Team Gamma ,1.2
+TKT02165,EMP0071,MediaStream,high,11.3,Team Alpha,4.1
+TKT02166,EMP1141,GlobalBank Ltd,CRITICAL,2.2,Team Delta,2.7
+TKT02167,EMP1324,GreenEnergy,Medium,17.7,Team Alpha,1.4
+TKT02168,EMP0541,InsureNow,High,11,Team Gamma,3
+TKT02169,EMP0335,LogiTrack,CRITICAL,19.2,Team Alpha,1.1
+TKT02170,EMP1452,smartgov,high,9,Team Gamma ,1.6
+TKT02171,EMP0414,LogiTrack,Low,14.4,Team Delta,3
+TKT02172,EMP0285,BuildRight,Low,1.5,Team Gamma,4.5
+TKT02173,EMP0524,EduSpark Inc,Low,4.7,Team Alpha,1.7
+TKT02174,EMP0515,MediCore Systems,Medium,28.3,Team Gamma ,1.2
+TKT02175,EMP1360,retailnest,Critical,12.2,Team Gamma,2
+TKT02176,EMP0279,EduSpark Inc,medium,2.9,Team Alpha,2.8
+TKT02177,EMP0107,AgroTech,Critical,2.5,Team Beta,4
+TKT02178,EMP0794,PayQuick,CRITICAL,24.3,Team Beta,3.5
+TKT02179,EMP0894,MediCore Systems ,Medium,20.3,Team Alpha,1.6
+TKT02180,EMP1170,globalbank ltd,Medium,26.2,Team Delta,4.7
+TKT02181,EMP0527,retailnest,medium,26.7,team beta,2.9
+TKT02182,EMP0414,AgroTech,High,7.5,Team Delta,3.4
+TKT02183,EMP0580,AgroTech,high,19.1,Team Gamma ,1.3
+TKT02184,EMP0220,smartgov,Low,12.6,Team Alpha,2.9
+TKT02185,EMP0756,smartgov,Medium,8,Team Gamma,4.2
+TKT02186,EMP0460,TravelNest,Medium,19.9,Team Gamma ,2.1
+TKT02187,EMP0608,LogiTrack,Critical,3.1,Team Beta,2.5
+TKT02188,EMP1167,AutoDrive Co,Low,18.1,Team Delta,4.3
+TKT02189,EMP0586,AgroTech,Critical,5.6,Team Delta,3.1
+TKT02190,EMP0943,retailnest,high,26,Team Delta,
+TKT02191,EMP0919,AgroTech,high,5.7,Team Gamma,4.7
+TKT02192,EMP0692,EduSpark Inc,high,11.8,Team Gamma,3.2
+TKT02193,EMP0871,TravelNest,high,14.7,Team Delta,4.1
+TKT02194,EMP0716,LOGITRACK,Critical,,Team Beta,3.3
+TKT02195,EMP0221,GlobalBank Ltd,Low,24.9,Team Alpha,4.4
+TKT02196,EMP0616,RetailNest,CRITICAL,2.8,Team Beta,4.5
+TKT02197,EMP0445,LOGITRACK,Critical,3.4,Team Alpha,2.3
+TKT02198,EMP0805,PayQuick,Critical,21.4,Team Gamma ,2.5
+TKT02199,EMP0605,SmartGov,medium,22.8,Team Delta,1.7
+TKT02200,EMP1272,InsureNow,Critical,24.8,team beta,3.7
+TKT02201,EMP0656,LOGITRACK,medium,23,Team Alpha,3.3
+TKT02202,EMP0167,EduSpark Inc,High,0.7,Team Delta,4.2
+TKT02203,EMP1118,AgroTech,Critical,7.5,Team Gamma ,3.3
+TKT02204,EMP0507,PayQuick,Low,22.7,team beta,3.6
+TKT02205,EMP1266,TravelNest,Critical,,Team Delta,4.8
+TKT02206,EMP0851,HealthFirst,High,7.3,Team Gamma,2.9
+TKT02207,EMP1395,SmartGov,high,2.3,team beta,4.8
+TKT02208,EMP0584,TravelNest,High,,Team Alpha,4.3
+TKT02209,EMP0567,InsureNow,High,27.4,Team Beta,4.4
+TKT02210,EMP0679,insureNow,high,27,team beta,3.8
+TKT02211,EMP0805,InsureNow,High,14.7,Team Gamma,2.6
+TKT02212,EMP0810,TravelNest,Low,29.9,Team Alpha,3.5
+TKT02213,EMP0205,LOGITRACK,Critical,26.1,Team Alpha,3.2
+TKT02214,EMP1419,InsureNow,Medium,2.7,Team Beta,2.9
+TKT02215,EMP1483,LOGITRACK,High,14.7,Team Alpha,1.5
+TKT02216,EMP0489,TravelNest,medium,16,Team Gamma ,2.9
+TKT02217,EMP0465,AutoDrive Co ,High,8.4,Team Gamma ,1.5
+TKT02218,EMP1341,InsureNow,Critical,10.6,Team Delta,1.9
+TKT02219,EMP0497,EduSpark Inc,CRITICAL,4.4,Team Gamma,4.2
+TKT02220,EMP1137,PayQuick,Critical,19.5,team beta,1.9
+TKT02221,EMP0989,AutoDrive Co,Low,23.7,Team Alpha,2.2
+TKT02222,EMP0763,AutoDrive Co,Critical,10.3,Team Alpha,4
+TKT02223,EMP1159,TravelNest,medium,7.2,Team Alpha,1.6
+TKT02224,EMP0031,retailnest,High,24.4,Team Beta,1
+TKT02225,EMP0784,AutoDrive Co ,high,20.4,Team Alpha,2.2
+TKT02226,EMP0906,AgroTech,high,5.7,Team Beta,3.8
+TKT02227,EMP0447,AutoDrive Co ,Critical,26.3,Team Delta,3.6
+TKT02228,EMP1232,MediCore Systems ,medium,4.1,Team Alpha,1.1
+TKT02229,EMP1085,SmartGov,Low,18.9,Team Beta,2.2
+TKT02230,EMP0681,GlobalBank Ltd,Medium,22.5,Team Gamma ,2.1
+TKT02231,EMP1348,insureNow,Low,6.2,Team Beta,1.4
+TKT02232,EMP1136,GreenEnergy,Medium,6.3,team beta,2.8
+TKT02233,EMP0115,AutoDrive Co ,high,8.3,Team Alpha,4.3
+TKT02234,EMP1438,GreenEnergy,High,14.5,Team Alpha,3.5
+TKT02235,EMP1274,MediCore Systems,Medium,15.5,Team Delta,4.8
+TKT02236,EMP1377,InsureNow,Low,11.6,Team Beta,3.9
+TKT02237,EMP0717,GreenEnergy,medium,24.6,Team Beta,2.4
+TKT02238,EMP0143,PayQuick,Low,11.6,Team Delta,4.9
+TKT02239,EMP0690,MediCore Systems ,Low,20.5,Team Beta,2.1
+TKT02240,EMP1260,GreenEnergy,High,12.5,Team Delta,3.3
+TKT02241,EMP0721,RetailNest,High,,Team Delta,3.4
+TKT02242,EMP0803,retailnest,medium,7.2,Team Alpha,3.4
+TKT02243,EMP0385,HealthFirst,CRITICAL,15.1,Team Alpha,1.1
+TKT02244,EMP1095,retailnest,Critical,23.4,Team Delta,3.1
+TKT02245,EMP0597,smartgov,Critical,19.3,Team Gamma,2.6
+TKT02246,EMP0650,SmartGov,Critical,13.8,Team Beta,4.2
+TKT02247,EMP0736,GreenEnergy,Low,27.6,team beta,1.9
+TKT02248,EMP1193,InsureNow,Critical,26,Team Alpha,
+TKT02249,EMP0205,InsureNow,high,7.1,Team Gamma ,2.2
+TKT02250,EMP1178,GlobalBank Ltd,Critical,1.6,team beta,1.7
+TKT02251,EMP0475,AutoDrive Co,medium,29.3,Team Alpha,3.7
+TKT02252,EMP0513,AutoDrive Co,high,17.8,Team Gamma,4.1
+TKT02253,EMP0017,smartgov,High,9.7,Team Gamma,4.9
+TKT02254,EMP0047,TravelNest,Critical,27.3,Team Beta,2.4
+TKT02255,EMP0607,GreenEnergy,Critical,10.8,Team Alpha,1.7
+TKT02256,EMP0800,AutoDrive Co,medium,11.3,Team Gamma,2.3
+TKT02257,EMP0682,GlobalBank Ltd,medium,12.6,Team Gamma,1.9
+TKT02258,EMP1429,GlobalBank Ltd,medium,,Team Gamma ,3.1
+TKT02259,EMP0540,SmartGov,Critical,19.1,Team Gamma,1.7
+TKT02260,EMP1376,EduSpark Inc,High,5.4,Team Gamma,3.8
+TKT02261,EMP0023,MediCore Systems ,Low,26.2,Team Gamma,3.4
+TKT02262,EMP0785,HealthFirst,high,6.5,Team Delta,2.3
+TKT02263,EMP1155,AgroTech,High,23.2,Team Alpha,
+TKT02264,EMP1121,smartgov,CRITICAL,22.2,Team Alpha,2.3
+TKT02265,EMP0073,InsureNow,Medium,,Team Alpha,3.6
+TKT02266,EMP1175,MediCore Systems ,Medium,25.1,team beta,3.1
+TKT02267,EMP1077,AgroTech,Critical,18.3,team beta,2.4
+TKT02268,EMP0152,PayQuick,medium,14.7,Team Alpha,3.2
+TKT02269,EMP0953,LOGITRACK,high,24.5,team beta,3.6
+TKT02270,EMP0825,globalbank ltd,medium,20.2,Team Gamma,4.5
+TKT02271,EMP0229,retailnest,Medium,16.1,Team Beta,3.7
+TKT02272,EMP0043,AutoDrive Co ,High,5.9,Team Beta,4.5
+TKT02273,EMP0192,AutoDrive Co,medium,20,Team Gamma ,2.2
+TKT02274,EMP0820,SmartGov,Low,23.9,Team Delta,4.3
+TKT02275,EMP0642,EduSpark Inc,Medium,15,team beta,3.6
+TKT02276,EMP1281,GlobalBank Ltd,High,18,Team Beta,4.8
+TKT02277,EMP0231,MediCore Systems,CRITICAL,1.3,team beta,3.3
+TKT02278,EMP1118,InsureNow,High,22.3,Team Delta,4.1
+TKT02279,EMP0980,LogiTrack,CRITICAL,25.1,Team Alpha,1.3
+TKT02280,EMP0967,HealthFirst,high,13.7,Team Alpha,1.1
+TKT02281,EMP0353,LogiTrack,CRITICAL,,team beta,2.7
+TKT02282,EMP0895,LOGITRACK,medium,11.7,Team Alpha,4.8
+TKT02283,EMP0402,insureNow,Medium,0.5,Team Delta,3.2
+TKT02284,EMP0652,RetailNest,high,24.4,Team Delta,4
+TKT02285,EMP0893,retailnest,High,29.8,Team Alpha,3.2
+TKT02286,EMP1076,InsureNow,Medium,4.1,Team Gamma,3.9
+TKT02287,EMP0130,HealthFirst,Critical,3.2,Team Alpha,4.9
+TKT02288,EMP0276,HealthFirst,Critical,11.5,Team Alpha,2
+TKT02289,EMP1069,EduSpark Inc,Medium,26.9,Team Alpha,
+TKT02290,EMP0211,HealthFirst,Low,18.5,Team Delta,3.5
+TKT02291,EMP1297,SmartGov,CRITICAL,17.4,Team Alpha,2
+TKT02292,EMP1197,MediCore Systems ,Critical,6.8,Team Beta,1.7
+TKT02293,EMP0670,MediaStream,medium,20.6,Team Beta,3
+TKT02294,EMP1422,GreenEnergy,CRITICAL,27.5,Team Gamma ,3.9
+TKT02295,EMP0858,RetailNest,Medium,23,Team Gamma ,2.8
+TKT02296,EMP0303,BuildRight,medium,26.7,Team Beta,1
+TKT02297,EMP0568,TravelNest,medium,26.2,Team Delta,
+TKT02298,EMP0478,AutoDrive Co ,CRITICAL,16.1,Team Gamma ,3
+TKT02299,EMP1470,AutoDrive Co ,Low,11.6,Team Alpha,1.8
+TKT02300,EMP0162,globalbank ltd,medium,23.8,Team Delta,2
+TKT02301,EMP1193,AgroTech,High,25,Team Alpha,4.1
+TKT02302,EMP0130,retailnest,high,22.6,Team Beta,3.4
+TKT02303,EMP0710,PayQuick,medium,27,Team Gamma ,1.8
+TKT02304,EMP1110,MediCore Systems,Medium,27.7,Team Alpha,4.7
+TKT02305,EMP0618,LogiTrack,Medium,16.3,Team Alpha,2.5
+TKT02306,EMP0166,GreenEnergy,Low,14.6,team beta,2.7
+TKT02307,EMP0686,GreenEnergy,CRITICAL,20.1,Team Alpha,2.4
+TKT02308,EMP1468,HealthFirst,Low,6.3,Team Delta,2.6
+TKT02309,EMP0445,RetailNest,Low,13.9,Team Delta,2
+TKT02310,EMP0381,MediCore Systems ,high,4.1,Team Alpha,3.2
+TKT02311,EMP0823,PayQuick,Medium,3.5,team beta,2.6
+TKT02312,EMP1057,globalbank ltd,Critical,8.9,Team Gamma,1.9
+TKT02313,EMP0773,EduSpark Inc,Low,4.7,Team Delta,1.5
+TKT02314,EMP1298,retailnest,medium,3.8,team beta,2.3
+TKT02315,EMP0862,LOGITRACK,High,14.7,Team Beta,2
+TKT02316,EMP0797,PayQuick,CRITICAL,15.5,Team Beta,3.1
+TKT02317,EMP0607,MediCore Systems ,High,22,Team Gamma,3.1
+TKT02318,EMP0547,MediCore Systems,Critical,14.8,team beta,2.8
+TKT02319,EMP0342,InsureNow,Low,4.7,Team Delta,2.2
+TKT02320,EMP0527,HealthFirst,CRITICAL,,team beta,2.2
+TKT02321,EMP0882,InsureNow,Low,13.1,Team Delta,2.8
+TKT02322,EMP0027,EduSpark Inc,CRITICAL,5.8,team beta,1.2
+TKT02323,EMP0291,GreenEnergy,Low,8.9,Team Gamma,1.8
+TKT02324,EMP0803,TravelNest,Medium,,Team Gamma,4.6
+TKT02325,EMP0628,GlobalBank Ltd,High,20.4,Team Delta,3.9
+TKT02326,EMP0042,GreenEnergy,CRITICAL,14.3,Team Beta,3.5
+TKT02327,EMP1327,GlobalBank Ltd,CRITICAL,4.6,Team Delta,3.2
+TKT02328,EMP0470,MediCore Systems ,Critical,10.4,Team Gamma,2.2
+TKT02329,EMP0003,EduSpark Inc,Medium,9.2,Team Alpha,4.8
+TKT02330,EMP0882,TravelNest,high,8.2,Team Beta,3.9
+TKT02331,EMP0135,SmartGov,Low,29.4,Team Beta,3.8
+TKT02332,EMP1055,AutoDrive Co,CRITICAL,21.3,Team Gamma ,2.2
+TKT02333,EMP0115,TravelNest,Critical,13.8,team beta,4.2
+TKT02334,EMP0921,TravelNest,CRITICAL,2.6,Team Gamma ,
+TKT02335,EMP0036,EduSpark Inc,CRITICAL,5,Team Gamma ,3.1
+TKT02336,EMP1243,GlobalBank Ltd,High,10.3,team beta,1.1
+TKT02337,EMP0252,GreenEnergy,Medium,9.7,Team Alpha,4.7
+TKT02338,EMP0127,BuildRight,Critical,14.9,Team Alpha,1
+TKT02339,EMP1239,smartgov,medium,23.1,Team Gamma ,3.6
+TKT02340,EMP0976,LogiTrack,medium,2,Team Beta,
+TKT02341,EMP0792,AutoDrive Co,high,12.3,Team Alpha,3.3
+TKT02342,EMP0382,SmartGov,CRITICAL,3.1,Team Beta,4.9
+TKT02343,EMP0264,smartgov,high,25.2,Team Beta,1.2
+TKT02344,EMP1131,InsureNow,Critical,3.2,Team Beta,3.8
+TKT02345,EMP0013,smartgov,High,20,Team Gamma ,2.8
+TKT02346,EMP1398,globalbank ltd,Low,13.3,Team Alpha,3.5
+TKT02347,EMP0938,insureNow,high,5.7,Team Gamma,2.4
+TKT02348,EMP0083,insureNow,Medium,6.4,Team Beta,2.7
+TKT02349,EMP0643,MediaStream,High,16.8,Team Alpha,4.8
+TKT02350,EMP1271,AgroTech,medium,21.6,Team Gamma ,1.3
+TKT02351,EMP0133,HealthFirst,Critical,1.8,Team Delta,3.3
+TKT02352,EMP1017,RetailNest,high,16.2,Team Gamma ,
+TKT02353,EMP1409,GreenEnergy,Low,17.7,Team Gamma,3.3
+TKT02354,EMP0406,HealthFirst,Medium,15.2,Team Gamma ,4.2
+TKT02355,EMP0630,globalbank ltd,high,9.6,Team Gamma,4.5
+TKT02356,EMP1026,PayQuick,Critical,24.6,Team Alpha,3.7
+TKT02357,EMP0391,PayQuick,high,14.5,Team Alpha,2.2
+TKT02358,EMP1006,LogiTrack,High,20.6,Team Alpha,4
+TKT02359,EMP0753,AgroTech,CRITICAL,10.3,Team Alpha,3.1
+TKT02360,EMP1458,EduSpark Inc,CRITICAL,21.6,Team Alpha,1.4
+TKT02361,EMP0539,EduSpark Inc,high,23,Team Alpha,1.7
+TKT02362,EMP1243,InsureNow,Low,1.3,Team Alpha,2.1
+TKT02363,EMP0589,GreenEnergy,high,10.6,Team Beta,2.3
+TKT02364,EMP0674,GlobalBank Ltd,CRITICAL,23,Team Delta,1.7
+TKT02365,EMP1007,MediaStream,medium,16,Team Beta,2
+TKT02366,EMP0341,LogiTrack,medium,19.1,Team Alpha,2.5
+TKT02367,EMP1255,insureNow,High,8.9,Team Beta,4.4
+TKT02368,EMP1442,AgroTech,Critical,10.9,Team Alpha,1.4
+TKT02369,EMP1030,HealthFirst,High,27,Team Gamma ,1.6
+TKT02370,EMP0868,PayQuick,Medium,23.3,Team Beta,1.8
+TKT02371,EMP0889,LOGITRACK,Low,3.3,Team Gamma ,1.5
+TKT02372,EMP0059,MediCore Systems,CRITICAL,27.1,Team Beta,2.8
+TKT02373,EMP1153,InsureNow,High,23.3,Team Alpha,3.6
+TKT02374,EMP0952,SmartGov,Critical,15,Team Delta,4.1
+TKT02375,EMP1001,AutoDrive Co,CRITICAL,15.2,Team Alpha,2.3
+TKT02376,EMP0786,LOGITRACK,Critical,15.6,Team Delta,
+TKT02377,EMP1096,MediCore Systems,Low,25.8,Team Delta,4.5
+TKT02378,EMP0931,AutoDrive Co,High,7.9,team beta,1.4
+TKT02379,EMP0575,PayQuick,CRITICAL,25.8,Team Gamma,2.4
+TKT02380,EMP1281,smartgov,Low,25.8,Team Delta,2.4
+TKT02381,EMP0228,MediCore Systems,Low,26.3,Team Beta,1.7
+TKT02382,EMP1250,EduSpark Inc,CRITICAL,6,Team Alpha,3.5
+TKT02383,EMP0717,MediCore Systems ,Low,26.8,Team Beta,3.6
+TKT02384,EMP0147,RetailNest,medium,12.8,Team Alpha,3.3
+TKT02385,EMP0566,TravelNest,High,16.4,Team Alpha,1.2
+TKT02386,EMP0162,AutoDrive Co,High,10.7,team beta,2.8
+TKT02387,EMP1040,LogiTrack,Medium,5.5,Team Alpha,2.3
+TKT02388,EMP0445,MediCore Systems,Low,29.4,Team Alpha,1.8
+TKT02389,EMP1392,BuildRight,Low,20.5,Team Gamma ,3.5
+TKT02390,EMP0523,AgroTech,high,19.6,Team Beta,4.4
+TKT02391,EMP0553,SmartGov,Low,5.2,team beta,1.6
+TKT02392,EMP0460,TravelNest,Low,26.8,Team Alpha,2.1
+TKT02393,EMP0173,LOGITRACK,Medium,16.3,Team Alpha,4.9
+TKT02394,EMP1236,HealthFirst,Medium,16.8,Team Gamma,2.3
+TKT02395,EMP0023,LogiTrack,Low,3.1,Team Gamma,1.9
+TKT02396,EMP0912,smartgov,high,9,Team Alpha,4.3
+TKT02397,EMP0726,GreenEnergy,Medium,22.4,Team Alpha,1.7
+TKT02398,EMP1248,smartgov,Medium,29.1,Team Alpha,4.3
+TKT02399,EMP1283,smartgov,medium,19.6,Team Gamma,2.8
+TKT02400,EMP0531,MediaStream,Critical,5.9,Team Gamma ,4.8
+TKT02401,EMP0689,BuildRight,High,9,Team Alpha,2.8
+TKT02402,EMP0950,RetailNest,High,,Team Gamma ,4.9
+TKT02403,EMP0697,smartgov,medium,22.6,Team Alpha,4.9
+TKT02404,EMP1231,GreenEnergy,High,3.9,Team Beta,1.8
+TKT02405,EMP0901,LOGITRACK,Critical,7.6,Team Alpha,1.8
+TKT02406,EMP0697,InsureNow,Critical,1,team beta,4.8
+TKT02407,EMP0397,retailnest,high,,Team Alpha,3
+TKT02408,EMP0264,HealthFirst,medium,4.6,team beta,3
+TKT02409,EMP1452,LOGITRACK,high,20.7,team beta,2.9
+TKT02410,EMP1019,MediCore Systems ,CRITICAL,1.3,Team Gamma ,4.6
+TKT02411,EMP1442,GlobalBank Ltd,Medium,6.6,Team Alpha,4.7
+TKT02412,EMP0594,smartgov,Low,16.1,Team Delta,2.7
+TKT02413,EMP1288,AutoDrive Co ,CRITICAL,28.5,team beta,4.2
+TKT02414,EMP0998,smartgov,High,15.4,Team Delta,3.1
+TKT02415,EMP0081,SmartGov,Critical,11.6,Team Delta,4.9
+TKT02416,EMP1123,LOGITRACK,medium,,Team Gamma,1.7
+TKT02417,EMP1089,SmartGov,Medium,10.4,Team Alpha,1.2
+TKT02418,EMP0089,TravelNest,Medium,11.2,Team Gamma ,4.5
+TKT02419,EMP0576,MediaStream,Medium,7.3,team beta,1.8
+TKT02420,EMP0766,HealthFirst,Low,23.9,Team Gamma,3.3
+TKT02421,EMP1040,EduSpark Inc,High,4.5,team beta,2.2
+TKT02422,EMP1309,MediaStream,Low,4.8,team beta,3.4
+TKT02423,EMP0958,PayQuick,high,18.9,Team Delta,2.5
+TKT02424,EMP0301,MediCore Systems ,Medium,3.9,Team Alpha,1.2
+TKT02425,EMP0417,MediCore Systems ,high,27.2,Team Beta,4.6
+TKT02426,EMP0674,insureNow,Low,15.8,Team Beta,3
+TKT02427,EMP0792,EduSpark Inc,Critical,26.7,Team Beta,1.2
+TKT02428,EMP1452,LogiTrack,medium,17.1,Team Alpha,3.8
+TKT02429,EMP0949,LOGITRACK,medium,,Team Gamma ,3.3
+TKT02430,EMP1485,HealthFirst,CRITICAL,23.5,Team Gamma,
+TKT02431,EMP1357,GreenEnergy,Medium,7,Team Delta,4.6
+TKT02432,EMP0091,AutoDrive Co,medium,21.1,Team Alpha,4.4
+TKT02433,EMP1271,TravelNest,High,6.3,Team Delta,2.6
+TKT02434,EMP0017,InsureNow,High,10.5,Team Gamma,4.4
+TKT02435,EMP0556,EduSpark Inc,Low,3.7,Team Gamma ,4.1
+TKT02436,EMP1022,AutoDrive Co,Medium,11.6,Team Gamma,3.1
+TKT02437,EMP1184,TravelNest,high,15.9,Team Alpha,4.5
+TKT02438,EMP0864,globalbank ltd,high,19.4,Team Delta,3.9
+TKT02439,EMP1412,EduSpark Inc,Critical,16.7,team beta,1.9
+TKT02440,EMP1008,HealthFirst,Low,28.5,Team Gamma ,1.4
+TKT02441,EMP1363,GlobalBank Ltd,Low,2.4,Team Alpha,4.4
+TKT02442,EMP1103,InsureNow,medium,8.7,Team Alpha,1.6
+TKT02443,EMP0775,globalbank ltd,High,20.6,team beta,3.8
+TKT02444,EMP0464,HealthFirst,Medium,,Team Delta,3.4
+TKT02445,EMP0667,EduSpark Inc,High,29.2,Team Gamma ,3.5
+TKT02446,EMP1468,AutoDrive Co,CRITICAL,27.3,Team Gamma,3.6
+TKT02447,EMP1442,AutoDrive Co ,Medium,24.4,Team Delta,3.8
+TKT02448,EMP1281,RetailNest,Low,22.9,Team Delta,2.1
+TKT02449,EMP1231,MediCore Systems,high,12.7,Team Delta,2.9
+TKT02450,EMP0315,smartgov,Medium,2.9,Team Beta,1.4
+TKT02451,EMP0196,AutoDrive Co,High,28.9,Team Gamma,1.9
+TKT02452,EMP0623,AutoDrive Co ,High,6.8,team beta,1.6
+TKT02453,EMP0376,retailnest,High,21.7,Team Delta,3.3
+TKT02454,EMP1199,AgroTech,Critical,25.6,Team Alpha,4.2
+TKT02455,EMP1051,LogiTrack,Medium,14.6,Team Alpha,3.4
+TKT02456,EMP0377,LogiTrack,Critical,29.3,Team Gamma ,4
+TKT02457,EMP0776,globalbank ltd,High,12.7,Team Beta,2.5
+TKT02458,EMP0602,insureNow,CRITICAL,20.2,Team Alpha,
+TKT02459,EMP0078,MediCore Systems ,Medium,5.5,Team Delta,3.8
+TKT02460,EMP0397,AutoDrive Co ,Medium,19.2,Team Delta,2.5
+TKT02461,EMP0094,PayQuick,Medium,,Team Beta,3.9
+TKT02462,EMP0284,AutoDrive Co,High,27.2,Team Gamma ,4.4
+TKT02463,EMP0809,MediCore Systems ,medium,23.9,Team Gamma ,1.1
+TKT02464,EMP0202,AgroTech,High,14.1,team beta,2.4
+TKT02465,EMP0055,RetailNest,Medium,24.9,Team Gamma,4.6
+TKT02466,EMP1137,AutoDrive Co ,High,25.9,Team Gamma ,2.4
+TKT02467,EMP1373,AgroTech,medium,1.7,Team Alpha,4
+TKT02468,EMP0179,globalbank ltd,medium,1.3,Team Gamma,1.7
+TKT02469,EMP1231,insureNow,High,12.4,Team Alpha,2.6
+TKT02470,EMP1481,retailnest,CRITICAL,25.4,Team Delta,1.8
+TKT02471,EMP0064,HealthFirst,medium,10.8,Team Beta,3.1
+TKT02472,EMP1217,retailnest,High,12.7,team beta,
+TKT02473,EMP0429,RetailNest,CRITICAL,4.3,Team Beta,2.2
+TKT02474,EMP1287,globalbank ltd,Low,26,Team Gamma ,2.5
+TKT02475,EMP0722,LogiTrack,High,20.4,Team Alpha,3.9
+TKT02476,EMP0753,SmartGov,Low,27.7,Team Alpha,2.9
+TKT02477,EMP0466,TravelNest,medium,5.4,Team Gamma ,2.8
+TKT02478,EMP0975,EduSpark Inc,High,14.9,team beta,4
+TKT02479,EMP0890,MediCore Systems,medium,20,Team Beta,4.6
+TKT02480,EMP1376,SmartGov,High,16.4,Team Alpha,
+TKT02481,EMP0647,AutoDrive Co,high,15.9,Team Alpha,4.7
+TKT02482,EMP0300,AgroTech,CRITICAL,17.6,Team Alpha,2.7
+TKT02483,EMP0724,GreenEnergy,High,5.2,Team Gamma,2.3
+TKT02484,EMP1207,PayQuick,CRITICAL,5.1,Team Beta,2
+TKT02485,EMP0888,RetailNest,high,28.5,Team Delta,4.1
+TKT02486,EMP1033,SmartGov,Medium,24.1,Team Alpha,2.5
+TKT02487,EMP0099,globalbank ltd,High,19.3,Team Alpha,3.4
+TKT02488,EMP0466,smartgov,medium,29.3,team beta,
+TKT02489,EMP0113,retailnest,CRITICAL,6.2,Team Alpha,4
+TKT02490,EMP0546,SmartGov,Critical,16.4,team beta,1.7
+TKT02491,EMP1043,MediCore Systems,CRITICAL,24.9,Team Beta,1.1
+TKT02492,EMP0738,SmartGov,Critical,11.4,team beta,1.2
+TKT02493,EMP1094,EduSpark Inc,CRITICAL,18.3,Team Alpha,1.5
+TKT02494,EMP0705,SmartGov,High,22.4,team beta,2.5
+TKT02495,EMP0418,InsureNow,high,10.2,Team Delta,4.1
+TKT02496,EMP1311,TravelNest,Medium,26.5,Team Gamma,4.5
+TKT02497,EMP1233,globalbank ltd,high,10.7,Team Gamma ,
+TKT02498,EMP0552,EduSpark Inc,High,24.3,Team Gamma,3.4
+TKT02499,EMP1109,HealthFirst,high,10.4,Team Alpha,2.6
+TKT02500,EMP0679,AutoDrive Co,high,1.2,team beta,1

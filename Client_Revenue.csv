@@ -1,0 +1,1201 @@
+Client_Name,Region,Revenue_Lakhs,Contract_Type,Renewal_Status
+smartgov,West,429.12,SLA-Based,CHURNED
+HealthFirst,Central,497.08,Retainer ,Churned
+LOGITRACK,North,343.68,Retainer ,CHURNED
+EduSpark Inc,Central,,T&M,Renewed
+smartgov,Central,48.17,Retainer ,CHURNED
+MediCore Systems,Central,421.18,Time & Material,Renewed
+InsureNow,South,413.54,Fixed Price,Churned
+globalbank ltd,North,273.3,Time & Material,Pending
+AgroTech,East,334.06,Time & Material,Renewed
+GreenEnergy,West,151.13,Retainer ,Pending 
+GlobalBank Ltd,North,186.13,Fixed Price,Renewed
+BuildRight,East,458.27,Time & Material,Pending 
+AgroTech,South,106.04,Time & Material,Pending 
+AutoDrive Co ,East,248.67,fixed price,Pending 
+AgroTech,East,34.76,Time & Material,Churned
+PayQuick,Central,411.45,SLA-Based,Churned
+LogiTrack,North,243.78,T&M,Renewed
+globalbank ltd,West,46.22,fixed price,CHURNED
+PayQuick,South,258.23,Time & Material,Pending 
+AgroTech,West,144.05,Retainer ,Pending 
+GlobalBank Ltd,North,135.07,fixed price,Renewed
+GreenEnergy,North,202.52,fixed price,Pending
+RetailNest,Central,351.87,Time & Material,CHURNED
+globalbank ltd,South,362.65,T&M,Pending
+EduSpark Inc,Central,439.51,Retainer ,Churned
+SmartGov,North,323.52,Retainer,Pending 
+RetailNest,East,460.43,fixed price,renewed
+EduSpark Inc,South,476.41,SLA-Based,Churned
+AutoDrive Co ,South,112.78,SLA-Based,Pending
+AgroTech,North,389.8,Fixed Price,Pending 
+retailnest,West,226.72,Time & Material,Pending 
+RetailNest,South,458.46,Fixed Price,Renewed
+AutoDrive Co ,South,307.61,Time & Material,Pending
+globalbank ltd,West,492.64,Retainer ,CHURNED
+MediaStream,South,493.88,Retainer,Pending 
+AutoDrive Co,West,326.02,Retainer ,Churned
+EduSpark Inc,North,303.46,Retainer ,Renewed
+PayQuick,North,401.72,Fixed Price,Renewed
+AutoDrive Co ,Central,141.94,Retainer ,Pending
+HealthFirst,East,459.23,SLA-Based,CHURNED
+MediCore Systems,West,220.27,Retainer ,Renewed
+LogiTrack,West,314.47,Retainer ,Pending 
+insureNow,East,315.54,fixed price,Churned
+LogiTrack,East,182.12,SLA-Based,CHURNED
+MediaStream,North,50.45,Retainer ,Pending
+LogiTrack,North,221.18,Fixed Price,Pending
+AgroTech,North,192.28,Retainer ,renewed
+AgroTech,East,170.47,Time & Material,Renewed
+BuildRight,North,307.55,Retainer ,Pending 
+GlobalBank Ltd,South,365.86,SLA-Based,Renewed
+GreenEnergy,North,273.41,SLA-Based,CHURNED
+MediCore Systems ,South,90.68,Time & Material,renewed
+GreenEnergy,West,33.47,Retainer,CHURNED
+LogiTrack,Central,347.27,Fixed Price,Pending 
+HealthFirst,Central,13.7,fixed price,Pending
+smartgov,Central,104.52,Fixed Price,Pending 
+MediCore Systems,South,145.38,SLA-Based,Pending 
+LOGITRACK,East,416.11,SLA-Based,renewed
+MediCore Systems ,Central,121.44,Retainer,CHURNED
+TravelNest,North,403.89,Time & Material,renewed
+LOGITRACK,Central,108.86,Retainer ,renewed
+AutoDrive Co,South,382.44,Fixed Price,Pending
+AutoDrive Co,North,232.39,Fixed Price,Renewed
+SmartGov,Central,207.65,SLA-Based,renewed
+EduSpark Inc,Central,161.83,Time & Material,Pending 
+AutoDrive Co ,South,196.17,Time & Material,CHURNED
+HealthFirst,East,454.35,Retainer,Pending
+AutoDrive Co ,West,412.6,fixed price,renewed
+insureNow,South,201.88,Time & Material,Pending
+GreenEnergy,West,196.6,Time & Material,Pending 
+MediaStream,West,462.85,Retainer ,Pending 
+SmartGov,West,175.4,Retainer ,Pending
+HealthFirst,North,65.55,Retainer,Pending 
+TravelNest,South,20.7,T&M,renewed
+GreenEnergy,North,381.98,SLA-Based,Renewed
+insureNow,West,417.6,Time & Material,Pending 
+insureNow,North,192.66,Fixed Price,Pending 
+BuildRight,Central,177.16,Retainer ,Churned
+InsureNow,Central,135.21,Retainer ,Pending
+AutoDrive Co ,North,273.94,Retainer ,Churned
+AutoDrive Co ,East,456.69,T&M,CHURNED
+MediCore Systems,West,304.44,Retainer,Churned
+AutoDrive Co,South,390.08,fixed price,Pending
+GreenEnergy,East,187.55,Fixed Price,Pending
+AgroTech,Central,402.71,Time & Material,Churned
+globalbank ltd,East,269.8,fixed price,Renewed
+GreenEnergy,East,96.7,Time & Material,Churned
+AgroTech,North,452.24,Retainer,CHURNED
+AutoDrive Co,West,65.55,Fixed Price,renewed
+EduSpark Inc,Central,380.47,fixed price,Pending
+EduSpark Inc,South,404.83,Time & Material,Pending 
+LOGITRACK,Central,98.56,Retainer ,renewed
+AutoDrive Co,Central,274.84,Fixed Price,Renewed
+EduSpark Inc,South,277.75,Time & Material,Pending
+AgroTech,Central,151.62,SLA-Based,Churned
+AgroTech,Central,406.96,SLA-Based,Renewed
+PayQuick,South,247.15,Retainer ,Pending
+BuildRight,South,157.49,Retainer,renewed
+AgroTech,West,,Retainer,Churned
+MediaStream,East,177.64,T&M,renewed
+AgroTech,South,260.76,Fixed Price,renewed
+InsureNow,West,168.61,Time & Material,Pending
+EduSpark Inc,South,409.5,T&M,renewed
+InsureNow,West,51.35,fixed price,Pending 
+MediCore Systems,Central,50,fixed price,CHURNED
+GreenEnergy,North,85.82,Retainer,Pending 
+EduSpark Inc,West,472.8,fixed price,renewed
+RetailNest,North,320.25,Time & Material,Pending
+TravelNest,East,251.45,fixed price,Pending
+GlobalBank Ltd,North,327.29,Retainer,renewed
+HealthFirst,South,98.15,Fixed Price,CHURNED
+BuildRight,East,,fixed price,Churned
+EduSpark Inc,North,441.74,Time & Material,Churned
+EduSpark Inc,Central,100.03,Fixed Price,Pending 
+EduSpark Inc,Central,288.21,Retainer ,Renewed
+TravelNest,South,430.66,Time & Material,Churned
+InsureNow,West,164.34,T&M,renewed
+InsureNow,West,51.92,SLA-Based,Pending
+MediCore Systems ,North,374.64,Retainer,Pending 
+globalbank ltd,South,35.96,Retainer ,Renewed
+GreenEnergy,West,133.54,Retainer ,CHURNED
+AgroTech,East,119.03,fixed price,Pending
+BuildRight,Central,89.9,SLA-Based,Pending 
+TravelNest,East,293.05,Retainer ,Churned
+AutoDrive Co,South,163.65,Fixed Price,Pending
+LOGITRACK,Central,342.36,SLA-Based,Pending 
+AutoDrive Co ,North,417.32,Retainer,renewed
+globalbank ltd,North,47.98,Time & Material,renewed
+globalbank ltd,South,325.67,T&M,Pending 
+MediCore Systems ,East,387.69,SLA-Based,Pending 
+EduSpark Inc,South,135.1,SLA-Based,Renewed
+SmartGov,Central,466.58,Fixed Price,Pending
+globalbank ltd,South,461.25,Retainer ,renewed
+AutoDrive Co ,East,14.2,T&M,Pending 
+LOGITRACK,South,215.22,T&M,Pending
+smartgov,Central,258.28,Retainer ,renewed
+InsureNow,Central,322.39,Time & Material,Pending
+retailnest,Central,295.24,Fixed Price,Pending
+EduSpark Inc,West,14.39,T&M,Renewed
+MediCore Systems,North,229.59,T&M,Churned
+globalbank ltd,South,136.48,fixed price,renewed
+insureNow,South,355.81,Fixed Price,Renewed
+globalbank ltd,North,125.31,SLA-Based,Churned
+MediCore Systems,East,108.71,Fixed Price,CHURNED
+GreenEnergy,East,30.74,T&M,Churned
+TravelNest,Central,291.38,T&M,renewed
+MediCore Systems ,North,490.38,Retainer,CHURNED
+insureNow,West,206.62,Time & Material,CHURNED
+RetailNest,Central,481.78,Fixed Price,Pending
+smartgov,East,255.61,SLA-Based,Pending
+MediaStream,West,193.66,Retainer,Pending 
+TravelNest,West,83.98,SLA-Based,renewed
+MediCore Systems,South,352.35,T&M,Pending 
+AgroTech,North,52.25,Fixed Price,Renewed
+LOGITRACK,South,452.58,SLA-Based,Pending 
+GlobalBank Ltd,West,73.81,Time & Material,Pending
+TravelNest,North,409.6,fixed price,Renewed
+AutoDrive Co ,East,430.77,SLA-Based,renewed
+LOGITRACK,Central,495.33,Retainer ,CHURNED
+MediCore Systems,Central,324.42,Time & Material,Renewed
+GlobalBank Ltd,South,485.08,Time & Material,Renewed
+MediaStream,East,254.74,fixed price,Renewed
+LOGITRACK,South,198.48,Time & Material,Churned
+GlobalBank Ltd,Central,302.57,T&M,Renewed
+insureNow,West,484.41,Time & Material,renewed
+PayQuick,South,419.59,Fixed Price,Renewed
+LogiTrack,South,155.36,T&M,renewed
+AutoDrive Co,Central,367.77,Retainer ,Pending 
+MediCore Systems,Central,91.77,fixed price,Pending
+MediCore Systems,East,30.45,SLA-Based,Pending
+EduSpark Inc,North,361.82,T&M,Pending
+insureNow,North,80.22,SLA-Based,CHURNED
+AutoDrive Co ,East,458.39,fixed price,Pending 
+retailnest,North,375.46,Retainer ,Churned
+BuildRight,East,297.97,Fixed Price,CHURNED
+RetailNest,West,293.91,Fixed Price,Churned
+MediCore Systems,West,138.92,fixed price,Renewed
+globalbank ltd,South,392.5,Retainer ,Churned
+TravelNest,East,231.61,SLA-Based,Churned
+TravelNest,North,121.39,Retainer ,CHURNED
+MediCore Systems,South,173.49,T&M,Pending
+EduSpark Inc,North,252.9,Fixed Price,renewed
+RetailNest,North,169.98,Retainer ,CHURNED
+BuildRight,East,199.98,SLA-Based,Renewed
+retailnest,Central,299.82,Retainer ,Pending
+PayQuick,East,482.19,Fixed Price,Pending
+GlobalBank Ltd,East,296.02,T&M,Renewed
+TravelNest,Central,307.77,fixed price,Pending
+GlobalBank Ltd,Central,489.41,Retainer,Renewed
+AutoDrive Co,North,362.73,fixed price,Churned
+BuildRight,East,188.23,SLA-Based,Pending 
+PayQuick,North,,SLA-Based,renewed
+BuildRight,East,249.73,Retainer,CHURNED
+insureNow,East,444.1,SLA-Based,Pending 
+globalbank ltd,South,435.06,Retainer ,Pending
+EduSpark Inc,West,64.08,Time & Material,CHURNED
+BuildRight,West,92.33,T&M,Churned
+SmartGov,South,319.34,Retainer,Churned
+GreenEnergy,North,68.83,Retainer,Renewed
+MediCore Systems ,East,339.8,Retainer ,Pending
+MediCore Systems ,Central,473.19,Retainer ,CHURNED
+AutoDrive Co ,South,72.7,Retainer,Pending 
+PayQuick,South,159.33,Fixed Price,Churned
+insureNow,North,400.11,SLA-Based,renewed
+HealthFirst,North,168.99,fixed price,Pending
+EduSpark Inc,North,292.92,Retainer ,Pending
+retailnest,South,226.97,Retainer,Pending
+MediaStream,East,463.78,Fixed Price,CHURNED
+insureNow,South,96.42,SLA-Based,Pending
+TravelNest,South,65.57,Fixed Price,CHURNED
+MediCore Systems ,West,221.73,Time & Material,Pending
+EduSpark Inc,North,151.09,SLA-Based,renewed
+BuildRight,North,409.58,SLA-Based,Pending 
+HealthFirst,Central,241.34,Retainer,Pending 
+AutoDrive Co ,North,50.45,Retainer,Churned
+RetailNest,West,121.03,Retainer,Renewed
+globalbank ltd,North,444.11,Retainer ,Pending
+MediaStream,Central,245.91,Retainer ,Pending
+AgroTech,South,23.68,fixed price,Renewed
+smartgov,North,385.15,fixed price,Renewed
+SmartGov,East,152.56,Retainer ,Pending 
+insureNow,East,441.81,Fixed Price,Renewed
+InsureNow,East,309.32,Retainer ,Churned
+AutoDrive Co,North,490.76,T&M,renewed
+InsureNow,West,393.45,fixed price,Renewed
+TravelNest,North,67.41,fixed price,Renewed
+HealthFirst,Central,38.73,SLA-Based,Pending 
+globalbank ltd,East,226.78,fixed price,renewed
+BuildRight,West,493.46,Fixed Price,Pending
+InsureNow,Central,253.49,fixed price,Pending
+EduSpark Inc,East,120.79,Retainer,Churned
+EduSpark Inc,North,142.39,fixed price,Renewed
+AutoDrive Co ,East,45.6,T&M,renewed
+InsureNow,South,466.29,Retainer,renewed
+BuildRight,East,326.91,T&M,renewed
+MediaStream,Central,399.41,fixed price,Churned
+HealthFirst,West,318.45,Fixed Price,Churned
+InsureNow,East,266.62,T&M,renewed
+AutoDrive Co,West,124.94,SLA-Based,Pending
+insureNow,West,13.41,Retainer,Churned
+SmartGov,North,260.68,T&M,CHURNED
+LOGITRACK,Central,401.78,Time & Material,CHURNED
+SmartGov,West,237.44,T&M,Renewed
+MediaStream,North,122.67,Retainer,renewed
+EduSpark Inc,North,111.48,Retainer,Pending
+MediaStream,South,44.78,Time & Material,Pending 
+MediCore Systems,South,332.94,Retainer ,renewed
+MediCore Systems,North,71.4,Time & Material,renewed
+smartgov,East,310.69,Retainer ,Pending
+MediCore Systems,South,32.35,T&M,Pending 
+LOGITRACK,South,,SLA-Based,CHURNED
+AutoDrive Co ,East,135.53,Retainer,Renewed
+GreenEnergy,West,213.99,Retainer,Renewed
+SmartGov,Central,62.6,T&M,Renewed
+LOGITRACK,North,464.47,Fixed Price,Pending 
+TravelNest,West,244.88,T&M,Pending 
+EduSpark Inc,West,403.55,SLA-Based,Pending 
+RetailNest,Central,39.75,SLA-Based,Pending
+AutoDrive Co,North,224.19,Retainer ,Churned
+LOGITRACK,Central,148.38,T&M,Renewed
+smartgov,East,346.65,SLA-Based,Pending
+TravelNest,East,496.46,Time & Material,Pending 
+AgroTech,South,12.5,Retainer,Pending
+HealthFirst,Central,416.31,SLA-Based,Pending 
+MediaStream,South,353.21,SLA-Based,renewed
+smartgov,Central,429.78,Retainer,CHURNED
+insureNow,Central,263.77,T&M,Churned
+MediCore Systems ,West,325.41,fixed price,Renewed
+MediCore Systems,West,342.43,T&M,Pending 
+GlobalBank Ltd,North,382.05,SLA-Based,Pending 
+HealthFirst,North,455.4,Time & Material,renewed
+globalbank ltd,Central,43.58,T&M,renewed
+insureNow,East,94.54,Retainer ,Churned
+insureNow,West,86.27,SLA-Based,Churned
+EduSpark Inc,North,233.36,SLA-Based,renewed
+PayQuick,North,360.5,Fixed Price,renewed
+AutoDrive Co,West,293.01,Time & Material,CHURNED
+EduSpark Inc,West,419.83,T&M,Pending
+SmartGov,Central,223.41,T&M,CHURNED
+smartgov,North,207.48,Fixed Price,renewed
+RetailNest,Central,378.25,Time & Material,CHURNED
+MediaStream,West,309.79,SLA-Based,CHURNED
+RetailNest,South,420.31,Time & Material,CHURNED
+EduSpark Inc,South,199.94,Retainer ,CHURNED
+EduSpark Inc,East,379.1,Retainer ,Renewed
+MediCore Systems,West,359.63,T&M,Pending
+RetailNest,West,,Retainer ,CHURNED
+AgroTech,Central,488.96,Retainer,CHURNED
+SmartGov,East,169.41,T&M,renewed
+MediCore Systems ,South,307.58,fixed price,Pending 
+MediCore Systems ,North,199.61,T&M,Renewed
+LogiTrack,North,131.22,Fixed Price,Renewed
+LogiTrack,East,361.6,fixed price,renewed
+EduSpark Inc,South,,fixed price,Pending
+LOGITRACK,East,191.76,Time & Material,Churned
+LogiTrack,Central,290.05,Fixed Price,CHURNED
+HealthFirst,West,204.84,Retainer,Pending
+LOGITRACK,North,338.78,Fixed Price,CHURNED
+HealthFirst,North,33.21,T&M,Pending 
+MediaStream,North,52.41,Fixed Price,Pending 
+LogiTrack,North,11.36,Retainer ,Churned
+smartgov,South,60.82,T&M,Churned
+GlobalBank Ltd,West,346.19,Time & Material,Churned
+MediCore Systems ,East,489.49,Fixed Price,CHURNED
+BuildRight,North,417.04,T&M,renewed
+InsureNow,South,213.18,fixed price,Pending 
+MediaStream,North,342.48,SLA-Based,Pending
+smartgov,West,400.35,Fixed Price,Pending 
+AutoDrive Co,Central,406.69,Fixed Price,CHURNED
+retailnest,Central,251.88,Retainer,Churned
+retailnest,Central,455.59,Time & Material,Pending
+BuildRight,Central,70.47,Retainer,Renewed
+AgroTech,West,297.04,Time & Material,Renewed
+retailnest,Central,411.43,T&M,Renewed
+SmartGov,North,,SLA-Based,Churned
+globalbank ltd,North,180.31,SLA-Based,CHURNED
+RetailNest,Central,362.25,SLA-Based,Pending
+SmartGov,Central,20.54,Fixed Price,Renewed
+SmartGov,Central,413.4,Fixed Price,renewed
+MediCore Systems,West,193.56,Retainer ,CHURNED
+AgroTech,South,67.06,Time & Material,renewed
+MediCore Systems ,South,,Fixed Price,Renewed
+PayQuick,North,443.34,Retainer,renewed
+InsureNow,Central,201.17,Fixed Price,Pending 
+RetailNest,South,399.67,Fixed Price,renewed
+globalbank ltd,East,181.8,Retainer,Pending
+SmartGov,West,109.82,Time & Material,CHURNED
+BuildRight,West,369.68,Fixed Price,Renewed
+smartgov,North,288.37,fixed price,Churned
+SmartGov,Central,25.06,fixed price,Renewed
+globalbank ltd,East,51.86,fixed price,Churned
+smartgov,West,352.79,SLA-Based,renewed
+retailnest,North,53.16,Fixed Price,Pending 
+insureNow,South,77.55,SLA-Based,Churned
+AgroTech,Central,34.31,Fixed Price,Churned
+BuildRight,East,214.84,Fixed Price,renewed
+retailnest,West,434.89,Retainer,Churned
+LogiTrack,South,,SLA-Based,renewed
+AutoDrive Co ,East,392.86,T&M,Pending
+HealthFirst,South,329.64,fixed price,CHURNED
+AutoDrive Co,West,432.36,fixed price,Renewed
+LOGITRACK,South,61.03,Fixed Price,renewed
+smartgov,South,462.74,fixed price,CHURNED
+SmartGov,North,469.5,SLA-Based,Pending 
+RetailNest,East,383.3,fixed price,renewed
+MediCore Systems ,North,378.02,fixed price,Pending 
+TravelNest,South,103.82,Fixed Price,Churned
+EduSpark Inc,North,286.06,fixed price,renewed
+MediCore Systems ,East,,Fixed Price,Pending 
+LOGITRACK,North,355.96,Retainer ,renewed
+RetailNest,North,354.8,T&M,Churned
+EduSpark Inc,West,250.69,Retainer ,Churned
+TravelNest,North,308.55,Retainer ,CHURNED
+GreenEnergy,West,189.62,Time & Material,Churned
+AutoDrive Co ,Central,445.63,fixed price,Churned
+SmartGov,East,14.81,Retainer ,Pending 
+smartgov,South,336.66,Retainer ,Pending 
+SmartGov,Central,156.93,Time & Material,Pending
+smartgov,Central,291.89,fixed price,CHURNED
+RetailNest,West,309.37,Time & Material,Pending 
+RetailNest,Central,287.38,Retainer ,renewed
+PayQuick,North,138.49,Retainer ,renewed
+MediaStream,Central,485.12,Time & Material,CHURNED
+GlobalBank Ltd,Central,423.27,Fixed Price,renewed
+retailnest,South,106.41,Retainer,Renewed
+retailnest,North,142.14,Retainer,renewed
+insureNow,South,201.21,Time & Material,Renewed
+PayQuick,East,309.87,Retainer,Renewed
+LOGITRACK,South,410.44,Retainer,Renewed
+InsureNow,North,285.19,Time & Material,CHURNED
+BuildRight,North,26.03,T&M,Pending 
+InsureNow,East,427.54,fixed price,Renewed
+retailnest,West,203.4,Fixed Price,Pending 
+GlobalBank Ltd,North,298.41,Time & Material,Churned
+PayQuick,South,260.83,fixed price,CHURNED
+globalbank ltd,South,252.33,Fixed Price,Renewed
+PayQuick,East,106.38,fixed price,Pending 
+HealthFirst,East,229.06,fixed price,Churned
+InsureNow,West,399.03,T&M,CHURNED
+retailnest,North,410.23,fixed price,renewed
+PayQuick,North,258.27,Fixed Price,CHURNED
+GlobalBank Ltd,North,62.2,T&M,Churned
+SmartGov,North,128.9,Retainer ,Pending
+HealthFirst,West,162.41,T&M,renewed
+MediaStream,West,65.68,SLA-Based,Pending
+AgroTech,Central,347.22,Fixed Price,CHURNED
+MediCore Systems,East,88.46,Retainer,Renewed
+PayQuick,Central,135.12,SLA-Based,Renewed
+EduSpark Inc,Central,498.77,Retainer,Churned
+RetailNest,East,27.92,Fixed Price,Renewed
+GreenEnergy,South,404.04,Time & Material,CHURNED
+LOGITRACK,West,425.36,fixed price,Churned
+MediCore Systems ,West,473.82,fixed price,Churned
+smartgov,Central,487.3,Time & Material,Churned
+GreenEnergy,East,493.41,T&M,CHURNED
+MediaStream,South,458.19,Retainer ,Churned
+BuildRight,West,126.16,Retainer,CHURNED
+retailnest,North,116.22,Retainer,Pending
+AutoDrive Co,East,493.04,SLA-Based,Churned
+BuildRight,South,118.41,Retainer ,Pending 
+LogiTrack,North,28.73,Time & Material,Pending 
+RetailNest,East,312.8,Retainer ,Pending 
+RetailNest,North,324.77,SLA-Based,Pending 
+SmartGov,North,234.17,Retainer ,CHURNED
+MediCore Systems ,Central,194.29,Fixed Price,Pending 
+smartgov,South,360.49,Time & Material,CHURNED
+GlobalBank Ltd,North,471.26,Fixed Price,Pending 
+RetailNest,West,496.78,fixed price,Renewed
+InsureNow,South,183.97,SLA-Based,CHURNED
+EduSpark Inc,South,225.12,fixed price,renewed
+TravelNest,North,260.42,Retainer,Pending 
+smartgov,North,121.25,Retainer,CHURNED
+LogiTrack,West,67.76,Time & Material,Renewed
+AgroTech,East,187.86,Time & Material,renewed
+AutoDrive Co,North,342.84,Time & Material,Pending 
+PayQuick,West,394.7,SLA-Based,Churned
+HealthFirst,West,339.62,Retainer ,renewed
+AgroTech,North,95.62,SLA-Based,renewed
+EduSpark Inc,South,260.04,Fixed Price,Renewed
+AgroTech,South,363.31,Retainer ,Renewed
+MediCore Systems,Central,368.67,Fixed Price,renewed
+LOGITRACK,South,59.1,Time & Material,Pending
+AutoDrive Co ,North,21.88,fixed price,Churned
+PayQuick,Central,314.32,Retainer ,Churned
+GreenEnergy,West,342.71,Retainer ,Renewed
+smartgov,North,365.22,Retainer,Pending
+GreenEnergy,West,342.63,fixed price,Renewed
+MediCore Systems,South,273.22,Fixed Price,Renewed
+EduSpark Inc,West,450.51,Retainer ,CHURNED
+retailnest,East,83.29,fixed price,Pending 
+SmartGov,North,472.81,fixed price,renewed
+LogiTrack,South,262.89,SLA-Based,Renewed
+smartgov,West,20.89,fixed price,Pending
+GlobalBank Ltd,North,238.51,Retainer,CHURNED
+MediCore Systems,Central,19.61,fixed price,CHURNED
+TravelNest,North,270.79,Retainer ,Pending 
+MediCore Systems,East,38.28,SLA-Based,CHURNED
+LOGITRACK,West,284.35,Time & Material,Churned
+TravelNest,East,167.75,SLA-Based,Churned
+LOGITRACK,West,100.63,fixed price,Renewed
+PayQuick,North,426.02,fixed price,Pending
+MediCore Systems ,East,,Retainer ,Pending 
+EduSpark Inc,West,118.44,T&M,CHURNED
+BuildRight,West,92.43,T&M,CHURNED
+EduSpark Inc,East,181.99,SLA-Based,Pending 
+GreenEnergy,East,347.39,Retainer ,Churned
+EduSpark Inc,North,98.95,SLA-Based,CHURNED
+SmartGov,West,100.27,Retainer,Churned
+smartgov,West,121.72,SLA-Based,Pending
+MediCore Systems ,West,368.48,Time & Material,renewed
+retailnest,South,154.79,SLA-Based,CHURNED
+RetailNest,West,291.01,Retainer ,Pending 
+MediaStream,West,334.23,fixed price,Pending 
+InsureNow,North,170.43,Fixed Price,renewed
+GreenEnergy,North,263.76,T&M,Churned
+LogiTrack,West,231.98,Retainer,Renewed
+retailnest,South,340.84,fixed price,Pending
+TravelNest,Central,216.59,Retainer ,renewed
+GlobalBank Ltd,North,295.23,Retainer,Churned
+SmartGov,Central,317.81,fixed price,Churned
+PayQuick,Central,261.93,Fixed Price,CHURNED
+AutoDrive Co ,East,155.9,Time & Material,CHURNED
+MediCore Systems ,South,34.8,Time & Material,Churned
+LogiTrack,West,89.85,T&M,renewed
+MediaStream,West,235.15,T&M,Pending 
+MediCore Systems ,Central,36.78,T&M,Renewed
+LogiTrack,East,155.59,T&M,Pending
+InsureNow,South,473.7,Fixed Price,Pending 
+EduSpark Inc,Central,416.13,T&M,Churned
+HealthFirst,Central,95.93,T&M,Renewed
+EduSpark Inc,Central,73.19,T&M,renewed
+GlobalBank Ltd,Central,457.65,SLA-Based,Pending 
+AutoDrive Co,South,398.34,T&M,Pending
+MediCore Systems,West,399.47,fixed price,CHURNED
+BuildRight,South,274.9,Fixed Price,CHURNED
+GreenEnergy,South,256.42,SLA-Based,Renewed
+PayQuick,West,431.47,T&M,Renewed
+MediCore Systems ,East,69.3,SLA-Based,renewed
+TravelNest,East,193.6,Retainer,renewed
+smartgov,South,45.52,SLA-Based,Churned
+HealthFirst,West,318.63,T&M,renewed
+MediCore Systems ,West,201.88,Fixed Price,Pending
+AutoDrive Co,South,246.2,fixed price,Renewed
+MediCore Systems,East,400.91,Time & Material,Pending 
+retailnest,West,154.9,Retainer,Churned
+SmartGov,North,163.13,Fixed Price,Churned
+AutoDrive Co ,West,173.1,Retainer,Pending 
+retailnest,North,214.43,Retainer,Pending 
+MediCore Systems,Central,320.68,Retainer,renewed
+retailnest,East,230.5,Retainer,Churned
+BuildRight,West,285.09,Fixed Price,Churned
+RetailNest,East,242.89,SLA-Based,Churned
+PayQuick,North,352.11,T&M,Pending
+BuildRight,South,206.74,SLA-Based,CHURNED
+EduSpark Inc,Central,240.12,Time & Material,Renewed
+RetailNest,East,459.07,Retainer,Renewed
+TravelNest,Central,406.37,Retainer ,CHURNED
+HealthFirst,East,360.47,Retainer,Pending 
+EduSpark Inc,North,119.66,Fixed Price,Churned
+PayQuick,South,353.24,SLA-Based,renewed
+MediCore Systems ,East,52.81,Retainer,Pending 
+MediaStream,East,170.03,T&M,CHURNED
+AutoDrive Co ,West,,T&M,Renewed
+RetailNest,South,94.18,Time & Material,Pending 
+AgroTech,South,422.51,SLA-Based,CHURNED
+retailnest,East,60.33,SLA-Based,Churned
+GlobalBank Ltd,East,93.89,fixed price,Churned
+MediaStream,South,181.99,SLA-Based,renewed
+AgroTech,Central,476.4,fixed price,Churned
+TravelNest,East,120.95,Retainer ,Churned
+EduSpark Inc,East,38.04,Retainer,Pending
+smartgov,West,477.1,Time & Material,CHURNED
+MediCore Systems,East,354.87,Time & Material,CHURNED
+smartgov,South,50.99,Retainer,CHURNED
+globalbank ltd,East,410.47,T&M,CHURNED
+MediaStream,West,15.37,fixed price,Churned
+LOGITRACK,West,364.92,T&M,Pending 
+TravelNest,West,85.08,Retainer ,Churned
+EduSpark Inc,North,492.68,Fixed Price,renewed
+BuildRight,West,348.68,fixed price,Renewed
+MediCore Systems,Central,443.54,Retainer ,Renewed
+insureNow,East,131.62,Retainer ,Renewed
+smartgov,Central,151.27,SLA-Based,Renewed
+MediCore Systems ,South,261.81,Fixed Price,CHURNED
+LOGITRACK,South,27.26,Retainer ,Pending
+LOGITRACK,South,264.77,Fixed Price,Renewed
+InsureNow,West,272.22,Retainer ,CHURNED
+PayQuick,West,435.08,SLA-Based,Churned
+HealthFirst,East,407.6,Retainer ,renewed
+RetailNest,West,235.69,Time & Material,CHURNED
+insureNow,North,277.66,Retainer ,Pending
+LOGITRACK,North,305.35,Retainer ,Churned
+AutoDrive Co ,Central,355.28,Retainer,Renewed
+LogiTrack,East,64.88,Retainer,Pending
+BuildRight,East,57.39,Time & Material,Churned
+GlobalBank Ltd,North,37.71,T&M,Renewed
+GreenEnergy,Central,75.72,Retainer ,Churned
+EduSpark Inc,Central,422.99,Retainer ,Churned
+LogiTrack,North,392.89,Retainer,CHURNED
+GreenEnergy,North,138.32,Time & Material,Pending 
+smartgov,South,209.65,Time & Material,CHURNED
+MediCore Systems ,North,153.41,T&M,Churned
+GreenEnergy,South,201.56,Fixed Price,Pending 
+InsureNow,East,477.79,Retainer ,Renewed
+AutoDrive Co,East,201.69,Retainer ,CHURNED
+BuildRight,East,392.06,fixed price,Renewed
+SmartGov,North,324.97,Retainer ,renewed
+EduSpark Inc,East,256.93,fixed price,CHURNED
+AutoDrive Co,North,129.14,Retainer ,Renewed
+SmartGov,South,213.39,Retainer,CHURNED
+BuildRight,North,436.69,Retainer,Pending
+AutoDrive Co ,East,452.06,Retainer ,Pending
+retailnest,East,17.91,SLA-Based,renewed
+HealthFirst,South,425.07,Time & Material,Churned
+RetailNest,South,265.8,fixed price,renewed
+GreenEnergy,Central,438.78,Fixed Price,Churned
+SmartGov,Central,446.11,T&M,Pending
+retailnest,North,295.63,SLA-Based,CHURNED
+TravelNest,South,48,Retainer,CHURNED
+AutoDrive Co ,West,242.83,T&M,Pending 
+HealthFirst,East,36.73,T&M,Pending 
+SmartGov,West,404.54,SLA-Based,Pending 
+globalbank ltd,Central,137.07,Retainer,renewed
+insureNow,Central,371.17,fixed price,Churned
+AutoDrive Co ,West,308.97,fixed price,Churned
+HealthFirst,Central,55.62,fixed price,renewed
+retailnest,West,49.26,T&M,Pending
+AgroTech,South,211.3,Retainer ,CHURNED
+insureNow,North,29.63,Time & Material,Churned
+AutoDrive Co ,South,386.89,Retainer ,renewed
+RetailNest,North,437.46,T&M,Renewed
+InsureNow,Central,184.8,T&M,Pending
+GreenEnergy,West,191.8,Retainer ,CHURNED
+BuildRight,North,333.79,fixed price,Renewed
+BuildRight,Central,359.55,SLA-Based,Churned
+HealthFirst,East,101.35,Retainer,Pending
+GreenEnergy,Central,488.57,T&M,Pending 
+globalbank ltd,South,187.44,Retainer ,Renewed
+MediCore Systems ,East,222.44,fixed price,renewed
+InsureNow,South,386.6,T&M,Pending
+insureNow,South,144.82,fixed price,Pending
+AgroTech,West,354.41,fixed price,renewed
+EduSpark Inc,South,144.03,fixed price,Renewed
+InsureNow,South,488.71,fixed price,Pending 
+LogiTrack,Central,119.08,Retainer ,Churned
+HealthFirst,South,94.14,Retainer,renewed
+EduSpark Inc,West,458.01,Time & Material,CHURNED
+AgroTech,East,490.73,Time & Material,Renewed
+MediaStream,West,122.35,Retainer,renewed
+insureNow,North,332.23,Retainer,CHURNED
+EduSpark Inc,North,468.62,Fixed Price,Churned
+AutoDrive Co,West,57.08,Retainer ,Churned
+LOGITRACK,South,347.97,Time & Material,CHURNED
+MediaStream,Central,230.25,SLA-Based,CHURNED
+BuildRight,Central,74.96,fixed price,Pending
+GlobalBank Ltd,South,498.88,Retainer,Pending 
+PayQuick,South,126.19,Retainer ,Churned
+smartgov,East,409.65,Fixed Price,Renewed
+EduSpark Inc,East,399.27,Time & Material,Pending 
+AutoDrive Co ,East,415.45,Fixed Price,Churned
+RetailNest,South,258.94,Retainer,renewed
+smartgov,West,245.25,Fixed Price,Churned
+GreenEnergy,West,308.13,Fixed Price,renewed
+BuildRight,North,89.57,SLA-Based,CHURNED
+BuildRight,East,408.86,Time & Material,renewed
+AutoDrive Co,North,295.88,Time & Material,CHURNED
+BuildRight,Central,129.98,Fixed Price,Pending 
+AutoDrive Co ,East,454.41,fixed price,Churned
+retailnest,Central,242.73,Retainer,renewed
+LogiTrack,Central,384.23,Retainer ,CHURNED
+retailnest,South,331.37,Fixed Price,Renewed
+HealthFirst,North,454.71,Fixed Price,Pending 
+MediCore Systems,East,371.51,fixed price,Churned
+LogiTrack,Central,130.24,SLA-Based,Churned
+globalbank ltd,West,381.02,Retainer,Pending
+LOGITRACK,North,301.21,SLA-Based,renewed
+SmartGov,North,345.66,SLA-Based,CHURNED
+smartgov,East,28.35,Retainer,renewed
+retailnest,West,204.33,fixed price,Churned
+HealthFirst,North,408.81,SLA-Based,Pending
+GlobalBank Ltd,East,368.06,Time & Material,renewed
+MediCore Systems ,Central,14.04,SLA-Based,CHURNED
+retailnest,West,268.02,Retainer,CHURNED
+SmartGov,North,255.65,T&M,Renewed
+InsureNow,East,478.15,Time & Material,Pending
+GlobalBank Ltd,West,270.53,fixed price,Pending 
+RetailNest,Central,180.36,Time & Material,Churned
+TravelNest,South,31.9,SLA-Based,Pending
+MediCore Systems,West,283.43,SLA-Based,CHURNED
+MediCore Systems ,Central,50.46,Retainer ,Churned
+SmartGov,South,34.21,T&M,renewed
+AutoDrive Co ,North,451.34,SLA-Based,Renewed
+insureNow,North,169.22,T&M,CHURNED
+RetailNest,East,84.31,T&M,Pending
+SmartGov,North,64.75,Time & Material,Churned
+BuildRight,West,304.04,SLA-Based,Renewed
+HealthFirst,West,69.4,Time & Material,Pending
+GlobalBank Ltd,South,321.38,Retainer,Renewed
+BuildRight,Central,383.61,T&M,renewed
+LOGITRACK,North,322.38,Fixed Price,renewed
+SmartGov,East,172.36,Retainer,renewed
+MediCore Systems,West,325.51,Retainer,renewed
+MediaStream,North,113.06,SLA-Based,Pending
+EduSpark Inc,South,60.1,Fixed Price,renewed
+MediCore Systems ,Central,420.8,Retainer,Churned
+SmartGov,South,43.04,Retainer,Pending
+GlobalBank Ltd,South,28.97,SLA-Based,Churned
+EduSpark Inc,South,107.97,Retainer,CHURNED
+MediCore Systems ,West,334.67,Retainer ,Renewed
+AutoDrive Co ,North,175.5,Retainer ,renewed
+SmartGov,East,104.94,SLA-Based,Churned
+InsureNow,North,151.58,Retainer,renewed
+MediCore Systems,North,119.18,T&M,CHURNED
+AutoDrive Co,South,154.52,T&M,Renewed
+BuildRight,West,272.65,T&M,Churned
+EduSpark Inc,South,252.37,Fixed Price,renewed
+RetailNest,North,289.13,T&M,Renewed
+SmartGov,North,478.85,Time & Material,renewed
+InsureNow,North,44.52,fixed price,Churned
+insureNow,West,394.96,Fixed Price,Churned
+GlobalBank Ltd,North,333.98,Time & Material,renewed
+TravelNest,Central,431.36,fixed price,Renewed
+retailnest,Central,326.41,Retainer ,CHURNED
+globalbank ltd,South,76.8,Time & Material,Churned
+insureNow,West,327.15,Fixed Price,Churned
+RetailNest,West,41.94,fixed price,Renewed
+smartgov,East,78.62,fixed price,Churned
+RetailNest,South,480.7,Fixed Price,CHURNED
+globalbank ltd,East,380.43,Retainer ,Pending 
+GlobalBank Ltd,South,192.27,Time & Material,CHURNED
+MediCore Systems ,West,359.47,Fixed Price,Pending
+AutoDrive Co ,West,320.69,Retainer ,Pending
+insureNow,South,119.13,SLA-Based,CHURNED
+globalbank ltd,South,250.77,SLA-Based,Churned
+AutoDrive Co ,East,478.51,Time & Material,Pending 
+globalbank ltd,West,134.87,Retainer,Churned
+LogiTrack,Central,391.93,Retainer,Renewed
+insureNow,North,261.42,Retainer ,Pending 
+globalbank ltd,Central,272.28,fixed price,Pending 
+EduSpark Inc,South,161.6,Fixed Price,Pending 
+EduSpark Inc,West,223.82,Retainer,renewed
+MediCore Systems ,West,,Retainer,Pending
+insureNow,Central,96.53,SLA-Based,Pending
+globalbank ltd,Central,304.67,T&M,Pending 
+globalbank ltd,North,312.91,T&M,renewed
+GreenEnergy,Central,457.86,T&M,Pending
+AutoDrive Co ,South,448.58,Time & Material,CHURNED
+GlobalBank Ltd,West,214.21,Fixed Price,Renewed
+EduSpark Inc,Central,142.31,Retainer ,Pending 
+AutoDrive Co,North,406.94,Fixed Price,Churned
+AutoDrive Co,West,114.57,T&M,Renewed
+SmartGov,South,398.61,Retainer,Pending 
+insureNow,South,162.54,Fixed Price,CHURNED
+InsureNow,Central,388.18,Fixed Price,Churned
+GlobalBank Ltd,North,218.78,Retainer ,Pending
+LogiTrack,West,130.82,Retainer,CHURNED
+BuildRight,Central,363.23,Retainer,Pending
+PayQuick,West,425.45,Time & Material,CHURNED
+GreenEnergy,East,104.32,Retainer,Pending
+smartgov,East,253.12,T&M,Renewed
+TravelNest,South,323.56,Fixed Price,Renewed
+insureNow,East,271.08,fixed price,Renewed
+AutoDrive Co,East,229.54,Fixed Price,Pending
+retailnest,West,471.11,T&M,CHURNED
+insureNow,South,60.12,T&M,Pending
+EduSpark Inc,Central,178.56,Fixed Price,CHURNED
+MediCore Systems,North,301.5,Retainer ,renewed
+AgroTech,South,,Time & Material,CHURNED
+GlobalBank Ltd,East,135.72,SLA-Based,CHURNED
+retailnest,Central,327.21,T&M,Renewed
+GreenEnergy,West,244.52,Retainer,Churned
+AgroTech,North,333.57,T&M,Churned
+retailnest,East,452.19,fixed price,CHURNED
+EduSpark Inc,West,121.49,Fixed Price,Pending
+LOGITRACK,West,340.8,SLA-Based,Pending
+AgroTech,East,109.25,Fixed Price,Pending 
+GreenEnergy,South,468.06,Retainer,CHURNED
+BuildRight,South,397.96,SLA-Based,Pending
+LOGITRACK,West,88.27,T&M,Renewed
+BuildRight,South,191.33,Time & Material,renewed
+globalbank ltd,Central,297.17,Retainer ,renewed
+EduSpark Inc,South,203.98,Time & Material,CHURNED
+TravelNest,South,195.01,fixed price,Churned
+globalbank ltd,East,215.93,T&M,CHURNED
+retailnest,Central,322.74,Fixed Price,Churned
+PayQuick,East,384.03,Retainer,Pending 
+HealthFirst,South,56.95,Time & Material,Pending 
+InsureNow,South,429.34,fixed price,renewed
+HealthFirst,East,231.56,T&M,Pending 
+SmartGov,North,473.79,Fixed Price,CHURNED
+AutoDrive Co,Central,367.28,Time & Material,Churned
+RetailNest,East,102.38,T&M,Churned
+TravelNest,East,273.6,Retainer ,Pending 
+AutoDrive Co ,South,188.73,fixed price,CHURNED
+GreenEnergy,West,323.85,Time & Material,Pending 
+MediCore Systems ,Central,269.02,Time & Material,Pending
+EduSpark Inc,East,254.25,SLA-Based,renewed
+insureNow,West,414.2,SLA-Based,Pending
+TravelNest,East,200.28,fixed price,Pending 
+HealthFirst,West,370.14,SLA-Based,Churned
+insureNow,North,269.72,fixed price,Pending
+LogiTrack,Central,153.08,T&M,Pending
+InsureNow,East,294.3,Fixed Price,renewed
+LogiTrack,Central,250.56,T&M,Pending 
+MediaStream,South,498.3,Retainer,Pending 
+insureNow,East,176.01,Retainer ,Pending
+RetailNest,Central,300.95,Fixed Price,CHURNED
+EduSpark Inc,East,114.91,Retainer,renewed
+PayQuick,West,287.48,Time & Material,Churned
+MediaStream,North,374.64,Retainer ,Renewed
+AutoDrive Co ,East,94.91,Retainer,CHURNED
+AutoDrive Co ,Central,243.63,Retainer,CHURNED
+AutoDrive Co,South,185.72,T&M,Pending 
+PayQuick,Central,13.77,Fixed Price,Pending 
+PayQuick,East,127.11,T&M,Pending
+MediCore Systems,South,218.1,Time & Material,Renewed
+globalbank ltd,East,326.33,Fixed Price,Pending 
+EduSpark Inc,South,245.6,Fixed Price,Renewed
+HealthFirst,South,56.82,fixed price,CHURNED
+insureNow,Central,221.34,fixed price,Churned
+retailnest,North,114.17,fixed price,renewed
+AutoDrive Co,North,373.89,Retainer ,Churned
+AutoDrive Co,South,,Retainer,Churned
+globalbank ltd,North,426.14,Fixed Price,Churned
+LogiTrack,East,148.02,Retainer ,Pending 
+smartgov,North,479.26,SLA-Based,renewed
+GreenEnergy,West,121.37,T&M,Churned
+TravelNest,Central,460.54,Time & Material,CHURNED
+smartgov,East,114.83,T&M,Pending
+GlobalBank Ltd,East,120.64,T&M,Churned
+EduSpark Inc,North,269.32,T&M,renewed
+RetailNest,East,403.3,Retainer,CHURNED
+EduSpark Inc,West,367.38,Retainer,CHURNED
+HealthFirst,South,186.06,Retainer,Churned
+MediCore Systems,North,15.57,Retainer,Renewed
+AgroTech,West,352.53,fixed price,Churned
+AutoDrive Co,South,240.91,Time & Material,Pending 
+retailnest,West,127.42,SLA-Based,Pending
+AgroTech,East,190.35,SLA-Based,CHURNED
+EduSpark Inc,Central,99.3,fixed price,renewed
+PayQuick,East,259.09,SLA-Based,Pending
+smartgov,West,386.13,T&M,Churned
+AutoDrive Co,West,178.04,SLA-Based,Renewed
+GreenEnergy,Central,342.9,T&M,Churned
+AgroTech,Central,301.65,Retainer,renewed
+LOGITRACK,North,123.15,fixed price,renewed
+TravelNest,South,,fixed price,Pending
+MediaStream,Central,114.21,fixed price,Renewed
+EduSpark Inc,North,447.37,Time & Material,Pending 
+MediCore Systems ,West,171.6,Time & Material,Pending 
+MediCore Systems ,East,130.35,Fixed Price,Renewed
+AutoDrive Co ,South,118.5,Retainer,Renewed
+LogiTrack,West,300.69,Fixed Price,Churned
+EduSpark Inc,South,181.89,SLA-Based,Pending 
+PayQuick,North,198.89,T&M,Renewed
+GlobalBank Ltd,South,229.7,Retainer,Renewed
+MediCore Systems,South,68.23,Retainer ,CHURNED
+MediCore Systems,South,158.46,Retainer,Renewed
+PayQuick,West,405.81,fixed price,Churned
+HealthFirst,South,42.92,Fixed Price,CHURNED
+insureNow,West,331.29,Retainer ,Churned
+HealthFirst,East,101.58,Retainer ,Churned
+LogiTrack,West,79.23,fixed price,Renewed
+BuildRight,East,23.98,Fixed Price,Churned
+RetailNest,East,429.56,Time & Material,Pending 
+EduSpark Inc,South,258.85,Time & Material,Churned
+HealthFirst,West,126.89,Time & Material,Renewed
+AutoDrive Co ,Central,308.36,Retainer ,renewed
+MediaStream,South,311.42,Retainer ,renewed
+InsureNow,Central,264.31,Time & Material,Pending
+globalbank ltd,West,80.24,Time & Material,Pending 
+TravelNest,East,116.16,T&M,Renewed
+EduSpark Inc,Central,343.26,Fixed Price,Churned
+HealthFirst,Central,107.12,T&M,CHURNED
+InsureNow,East,352.6,Retainer,renewed
+TravelNest,West,481.79,Retainer,CHURNED
+EduSpark Inc,East,107.97,T&M,CHURNED
+MediCore Systems,East,49.43,Retainer ,Pending 
+EduSpark Inc,South,229.64,SLA-Based,Churned
+LOGITRACK,West,259.99,Time & Material,Churned
+HealthFirst,Central,184.21,Fixed Price,Renewed
+GreenEnergy,West,58.21,Time & Material,renewed
+globalbank ltd,East,98.36,Time & Material,renewed
+RetailNest,West,65.71,SLA-Based,Pending
+TravelNest,North,293.47,fixed price,Renewed
+globalbank ltd,West,116.98,Time & Material,Renewed
+GreenEnergy,Central,247.83,SLA-Based,Renewed
+TravelNest,North,451.65,SLA-Based,Renewed
+RetailNest,West,238.96,Retainer ,Pending
+MediCore Systems ,North,131.96,Time & Material,Pending 
+globalbank ltd,North,112.98,Fixed Price,Pending
+HealthFirst,East,330.84,Retainer,Churned
+AutoDrive Co,West,393.07,T&M,renewed
+MediaStream,Central,161.88,SLA-Based,CHURNED
+EduSpark Inc,East,150.19,Time & Material,Pending
+GlobalBank Ltd,West,124.01,Time & Material,Churned
+retailnest,West,206.21,fixed price,renewed
+HealthFirst,North,441.46,SLA-Based,renewed
+smartgov,South,484.58,Retainer ,Pending
+AutoDrive Co ,North,26.87,T&M,Pending 
+AgroTech,Central,287.13,SLA-Based,CHURNED
+globalbank ltd,Central,41.73,fixed price,Renewed
+AgroTech,North,374.26,fixed price,renewed
+AutoDrive Co,East,187.29,Time & Material,Renewed
+AgroTech,South,239.76,Retainer,renewed
+GreenEnergy,North,197.24,SLA-Based,renewed
+EduSpark Inc,East,195.79,Fixed Price,Churned
+AutoDrive Co,West,427.21,Time & Material,CHURNED
+MediCore Systems ,South,469.64,fixed price,renewed
+GreenEnergy,West,454.91,Retainer,Churned
+LOGITRACK,Central,355.64,T&M,Renewed
+PayQuick,North,256.42,Retainer,Renewed
+insureNow,Central,389.87,fixed price,Renewed
+AutoDrive Co ,West,161.66,fixed price,Pending
+MediaStream,Central,341.84,SLA-Based,renewed
+SmartGov,South,177.57,Fixed Price,CHURNED
+AutoDrive Co ,South,36.41,Retainer,Pending 
+TravelNest,West,225.62,Fixed Price,Churned
+LogiTrack,Central,68.08,Retainer ,Pending
+HealthFirst,South,208.93,T&M,Pending 
+GlobalBank Ltd,North,43.2,Retainer,Pending
+TravelNest,North,208.65,Retainer,Churned
+MediCore Systems ,Central,445.82,Time & Material,Pending 
+EduSpark Inc,West,312.86,Retainer ,CHURNED
+retailnest,West,486.8,Retainer ,Pending
+retailnest,West,498.03,Retainer ,CHURNED
+smartgov,South,307.43,Fixed Price,Renewed
+smartgov,South,457,Retainer ,renewed
+smartgov,North,192.06,Time & Material,Pending 
+EduSpark Inc,East,425.38,Retainer ,Pending 
+InsureNow,North,110.88,Retainer ,CHURNED
+AgroTech,North,406.67,Time & Material,CHURNED
+HealthFirst,South,81.15,Time & Material,renewed
+SmartGov,North,489.14,Time & Material,Renewed
+RetailNest,East,326.24,fixed price,Churned
+GlobalBank Ltd,South,369.24,Time & Material,Churned
+SmartGov,North,487.64,fixed price,Pending 
+MediCore Systems ,South,300.29,Time & Material,Churned
+GlobalBank Ltd,Central,77.68,SLA-Based,Pending 
+MediCore Systems,South,202.68,Time & Material,Renewed
+AutoDrive Co ,North,311.56,Fixed Price,Churned
+LOGITRACK,West,133.52,Retainer ,Churned
+MediaStream,South,21.29,Fixed Price,Pending
+EduSpark Inc,East,400.55,Fixed Price,Pending
+SmartGov,East,123.31,SLA-Based,Churned
+MediCore Systems,North,55.57,Retainer ,Renewed
+InsureNow,East,368.04,Retainer,Renewed
+AutoDrive Co,South,68.03,Retainer,renewed
+EduSpark Inc,South,110.63,Time & Material,Churned
+BuildRight,East,136.27,Time & Material,CHURNED
+LogiTrack,West,418.14,T&M,Churned
+EduSpark Inc,West,448.96,fixed price,Churned
+RetailNest,North,317.16,fixed price,Churned
+HealthFirst,East,66.38,SLA-Based,CHURNED
+AutoDrive Co,North,410.76,T&M,Pending 
+BuildRight,East,343.07,Time & Material,CHURNED
+globalbank ltd,East,151.23,Time & Material,Pending
+HealthFirst,East,401.9,Retainer ,renewed
+RetailNest,North,215.32,Retainer,CHURNED
+BuildRight,Central,458.83,Time & Material,Pending
+retailnest,East,69.74,Time & Material,Pending 
+PayQuick,South,320.86,Retainer,Pending
+RetailNest,West,210.22,SLA-Based,CHURNED
+EduSpark Inc,East,200.49,Retainer,Churned
+InsureNow,North,362.05,fixed price,Churned
+EduSpark Inc,South,155.55,Fixed Price,Pending 
+MediCore Systems,South,65.78,fixed price,Pending
+MediCore Systems,West,181.68,Retainer ,Pending 
+MediaStream,South,400.69,Time & Material,Renewed
+LogiTrack,South,153.92,fixed price,Churned
+globalbank ltd,North,224.7,Fixed Price,Pending 
+retailnest,Central,135.07,Time & Material,CHURNED
+TravelNest,South,478,Time & Material,CHURNED
+retailnest,North,486.24,Retainer ,Churned
+PayQuick,North,117.01,T&M,Renewed
+BuildRight,East,246.84,Retainer ,Pending 
+EduSpark Inc,North,322.28,T&M,Pending 
+MediCore Systems ,South,305.05,fixed price,Churned
+AgroTech,Central,257.03,SLA-Based,Renewed
+smartgov,West,106.42,Retainer,Pending 
+BuildRight,North,315.03,SLA-Based,Pending
+LOGITRACK,West,344.7,Retainer ,renewed
+MediaStream,North,374.4,SLA-Based,Pending 
+PayQuick,West,421.13,Retainer,Churned
+MediaStream,West,225.41,Time & Material,CHURNED
+insureNow,South,294.13,Fixed Price,Pending
+HealthFirst,North,267.72,fixed price,Pending 
+GlobalBank Ltd,South,91.91,SLA-Based,Pending 
+insureNow,South,489.87,fixed price,renewed
+LOGITRACK,East,448.94,Fixed Price,renewed
+AutoDrive Co ,North,72.15,T&M,Pending
+BuildRight,West,436.93,fixed price,Pending
+EduSpark Inc,West,404.27,Retainer,Pending 
+TravelNest,West,44.22,Time & Material,CHURNED
+AgroTech,Central,132.86,SLA-Based,Pending 
+MediaStream,Central,332,Retainer,Pending
+RetailNest,South,119.05,Retainer ,Pending
+EduSpark Inc,Central,396.09,Time & Material,Pending
+TravelNest,East,255.16,Fixed Price,renewed
+InsureNow,Central,250.81,SLA-Based,Pending
+HealthFirst,East,,T&M,Pending
+smartgov,East,153.53,Retainer ,Churned
+GreenEnergy,West,25.77,Retainer,CHURNED
+MediaStream,West,327.57,Retainer ,Pending
+MediCore Systems,Central,300.79,SLA-Based,Pending 
+SmartGov,Central,141.14,Retainer,Renewed
+BuildRight,Central,84.11,Time & Material,renewed
+BuildRight,Central,134.73,Time & Material,Pending
+PayQuick,Central,236.38,Time & Material,Pending
+PayQuick,South,439.24,Retainer,Pending
+MediCore Systems,North,352.84,fixed price,Renewed
+MediCore Systems ,Central,444.91,T&M,renewed
+MediCore Systems,South,250.95,SLA-Based,Pending
+AutoDrive Co,North,274.18,Fixed Price,renewed
+BuildRight,West,296.81,Time & Material,Renewed
+LOGITRACK,Central,309.05,Retainer,renewed
+EduSpark Inc,North,171.14,fixed price,Churned
+AgroTech,South,241.86,fixed price,Pending
+MediCore Systems ,East,486.3,Fixed Price,Renewed
+RetailNest,South,487.71,Time & Material,renewed
+GlobalBank Ltd,West,369.7,Retainer,Pending
+MediCore Systems,West,363.91,T&M,renewed
+RetailNest,Central,,Retainer,Renewed
+PayQuick,North,156.53,Retainer,renewed
+MediaStream,Central,276.15,SLA-Based,renewed
+PayQuick,East,170.35,Retainer ,Renewed
+SmartGov,West,,T&M,renewed
+LOGITRACK,East,458.79,SLA-Based,renewed
+GreenEnergy,East,339.58,SLA-Based,Churned
+globalbank ltd,North,114.05,SLA-Based,Renewed
+SmartGov,East,177.49,Fixed Price,Pending
+InsureNow,East,51.23,Retainer,CHURNED
+MediCore Systems,South,53.52,Retainer,Pending
+LOGITRACK,South,294.63,Retainer ,Churned
+EduSpark Inc,East,491.09,Retainer,Pending 
+AgroTech,North,66.97,T&M,Pending
+AgroTech,Central,84.47,Fixed Price,renewed
+EduSpark Inc,West,38.05,SLA-Based,Pending 
+MediCore Systems ,East,426.67,fixed price,Churned
+smartgov,East,345.99,Fixed Price,Pending 
+MediCore Systems,West,55.75,Retainer,Renewed
+AgroTech,Central,,Retainer ,renewed
+AutoDrive Co ,West,412.99,Time & Material,CHURNED
+TravelNest,North,132.13,Retainer ,Churned
+retailnest,North,127.92,Time & Material,CHURNED
+retailnest,North,373.03,Retainer,Churned
+MediCore Systems,North,374.04,Time & Material,renewed
+MediCore Systems,East,385.89,SLA-Based,CHURNED
+InsureNow,North,80.27,T&M,Pending 
+GreenEnergy,East,160.56,T&M,Pending 
+GreenEnergy,South,169.43,Fixed Price,Churned
+BuildRight,West,124.46,fixed price,renewed
+TravelNest,East,498.73,T&M,Churned
+PayQuick,East,413.57,Time & Material,Renewed
+InsureNow,North,398.22,Retainer ,Pending 
+EduSpark Inc,Central,497.56,Fixed Price,renewed
+HealthFirst,Central,102.99,T&M,Pending
+BuildRight,South,482.7,T&M,Pending 
+RetailNest,South,464.67,Time & Material,CHURNED
+EduSpark Inc,South,107.31,Fixed Price,Pending
+AutoDrive Co ,West,223.45,Retainer ,renewed
+GreenEnergy,West,82.93,fixed price,renewed
+retailnest,East,467.38,Retainer,Churned
+SmartGov,West,328.22,T&M,Pending 
+globalbank ltd,Central,11.8,Retainer ,CHURNED
+AgroTech,Central,90.61,Fixed Price,Pending
+GlobalBank Ltd,Central,304.74,Retainer ,Pending 
+smartgov,East,94.27,Retainer,Pending
+retailnest,West,313.6,Retainer,renewed
+BuildRight,West,198.07,Retainer,Pending 
+AgroTech,North,145.29,Retainer ,Pending
+HealthFirst,South,397.36,Time & Material,renewed
+MediCore Systems,East,231.96,Fixed Price,Churned
+LOGITRACK,South,32.78,Fixed Price,CHURNED
+insureNow,West,27.72,SLA-Based,CHURNED
+EduSpark Inc,North,179.98,fixed price,Renewed
+TravelNest,South,410.93,Fixed Price,Renewed
+AutoDrive Co ,East,200.31,T&M,Pending 
+InsureNow,West,225.77,SLA-Based,Pending 
+globalbank ltd,South,108.67,fixed price,Renewed
+SmartGov,Central,79.46,SLA-Based,Pending 
+globalbank ltd,West,367.16,Retainer ,Pending
+RetailNest,North,136.73,Fixed Price,renewed
+AutoDrive Co ,South,92.03,Fixed Price,CHURNED
+BuildRight,West,26.59,Time & Material,Pending 
+HealthFirst,Central,484.17,Time & Material,Pending
+AutoDrive Co,North,160.86,SLA-Based,Churned
+smartgov,West,198.8,SLA-Based,Renewed
+GlobalBank Ltd,South,29.68,Time & Material,renewed
+PayQuick,North,86.74,Retainer ,Renewed
+RetailNest,Central,98.89,Retainer,Churned
+AgroTech,North,449.3,SLA-Based,Pending 
+AutoDrive Co ,West,347.61,SLA-Based,Pending
+LogiTrack,Central,199.96,SLA-Based,Renewed
+PayQuick,East,469.75,SLA-Based,CHURNED
+AutoDrive Co,West,212.82,Time & Material,renewed
+LOGITRACK,West,312.39,Time & Material,Pending
+LogiTrack,West,62.36,Retainer ,Pending 
+RetailNest,South,218.11,Retainer,Pending 
+smartgov,South,286,Retainer,renewed
+globalbank ltd,South,295.8,SLA-Based,Churned
+RetailNest,North,284.71,Retainer ,Pending 
+BuildRight,West,319.51,Retainer,Pending 
+EduSpark Inc,North,152.9,Time & Material,Pending
+InsureNow,West,16.43,Time & Material,renewed
+InsureNow,East,349.93,fixed price,renewed
+AutoDrive Co ,South,263.41,fixed price,Churned
+BuildRight,West,182.32,fixed price,renewed
+retailnest,East,92.96,T&M,Pending
+LogiTrack,Central,,Retainer,Churned
+BuildRight,West,253.36,Time & Material,Pending 
+AgroTech,North,107.36,fixed price,Pending
+TravelNest,West,127.94,Fixed Price,Pending 
+AutoDrive Co,East,382.83,T&M,Pending 
+EduSpark Inc,Central,342.82,fixed price,Churned
+retailnest,East,494.6,T&M,Churned
+MediCore Systems,West,222.72,T&M,CHURNED
+InsureNow,North,396.99,T&M,renewed
+AutoDrive Co,East,124.39,Fixed Price,CHURNED
+insureNow,East,145.44,SLA-Based,renewed
+InsureNow,South,,T&M,Pending
+RetailNest,North,246.28,Retainer ,Pending 
+TravelNest,Central,155.61,T&M,renewed
+LOGITRACK,South,383.38,Retainer,Renewed
+SmartGov,West,216.15,Fixed Price,renewed
+AutoDrive Co,West,470.05,Fixed Price,renewed
+AgroTech,West,197.11,Time & Material,Pending
+MediCore Systems,Central,212.59,SLA-Based,renewed
+RetailNest,East,488.26,Retainer,Churned
+globalbank ltd,Central,273.15,fixed price,CHURNED
+LOGITRACK,Central,432.22,fixed price,CHURNED
+RetailNest,East,179.31,Fixed Price,renewed
+MediaStream,South,33.5,SLA-Based,Pending
+EduSpark Inc,West,394.62,Time & Material,renewed
+EduSpark Inc,Central,349.99,Time & Material,CHURNED
+retailnest,West,412.19,Retainer ,Pending
+PayQuick,West,14.13,Retainer ,Renewed
+MediCore Systems ,South,388.66,Retainer ,Churned
+AgroTech,East,381.47,fixed price,Churned
+RetailNest,East,221.69,Fixed Price,Pending 
+EduSpark Inc,Central,279.93,T&M,Pending
+TravelNest,West,108.82,Fixed Price,CHURNED
+EduSpark Inc,West,273.69,T&M,Churned
+BuildRight,East,138.58,SLA-Based,renewed
+LogiTrack,South,368.66,T&M,CHURNED
+BuildRight,East,37.11,Retainer,Renewed
+RetailNest,West,68.56,SLA-Based,renewed
+PayQuick,South,84.9,Retainer ,CHURNED
+SmartGov,West,428.85,fixed price,Churned
+AutoDrive Co,South,448.71,SLA-Based,renewed
+MediaStream,West,61.04,T&M,renewed
+LogiTrack,West,218.52,Retainer ,Renewed
+AutoDrive Co,Central,448.5,Fixed Price,CHURNED
+RetailNest,Central,466.56,SLA-Based,Pending
+RetailNest,Central,242.22,fixed price,Pending
+LogiTrack,West,15.72,T&M,CHURNED
+InsureNow,North,343.32,Retainer,Renewed
+LOGITRACK,North,46.37,T&M,CHURNED
+AutoDrive Co ,East,211.93,Retainer,renewed
+AutoDrive Co ,East,319.42,Retainer,Renewed
+retailnest,Central,,T&M,Pending 
+HealthFirst,Central,135.11,SLA-Based,Renewed
+globalbank ltd,East,210.66,Retainer ,Pending 
+globalbank ltd,East,276.28,Retainer ,Pending 
+AgroTech,South,323.14,Retainer,Pending 
+AutoDrive Co ,East,73.41,Retainer,renewed
+smartgov,South,416.14,fixed price,CHURNED
+TravelNest,North,499.44,Retainer ,Pending
+GlobalBank Ltd,East,240.68,SLA-Based,renewed
+PayQuick,East,301.55,Time & Material,CHURNED
+LOGITRACK,Central,150.1,Fixed Price,CHURNED
+LogiTrack,Central,80.23,T&M,renewed
+EduSpark Inc,West,456.39,Time & Material,CHURNED
+PayQuick,Central,40,Retainer,Pending 
+GreenEnergy,Central,139.78,Retainer,Renewed
+SmartGov,West,290.32,SLA-Based,Pending 
+PayQuick,South,353.79,fixed price,CHURNED
+insureNow,North,100.87,Fixed Price,Renewed
+InsureNow,East,491.78,Time & Material,renewed
+InsureNow,South,191.83,Retainer,Pending
+GlobalBank Ltd,South,447.7,SLA-Based,Pending
+InsureNow,East,483.55,SLA-Based,renewed
+AutoDrive Co ,East,132.93,fixed price,Pending 
+insureNow,West,111.7,Fixed Price,renewed
+LogiTrack,East,234.75,SLA-Based,Pending 
+retailnest,Central,324.24,Retainer,CHURNED
+PayQuick,East,15.64,Retainer ,renewed
+globalbank ltd,South,93.65,Time & Material,Pending
+insureNow,Central,139.75,SLA-Based,Churned
+LogiTrack,Central,337.04,Retainer ,Pending 
+smartgov,Central,415.9,Retainer ,Pending
+LOGITRACK,North,327.65,SLA-Based,Churned
+TravelNest,North,446.73,fixed price,CHURNED
+BuildRight,East,480.5,Retainer,renewed
+AutoDrive Co,South,,Fixed Price,renewed
+MediaStream,East,379.21,Fixed Price,Pending
+EduSpark Inc,East,130.66,fixed price,CHURNED
+LogiTrack,East,250.84,Retainer ,renewed
+globalbank ltd,West,479.31,T&M,CHURNED
+retailnest,South,31.61,Fixed Price,Churned
+EduSpark Inc,East,353.82,SLA-Based,renewed
+insureNow,Central,182.81,T&M,Renewed
+BuildRight,West,66.48,SLA-Based,Renewed
+AutoDrive Co,West,187.85,Retainer ,renewed
+globalbank ltd,West,58.09,Time & Material,renewed
+HealthFirst,West,447.47,fixed price,Renewed
+EduSpark Inc,North,263.85,Time & Material,Renewed
+BuildRight,Central,163.02,SLA-Based,renewed
+LOGITRACK,Central,450.11,Time & Material,CHURNED
+GreenEnergy,East,29.03,Time & Material,Pending 
+GreenEnergy,East,450.19,Retainer ,CHURNED
+AgroTech,West,380.57,Retainer,renewed
+LogiTrack,Central,120.41,Retainer ,Pending 
+InsureNow,North,435.18,Time & Material,Pending 
+smartgov,West,127.36,Fixed Price,CHURNED
+EduSpark Inc,West,20.71,fixed price,Renewed
+AutoDrive Co,Central,26.76,Retainer ,Pending
+LogiTrack,North,467.91,Retainer,Renewed
+SmartGov,South,28.89,T&M,Churned
+TravelNest,West,277.49,Retainer ,CHURNED
+smartgov,South,247.24,Retainer,Renewed
+AgroTech,East,291.28,Retainer,Renewed
+smartgov,East,98.05,SLA-Based,CHURNED
+LOGITRACK,North,383.49,Retainer ,CHURNED
+GreenEnergy,West,331.75,Retainer,Churned
+SmartGov,Central,465.84,fixed price,CHURNED
+BuildRight,Central,389.31,SLA-Based,renewed
+TravelNest,West,255.21,T&M,Pending 
+globalbank ltd,Central,18.29,T&M,CHURNED
+AgroTech,West,272.14,Retainer ,Pending 
+GreenEnergy,South,63.97,Retainer ,Renewed
+TravelNest,South,160.93,Retainer ,renewed
+globalbank ltd,South,254.18,Retainer ,Pending
+retailnest,South,212.07,Time & Material,Pending
+PayQuick,North,273.86,Retainer,Churned
+AutoDrive Co ,Central,193.86,T&M,Pending 
+smartgov,West,373.65,SLA-Based,Pending
+smartgov,South,46.29,T&M,renewed
+TravelNest,Central,233.5,T&M,renewed
+GlobalBank Ltd,West,271.87,SLA-Based,CHURNED
+TravelNest,North,324.15,Retainer ,Churned
+insureNow,West,62.36,Retainer,renewed
+AgroTech,West,206.72,SLA-Based,Churned
+globalbank ltd,East,435.75,fixed price,CHURNED
+AutoDrive Co,Central,128.52,Fixed Price,renewed
+SmartGov,West,442.33,T&M,Pending 
+MediaStream,North,27.02,Fixed Price,Churned
+SmartGov,West,468.07,Retainer ,Pending 
+retailnest,Central,423.64,Fixed Price,Churned
+insureNow,Central,24.45,Retainer,Pending
+MediaStream,Central,325.25,Retainer ,Pending 
+EduSpark Inc,South,16.41,Retainer,Pending
+LOGITRACK,South,456.3,Retainer ,Renewed
+LogiTrack,West,270.43,Fixed Price,Churned
+GreenEnergy,North,499.36,Time & Material,Pending 
+EduSpark Inc,Central,453.64,Time & Material,Churned
+BuildRight,South,171.25,Retainer ,Pending 
+insureNow,South,297.68,fixed price,renewed
+PayQuick,South,202.42,T&M,Churned
+AutoDrive Co,South,,Fixed Price,Pending
